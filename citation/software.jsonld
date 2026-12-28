@@ -19,5 +19,6 @@
     "license": "https://creativecommons.org/licenses/by/4.0/"
   },
   "description": "Offline software for exploring academic research, writing and teaching methods. Includes role-specific prompts, worked fictional exercises, printable classroom materials and local checks requiring human review.",
-  "identifier": "https://doi.org/10.5281/zenodo.25668395"
+  "identifier": "https://doi.org/10.5281/zenodo.25668395",
+  "datePublished": "2026-12-28"
 }

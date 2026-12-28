@@ -1,5 +1,5 @@
 cff-version: "1.2.0"
-message: "DOI reserved at packaging. Confirm registration and publication date on Zenodo before citing. See NOTICE for the component license scope."
+message: "Cite this software version. See NOTICE for component licenses."
 type: "software"
 title: "QuillRatio: An Open-Source, Multidisciplinary Toolkit for AI-Assisted Research, Academic Writing, Critical Review and Teaching"
 version: "1.0.0"
@@ -8,3 +8,5 @@ abstract: "Offline software for exploring academic research, writing and teachin
 keywords: ["research methods", "academic writing", "research integrity", "higher education", "scientific software"]
 license: ["Apache-2.0", "CC-BY-4.0"]
 doi: "10.5281/zenodo.25668395"
+date-released: "2026-12-28"
+repository-code: "https://github.com/MedRahmouni/QuillRatio"

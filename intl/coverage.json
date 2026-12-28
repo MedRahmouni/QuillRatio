@@ -25,9 +25,9 @@
     "fa": "all"
   },
   "documentHashes": {
-    "en": "e819ed778164fd8e5989d37365ce9fdb01ef9f865eb5dea1ae7fda721463caf4",
-    "fr": "9fd3c481f1e70a91e094ff9e0219c1b9d4f7c5a46fc1f4b12ed08ccac5ac8ee8",
-    "ar": "2c7b3a8f0cbb94be06bba45d4f6a26619cb1cdd29cba15203867a6a4bd3a3e39"
+    "en": "a8f83eb7f22f135e992124ad8b1f4ecfe05fe966488ab6f89b2d8061e49c4bc5",
+    "fr": "15cfe0f489509c10577276592496aead5e373c886f18bb3ea2040f4f033a682e",
+    "ar": "30c803ff89ab7f9bec30c089dc5af5f1fec84cc92777650e1cb7b72fff61aa9e"
   },
   "reviewer": null,
   "fallbackLanguage": "en",
@@ -995,5 +995,5 @@
     "role.Check.Professor",
     "role.Check.Student"
   ],
-  "pinsSHA256": "13a4a20b1b66b39752e8ae1b6825b75d48406ab69a1751cedccaeda4a6bb6eea"
+  "pinsSHA256": "2ea5c6cdaa2e3d0eedc867e238091e56313ccc27be5f959c8f4a04a1a43b6545"
 }

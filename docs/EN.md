@@ -21,4 +21,4 @@ Researchers retain responsibility for the interpretation. Teachers must separate
 
 Mohammed Rahmouni-Hassani · Draft translations await independent review. Review suggestions against sources. Code under Apache-2.0 and original content under CC BY 4.0. See scope and exceptions. [QuillRatio](../citation/index.html)
 
-DOI reserved at packaging. Confirm registration and publication date on Zenodo before citing. 10.5281/zenodo.25668395
+Published · 2026-12-28 · DOI 10.5281/zenodo.25668395

@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-28",
+  "version_doi": "10.5281/zenodo.25668395",
+  "concept_doi": "10.5281/zenodo.25668394",
+  "version": "1.0.0",
+  "repository": "https://github.com/MedRahmouni/QuillRatio",
+  "archive_sha256": "7d9755165f605b7be5aea96dc96fe6ad309472263604f07a0ef61a4356383f37",
+  "tag_commit": "dc3ec7c3893c3f4fb97f4e0bbbcd58e3c2651fd7",
+  "registration_verified": true,
+  "restricted_verified": true,
+  "launch_approved": true,
+  "asset_verified": true,
+  "repository_verified": true
+}

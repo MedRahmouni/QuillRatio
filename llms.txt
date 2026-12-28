@@ -1,7 +1,7 @@
 # QuillRatio
 Offline academic research, scientific writing and teaching toolkit with 166 skills, 485 prompts, 36 discipline packs and printable classroom activities.
 Source prompts are English. French and Arabic translations are drafts. Scientific and statistical checks can fail. AI generation requires a separate assistant.
-DOI reserved at packaging. Verify registration before citation. https://doi.org/10.5281/zenodo.25668395
+2026-12-28 · https://doi.org/10.5281/zenodo.25668395
 - [QuillRatio · Research workspace](world.html)
 - [QuillRatio | Academic research, writing and teaching skills](finder.html)
 - [QuillRatio Learning Studio](learn.html)

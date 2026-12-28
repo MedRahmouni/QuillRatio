@@ -16,8 +16,8 @@
       "orcid": "https://orcid.org/0009-0001-3369-2459"
     }
   ],
-  "repository": null,
-  "publication_date": null,
+  "repository": "https://github.com/MedRahmouni/QuillRatio",
+  "publication_date": "2026-12-28",
   "version_doi": "10.5281/zenodo.25668395",
   "contact": "mohammed.rahmouni.hassani@gmail.com",
   "licenses": {
@@ -25,5 +25,6 @@
     "educational_content": "CC-BY-4.0"
   },
   "intended_first_publication": "2026-12-28",
-  "doi_status_at_freeze": "reserved"
+  "doi_status_at_freeze": "reserved",
+  "concept_doi": "10.5281/zenodo.25668394"
 }

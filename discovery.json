@@ -5439,5 +5439,7 @@
     }
   ],
   "identifier": "https://doi.org/10.5281/zenodo.25668395",
-  "doiStatusAtFreeze": "reserved"
+  "datePublished": "2026-12-28",
+  "codeRepository": "https://github.com/MedRahmouni/QuillRatio",
+  "conceptDOI": "10.5281/zenodo.25668394"
 }

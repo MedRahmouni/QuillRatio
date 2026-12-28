@@ -21,4 +21,4 @@ L’auteur reste responsable des conclusions. Séparez entraînement et évaluat
 
 Mohammed Rahmouni-Hassani · Les traductions restent à relire. Vérifiez les suggestions dans les sources. Code sous Apache-2.0 et contenu original sous CC BY 4.0. Consultez les exceptions. [QuillRatio](../citation/index.html)
 
-DOI réservé lors de la préparation. Vérifiez son enregistrement et la date de publication sur Zenodo avant de citer. 10.5281/zenodo.25668395
+Publication · 2026-12-28 · DOI 10.5281/zenodo.25668395

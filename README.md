@@ -1,5 +1,9 @@
 # QuillRatio
 
+[![DOI 10.5281/zenodo.25668395](https://zenodo.org/badge/DOI/10.5281/zenodo.25668395.svg)](https://doi.org/10.5281/zenodo.25668395)
+
+[Open QuillRatio](https://medrahmouni.github.io/QuillRatio/) · [Download ZIP](https://github.com/MedRahmouni/QuillRatio/releases/download/v1.0.0/QuillRatio-1.0.0.zip) · Published 2026-12-28 · [10.5281/zenodo.25668395](https://doi.org/10.5281/zenodo.25668395) · [All versions](https://doi.org/10.5281/zenodo.25668394)
+
 **Find a research method, test your reasoning and leave with an editable worksheet.** Research, writing, teaching and manuscript checks in your browser. English · [Français](fr.html) · [العربية](ar.html)
 
 [Open the workspace](world.html) · [Try a worked project](projects/index.html) · [Teach a class](faculty/README.md) · [Cite QuillRatio](citation/README.md)
@@ -47,5 +51,3 @@ Created by **Mohammed Rahmouni-Hassani**, independent researcher · [ORCID](http
 [Software citation](CITATION.cff) · [Code under Apache-2.0](LICENSE) · [Original educational content under CC BY 4.0](LICENSE-CONTENT) · [Scope and exclusions](NOTICE)
 
 [Build and check](DEVELOPMENT.md) · [Contribute](CONTRIBUTING.md) · [Security](SECURITY.md) · [Changes](CHANGELOG.md) · [Roadmap](ROADMAP.md)
-
-DOI reserved at packaging. Confirm registration and publication date on Zenodo before citing. 10.5281/zenodo.25668395
