@@ -41,11 +41,16 @@ function build(output=process.cwd()){
  ${langs.map((l,k)=>`<link rel="alternate" hreflang="${l}" href="${pathFor(k)}">`).join('')}
  <link rel="alternate" hreflang="x-default" href="${base}">
  <meta property="og:url" content="${pathFor(i)}"><meta property="og:image" content="${base}landing/social.png"><meta property="og:image:alt" content="QuillRatio"><meta name="twitter:card" content="summary_large_image">`:'';
- const schema={'@context':'https://schema.org','@type':'SoftwareApplication',name:'QuillRatio',softwareVersion:version,...(date?{datePublished:date}:{}),...(doi?{identifier:'https://doi.org/'+doi}:{}),applicationCategory:'EducationalApplication',operatingSystem:'Web',inLanguage:lang,description:rows.find(a=>a[0]==='sub')[i+1],author:{'@type':'Person',name:'Mohammed Rahmouni-Hassani',sameAs:'https://orcid.org/0009-0001-3369-2459'},...(base?{url:pathFor(i),image:base+'landing/social.png'}:{})};
+ const schema={'@context':'https://schema.org','@type':'SoftwareApplication',name:'QuillRatio',softwareVersion:version,...(date?{datePublished:date}:{}),...(doi?{identifier:'https://doi.org/'+doi}:{}),applicationCategory:'EducationalApplication',operatingSystem:'Web',inLanguage:lang,description:rows.find(a=>a[0]==='sub')[i+1],author:{'@type':'Person',name:'Mohammed Rahmouni-Hassani',sameAs:'https://orcid.org/0009-0001-3369-2459'},...(base?{url:pathFor(i),mainEntityOfPage:pathFor(i),
+  downloadUrl:project+'/releases/download/v1.0.0/QuillRatio-1.0.0.zip',
+  sameAs:project, image:base+'landing/social.png'}:{})};
+ const ownership=base==='https://medrahmouni.github.io/QuillRatio/' && lang==='en'
+  ? '<meta name="google-site-verification" content="_QBvecLPqXXkbYnjuewrBP5oXxSq7VxsDhF3EqPaW_U" />\n<meta name="msvalidate.01" content="971D65230B6D737E586729F30596CEED" />\n'
+  : '';
  const out=`<!doctype html>
 <html lang="${lang}" dir="${i===2?'rtl':'ltr'}"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>QuillRatio · ${t.title}</title>
+${ownership}<title>QuillRatio · ${t.title}</title>
 <meta name="description" content="${t.sub}"><meta property="og:type" content="website"><meta property="og:title" content="QuillRatio · ${t.title}"><meta property="og:description" content="${t.sub}">
 <link rel="icon" type="image/svg+xml" href="landing/mark.svg">${sidemeta}
 <script type="application/ld+json">${JSON.stringify(schema).replaceAll('<','\\u003c')}</script>
@@ -65,7 +70,9 @@ function build(output=process.cwd()){
 <div class="desc">${t.legend}</div>
 <div class="segments" role="group" aria-label="${t.group}" hidden>${[t.all,t.north,t.south].map((txt,k)=>`<button type="button" aria-pressed="${k===0}">${txt}</button>`).join('')}</div>
 <div aria-live="polite" aria-atomic="true">${panels}</div>
-<a class="line" href="${p}#Q01">${t.caseLink} ${arrow}</a></div></article>
+<a class="line" href="${p}#Q01">${t.caseLink} ${arrow}</a>
+<div class="buttons"><a href="projects/sheets/Q01-${lang}.html" hreflang="${lang}">${t.caseSheet}</a>
+<a href="faculty/index.html" hreflang="en">${t.caseGuide}</a></div></div></article>
 </div>
 <div class="stats wrap">${[166,485,36,108].map((n,j)=>`<div><strong>${n}</strong> ${t['count'+(j+1)]}</div>`).join('')}</div>
 <section class="wrap" id="tools"><div class="flex"><h2>${t.actions}</h2><a href="${w}">${t.workspace} ${arrow}</a></div><div class="cards">${cards}</div><p style="margin-top:1.4rem"><a href="quality13/learners.html">${t.worksheets} ${arrow}</a></p></section>

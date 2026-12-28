@@ -60,3 +60,5 @@ pending|Private preview. Public release and DOI registration are pending.|Aperç
 contact|Contact|Contact|تواصل
 license|Software · Apache 2.0 · Eligible original materials · CC BY 4.0|Logiciel · Apache 2.0 · Contenus originaux admissibles · CC BY 4.0|البرنامج · Apache 2.0 · المواد الأصلية المؤهلة · CC BY 4.0
 worksheets|18 printable learner worksheets|18 fiches imprimables pour les élèves|18 ورقة عمل قابلة للطباعة للطلاب
+caseSheet|Student worksheet|Fiche élève|ورقة المتعلّم
+caseGuide|20-minute teaching guide|Guide de 20 min en anglais|دليل للمدرّس بالإنجليزية (20 دقيقة)
