@@ -1,0 +1,7 @@
+@software{RahmouniHassaniQuillRatio,
+  title = {{QuillRatio: An Open-Source, Multidisciplinary Toolkit for AI-Assisted Research, Academic Writing, Critical Review and Teaching}},
+  author = {Rahmouni-Hassani, Mohammed},
+  version = {1.0.0},
+  publisher = {Zenodo},
+  doi = {10.5281/zenodo.25668395}
+}

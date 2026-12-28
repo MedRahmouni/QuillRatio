@@ -1,0 +1,8 @@
+{
+  "Q01": {"skills":["S25","S42","W25"],"mark":"branches","rows":[["N1","9/10"],["S1","18/90"],["N2","72/90"],["S2","1/10"]]},
+  "Q02": {"skills":["S31","S40","W28"],"mark":"quotes","rows":[["M1","The kiosk let me read at my own pace."],["M2","I went to the desk. The screen timed out twice."],["M3","At the kiosk I could choose my language, but I needed a guard to find the menu."],["M4","I prefer the desk because I can ask about the paintings."]]},
+  "Q03": {"skills":["S38","S42","W22"],"mark":"pairs","rows":[["A","1 · 1"],["B","0 · 0"],["C","1 · 1"],["D","0 · 0"]]},
+  "Q04": {"skills":["S35","S25","W25"],"mark":"paired","rows":[["P1","L","8, 10","6, 8"],["P2","R","6, 8","6, 6"],["P3","R","4, 6","6, 6"],["P4","L","8, 8","6, 6"]]},
+  "Q05": {"skills":["S32","S28","W28"],"mark":"mixed","rows":[["D","8/10"],["E","2/10"],["D1","I could ask the guide to stay while I completed it."],["E1","The guide left at six and I could not finish alone."]]},
+  "Q06": {"skills":["S33","S40","W17"],"mark":"history","rows":[["A","1898","We shall return."],["B","1902","We may return."],["C","1903","We may return."],["D","1905","Leave the choice to the speaker."]]}
+}

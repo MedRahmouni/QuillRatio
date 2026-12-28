@@ -1,0 +1,1 @@
+External validation in 960 patients achieved AUROC 0.90.

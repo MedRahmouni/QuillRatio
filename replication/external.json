@@ -1,0 +1,434 @@
+[
+  {
+    "text": "The unadjusted two-sided t test of stem length gave t(27) = 0.86. For root mass, the two-sided p value was 0.1709.",
+    "bad": null
+  },
+  {
+    "text": "The unadjusted two-sided t test of stem length gave t(38) = 1.17. For root mass, the two-sided p value was 0.1072.",
+    "bad": null
+  },
+  {
+    "text": "The unadjusted two-sided t test of stem length gave t(49) = 1.48. For root mass, the two-sided p value was 0.0625.",
+    "bad": null
+  },
+  {
+    "text": "The unadjusted two-sided t test of stem length gave t(60) = 1.79. For root mass, the two-sided p value was 0.0338.",
+    "bad": null
+  },
+  {
+    "text": "The unadjusted two-sided t test of stem length gave t(71) = 2.10. For root mass, the two-sided p value was 0.0169.",
+    "bad": null
+  },
+  {
+    "text": "The unadjusted two-sided t test of stem length gave t(82) = 2.41. For root mass, the two-sided p value was 0.0078.",
+    "bad": null
+  },
+  {
+    "text": "For the unadjusted two-sided t tests, t = 0.86 with df = 27 refers to the coastal sample, whereas P = 0.1709 refers to the inland sample.",
+    "bad": null
+  },
+  {
+    "text": "For the unadjusted two-sided t tests, t = 1.17 with df = 38 refers to the coastal sample, whereas P = 0.1072 refers to the inland sample.",
+    "bad": null
+  },
+  {
+    "text": "For the unadjusted two-sided t tests, t = 1.48 with df = 49 refers to the coastal sample, whereas P = 0.0625 refers to the inland sample.",
+    "bad": null
+  },
+  {
+    "text": "For the unadjusted two-sided t tests, t = 1.79 with df = 60 refers to the coastal sample, whereas P = 0.0338 refers to the inland sample.",
+    "bad": null
+  },
+  {
+    "text": "For the unadjusted two-sided t tests, t = 2.10 with df = 71 refers to the coastal sample, whereas P = 0.0169 refers to the inland sample.",
+    "bad": null
+  },
+  {
+    "text": "For the unadjusted two-sided t tests, t = 2.41 with df = 82 refers to the coastal sample, whereas P = 0.0078 refers to the inland sample.",
+    "bad": null
+  },
+  {
+    "text": "We used an unadjusted two-sided t test for the baseline difference (t(27) = 0.86). The follow-up comparison yielded p = 0.1709.",
+    "bad": null
+  },
+  {
+    "text": "We used an unadjusted two-sided t test for the baseline difference (t(38) = 1.17). The follow-up comparison yielded p = 0.1072.",
+    "bad": null
+  },
+  {
+    "text": "We used an unadjusted two-sided t test for the baseline difference (t(49) = 1.48). The follow-up comparison yielded p = 0.0625.",
+    "bad": null
+  },
+  {
+    "text": "We used an unadjusted two-sided t test for the baseline difference (t(60) = 1.79). The follow-up comparison yielded p = 0.0338.",
+    "bad": null
+  },
+  {
+    "text": "We used an unadjusted two-sided t test for the baseline difference (t(71) = 2.10). The follow-up comparison yielded p = 0.0169.",
+    "bad": null
+  },
+  {
+    "text": "We used an unadjusted two-sided t test for the baseline difference (t(82) = 2.41). The follow-up comparison yielded p = 0.0078.",
+    "bad": null
+  },
+  {
+    "text": "Results from the unadjusted two-sided t tests by task\n\n| Task | t | df | p |\n| --- | ---: | ---: | ---: |\n| Tracking | 0.86 | 27 | — |\n| Matching | — | — | 0.1709 |",
+    "bad": null
+  },
+  {
+    "text": "Results from the unadjusted two-sided t tests by task\n\n| Task | t | df | p |\n| --- | ---: | ---: | ---: |\n| Tracking | 1.17 | 38 | — |\n| Matching | — | — | 0.1072 |",
+    "bad": null
+  },
+  {
+    "text": "Results from the unadjusted two-sided t tests by task\n\n| Task | t | df | p |\n| --- | ---: | ---: | ---: |\n| Tracking | 1.48 | 49 | — |\n| Matching | — | — | 0.0625 |",
+    "bad": null
+  },
+  {
+    "text": "Results from the unadjusted two-sided t tests by task\n\n| Task | t | df | p |\n| --- | ---: | ---: | ---: |\n| Tracking | 1.79 | 60 | — |\n| Matching | — | — | 0.0338 |",
+    "bad": null
+  },
+  {
+    "text": "Results from the unadjusted two-sided t tests by task\n\n| Task | t | df | p |\n| --- | ---: | ---: | ---: |\n| Tracking | 2.10 | 71 | — |\n| Matching | — | — | 0.0169 |",
+    "bad": null
+  },
+  {
+    "text": "Results from the unadjusted two-sided t tests by task\n\n| Task | t | df | p |\n| --- | ---: | ---: | ---: |\n| Tracking | 2.41 | 82 | — |\n| Matching | — | — | 0.0078 |",
+    "bad": null
+  },
+  {
+    "text": "The unadjusted one-sided t test for greater mean output yielded t(27) = 0.86, p = 0.1709.",
+    "bad": null
+  },
+  {
+    "text": "The unadjusted one-sided t test for greater mean output yielded t(38) = 1.17, p = 0.1072.",
+    "bad": null
+  },
+  {
+    "text": "The unadjusted one-sided t test for greater mean output yielded t(49) = 1.48, p = 0.0625.",
+    "bad": null
+  },
+  {
+    "text": "The unadjusted one-sided t test for greater mean output yielded t(60) = 1.79, p = 0.0338.",
+    "bad": null
+  },
+  {
+    "text": "The unadjusted one-sided t test for greater mean output yielded t(71) = 2.10, p = 0.0169.",
+    "bad": null
+  },
+  {
+    "text": "The unadjusted one-sided t test for greater mean output yielded t(82) = 2.41, p = 0.0078.",
+    "bad": null
+  },
+  {
+    "text": "An unadjusted lower-tailed t test was used to assess latency (t = 0.86, df = 27, one-tailed P = 0.1709).",
+    "bad": null
+  },
+  {
+    "text": "An unadjusted lower-tailed t test was used to assess latency (t = 1.17, df = 38, one-tailed P = 0.1072).",
+    "bad": null
+  },
+  {
+    "text": "An unadjusted lower-tailed t test was used to assess latency (t = 1.48, df = 49, one-tailed P = 0.0625).",
+    "bad": null
+  },
+  {
+    "text": "An unadjusted lower-tailed t test was used to assess latency (t = 1.79, df = 60, one-tailed P = 0.0338).",
+    "bad": null
+  },
+  {
+    "text": "An unadjusted lower-tailed t test was used to assess latency (t = 2.10, df = 71, one-tailed P = 0.0169).",
+    "bad": null
+  },
+  {
+    "text": "An unadjusted lower-tailed t test was used to assess latency (t = 2.41, df = 82, one-tailed P = 0.0078).",
+    "bad": null
+  },
+  {
+    "text": "Although the protocol allowed two-sided testing, the reported unadjusted t test for gain was one-sided (t(27) = 0.86, p = 0.1709).",
+    "bad": null
+  },
+  {
+    "text": "Although the protocol allowed two-sided testing, the reported unadjusted t test for gain was one-sided (t(38) = 1.17, p = 0.1072).",
+    "bad": null
+  },
+  {
+    "text": "Although the protocol allowed two-sided testing, the reported unadjusted t test for gain was one-sided (t(49) = 1.48, p = 0.0625).",
+    "bad": null
+  },
+  {
+    "text": "Although the protocol allowed two-sided testing, the reported unadjusted t test for gain was one-sided (t(60) = 1.79, p = 0.0338).",
+    "bad": null
+  },
+  {
+    "text": "Although the protocol allowed two-sided testing, the reported unadjusted t test for gain was one-sided (t(71) = 2.10, p = 0.0169).",
+    "bad": null
+  },
+  {
+    "text": "Although the protocol allowed two-sided testing, the reported unadjusted t test for gain was one-sided (t(82) = 2.41, p = 0.0078).",
+    "bad": null
+  },
+  {
+    "text": "The unadjusted t statistic for mean flow was 0.86 with 27 degrees of freedom. The p value of 0.1709 is for the upper tail only.",
+    "bad": null
+  },
+  {
+    "text": "The unadjusted t statistic for mean flow was 1.17 with 38 degrees of freedom. The p value of 0.1072 is for the upper tail only.",
+    "bad": null
+  },
+  {
+    "text": "The unadjusted t statistic for mean flow was 1.48 with 49 degrees of freedom. The p value of 0.0625 is for the upper tail only.",
+    "bad": null
+  },
+  {
+    "text": "The unadjusted t statistic for mean flow was 1.79 with 60 degrees of freedom. The p value of 0.0338 is for the upper tail only.",
+    "bad": null
+  },
+  {
+    "text": "The unadjusted t statistic for mean flow was 2.10 with 71 degrees of freedom. The p value of 0.0169 is for the upper tail only.",
+    "bad": null
+  },
+  {
+    "text": "The unadjusted t statistic for mean flow was 2.41 with 82 degrees of freedom. The p value of 0.0078 is for the upper tail only.",
+    "bad": null
+  },
+  {
+    "text": "For leaf area, t(27) = 0.86 and the two-sided Bonferroni-adjusted p value was 0.1709.",
+    "bad": null
+  },
+  {
+    "text": "For leaf area, t(38) = 1.17 and the two-sided Bonferroni-adjusted p value was 0.1072.",
+    "bad": null
+  },
+  {
+    "text": "For leaf area, t(49) = 1.48 and the two-sided Bonferroni-adjusted p value was 0.0625.",
+    "bad": null
+  },
+  {
+    "text": "For leaf area, t(60) = 1.79 and the two-sided Bonferroni-adjusted p value was 0.0338.",
+    "bad": null
+  },
+  {
+    "text": "For leaf area, t(71) = 2.10 and the two-sided Bonferroni-adjusted p value was 0.0169.",
+    "bad": null
+  },
+  {
+    "text": "For leaf area, t(82) = 2.41 and the two-sided Bonferroni-adjusted p value was 0.0078.",
+    "bad": null
+  },
+  {
+    "text": "The unadjusted test statistic for the two-sided contrast was t = 0.86 (df = 27). Only the Holm-corrected p value is shown, p = 0.1709.",
+    "bad": null
+  },
+  {
+    "text": "The unadjusted test statistic for the two-sided contrast was t = 1.17 (df = 38). Only the Holm-corrected p value is shown, p = 0.1072.",
+    "bad": null
+  },
+  {
+    "text": "The unadjusted test statistic for the two-sided contrast was t = 1.48 (df = 49). Only the Holm-corrected p value is shown, p = 0.0625.",
+    "bad": null
+  },
+  {
+    "text": "The unadjusted test statistic for the two-sided contrast was t = 1.79 (df = 60). Only the Holm-corrected p value is shown, p = 0.0338.",
+    "bad": null
+  },
+  {
+    "text": "The unadjusted test statistic for the two-sided contrast was t = 2.10 (df = 71). Only the Holm-corrected p value is shown, p = 0.0169.",
+    "bad": null
+  },
+  {
+    "text": "The unadjusted test statistic for the two-sided contrast was t = 2.41 (df = 82). Only the Holm-corrected p value is shown, p = 0.0078.",
+    "bad": null
+  },
+  {
+    "text": "Two-sided paired t test for change in balance\n\n| t | df | False discovery rate adjusted p |\n| ---: | ---: | ---: |\n| 0.86 | 27 | 0.1709 |",
+    "bad": null
+  },
+  {
+    "text": "Two-sided paired t test for change in balance\n\n| t | df | False discovery rate adjusted p |\n| ---: | ---: | ---: |\n| 1.17 | 38 | 0.1072 |",
+    "bad": null
+  },
+  {
+    "text": "Two-sided paired t test for change in balance\n\n| t | df | False discovery rate adjusted p |\n| ---: | ---: | ---: |\n| 1.48 | 49 | 0.0625 |",
+    "bad": null
+  },
+  {
+    "text": "Two-sided paired t test for change in balance\n\n| t | df | False discovery rate adjusted p |\n| ---: | ---: | ---: |\n| 1.79 | 60 | 0.0338 |",
+    "bad": null
+  },
+  {
+    "text": "Two-sided paired t test for change in balance\n\n| t | df | False discovery rate adjusted p |\n| ---: | ---: | ---: |\n| 2.10 | 71 | 0.0169 |",
+    "bad": null
+  },
+  {
+    "text": "Two-sided paired t test for change in balance\n\n| t | df | False discovery rate adjusted p |\n| ---: | ---: | ---: |\n| 2.41 | 82 | 0.0078 |",
+    "bad": null
+  },
+  {
+    "text": "The unadjusted fit gave t(27) = 0.86 for the slope. The two-sided P = 0.1709 incorporates a familywise multiplicity correction.",
+    "bad": null
+  },
+  {
+    "text": "The unadjusted fit gave t(38) = 1.17 for the slope. The two-sided P = 0.1072 incorporates a familywise multiplicity correction.",
+    "bad": null
+  },
+  {
+    "text": "The unadjusted fit gave t(49) = 1.48 for the slope. The two-sided P = 0.0625 incorporates a familywise multiplicity correction.",
+    "bad": null
+  },
+  {
+    "text": "The unadjusted fit gave t(60) = 1.79 for the slope. The two-sided P = 0.0338 incorporates a familywise multiplicity correction.",
+    "bad": null
+  },
+  {
+    "text": "The unadjusted fit gave t(71) = 2.10 for the slope. The two-sided P = 0.0169 incorporates a familywise multiplicity correction.",
+    "bad": null
+  },
+  {
+    "text": "The unadjusted fit gave t(82) = 2.41 for the slope. The two-sided P = 0.0078 incorporates a familywise multiplicity correction.",
+    "bad": null
+  },
+  {
+    "text": "For response time, we obtained t(27) = 0.86. The unadjusted two-sided permutation p value was 0.1709.",
+    "bad": null
+  },
+  {
+    "text": "For response time, we obtained t(38) = 1.17. The unadjusted two-sided permutation p value was 0.1072.",
+    "bad": null
+  },
+  {
+    "text": "For response time, we obtained t(49) = 1.48. The unadjusted two-sided permutation p value was 0.0625.",
+    "bad": null
+  },
+  {
+    "text": "For response time, we obtained t(60) = 1.79. The unadjusted two-sided permutation p value was 0.0338.",
+    "bad": null
+  },
+  {
+    "text": "For response time, we obtained t(71) = 2.10. The unadjusted two-sided permutation p value was 0.0169.",
+    "bad": null
+  },
+  {
+    "text": "For response time, we obtained t(82) = 2.41. The unadjusted two-sided permutation p value was 0.0078.",
+    "bad": null
+  },
+  {
+    "text": "An unadjusted two-tailed test based on the t statistic used a bootstrap reference distribution (t = 0.86, nominal df = 27, p = 0.1709).",
+    "bad": null
+  },
+  {
+    "text": "An unadjusted two-tailed test based on the t statistic used a bootstrap reference distribution (t = 1.17, nominal df = 38, p = 0.1072).",
+    "bad": null
+  },
+  {
+    "text": "An unadjusted two-tailed test based on the t statistic used a bootstrap reference distribution (t = 1.48, nominal df = 49, p = 0.0625).",
+    "bad": null
+  },
+  {
+    "text": "An unadjusted two-tailed test based on the t statistic used a bootstrap reference distribution (t = 1.79, nominal df = 60, p = 0.0338).",
+    "bad": null
+  },
+  {
+    "text": "An unadjusted two-tailed test based on the t statistic used a bootstrap reference distribution (t = 2.10, nominal df = 71, p = 0.0169).",
+    "bad": null
+  },
+  {
+    "text": "An unadjusted two-tailed test based on the t statistic used a bootstrap reference distribution (t = 2.41, nominal df = 82, p = 0.0078).",
+    "bad": null
+  },
+  {
+    "text": "The unadjusted two-sided t test for group means yielded t(27) = 0.86. Levene’s test for equal variances gave p = 0.1709.",
+    "bad": null
+  },
+  {
+    "text": "The unadjusted two-sided t test for group means yielded t(38) = 1.17. Levene’s test for equal variances gave p = 0.1072.",
+    "bad": null
+  },
+  {
+    "text": "The unadjusted two-sided t test for group means yielded t(49) = 1.48. Levene’s test for equal variances gave p = 0.0625.",
+    "bad": null
+  },
+  {
+    "text": "The unadjusted two-sided t test for group means yielded t(60) = 1.79. Levene’s test for equal variances gave p = 0.0338.",
+    "bad": null
+  },
+  {
+    "text": "The unadjusted two-sided t test for group means yielded t(71) = 2.10. Levene’s test for equal variances gave p = 0.0169.",
+    "bad": null
+  },
+  {
+    "text": "The unadjusted two-sided t test for group means yielded t(82) = 2.41. Levene’s test for equal variances gave p = 0.0078.",
+    "bad": null
+  },
+  {
+    "text": "The unadjusted two-sided t test returned t = 0.86 with 27 degrees of freedom. The reported p = 0.1709 comes from a sensitivity analysis using the signed-rank test.",
+    "bad": null
+  },
+  {
+    "text": "The unadjusted two-sided t test returned t = 1.17 with 38 degrees of freedom. The reported p = 0.1072 comes from a sensitivity analysis using the signed-rank test.",
+    "bad": null
+  },
+  {
+    "text": "The unadjusted two-sided t test returned t = 1.48 with 49 degrees of freedom. The reported p = 0.0625 comes from a sensitivity analysis using the signed-rank test.",
+    "bad": null
+  },
+  {
+    "text": "The unadjusted two-sided t test returned t = 1.79 with 60 degrees of freedom. The reported p = 0.0338 comes from a sensitivity analysis using the signed-rank test.",
+    "bad": null
+  },
+  {
+    "text": "The unadjusted two-sided t test returned t = 2.10 with 71 degrees of freedom. The reported p = 0.0169 comes from a sensitivity analysis using the signed-rank test.",
+    "bad": null
+  },
+  {
+    "text": "The unadjusted two-sided t test returned t = 2.41 with 82 degrees of freedom. The reported p = 0.0078 comes from a sensitivity analysis using the signed-rank test.",
+    "bad": null
+  },
+  {
+    "text": "An unadjusted t test compared mean page counts (t(27) = 0.86, p = 0.1709). The record does not specify whether the test was one-sided or two-sided.",
+    "bad": null
+  },
+  {
+    "text": "An unadjusted t test compared mean page counts (t(38) = 1.17, p = 0.1072). The record does not specify whether the test was one-sided or two-sided.",
+    "bad": null
+  },
+  {
+    "text": "An unadjusted t test compared mean page counts (t(49) = 1.48, p = 0.0625). The record does not specify whether the test was one-sided or two-sided.",
+    "bad": null
+  },
+  {
+    "text": "An unadjusted t test compared mean page counts (t(60) = 1.79, p = 0.0338). The record does not specify whether the test was one-sided or two-sided.",
+    "bad": null
+  },
+  {
+    "text": "An unadjusted t test compared mean page counts (t(71) = 2.10, p = 0.0169). The record does not specify whether the test was one-sided or two-sided.",
+    "bad": null
+  },
+  {
+    "text": "An unadjusted t test compared mean page counts (t(82) = 2.41, p = 0.0078). The record does not specify whether the test was one-sided or two-sided.",
+    "bad": null
+  },
+  {
+    "text": "The observed t statistic for mean weight was 0.86 on 27 degrees of freedom. The two-sided p value was 0.1709, but the authors did not say whether it was adjusted or unadjusted.",
+    "bad": null
+  },
+  {
+    "text": "The observed t statistic for mean weight was 1.17 on 38 degrees of freedom. The two-sided p value was 0.1072, but the authors did not say whether it was adjusted or unadjusted.",
+    "bad": null
+  },
+  {
+    "text": "The observed t statistic for mean weight was 1.48 on 49 degrees of freedom. The two-sided p value was 0.0625, but the authors did not say whether it was adjusted or unadjusted.",
+    "bad": null
+  },
+  {
+    "text": "The observed t statistic for mean weight was 1.79 on 60 degrees of freedom. The two-sided p value was 0.0338, but the authors did not say whether it was adjusted or unadjusted.",
+    "bad": null
+  },
+  {
+    "text": "The observed t statistic for mean weight was 2.10 on 71 degrees of freedom. The two-sided p value was 0.0169, but the authors did not say whether it was adjusted or unadjusted.",
+    "bad": null
+  },
+  {
+    "text": "The observed t statistic for mean weight was 2.41 on 82 degrees of freedom. The two-sided p value was 0.0078, but the authors did not say whether it was adjusted or unadjusted.",
+    "bad": null
+  }
+]

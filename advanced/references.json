@@ -1,0 +1,30 @@
+{
+  "kw": [
+    "https://raw.githubusercontent.com/K-Dense-AI/scientific-agent-skills/e4e38c16181e688f379e7fbe287a9fae882b447d/skills/scientific-writing/SKILL.md",
+    "511a2096bebecd8cf0f8212b9d262d37154ae1ba566eb385d93ac968682edbd1"
+  ],
+  "nw": [
+    "https://raw.githubusercontent.com/Boom5426/Nature-Paper-Skills/59e5050bf8eb6158740959ed3073e71298d8eaba/skills/core/scientific-writing/SKILL.md",
+    "c379e9df9465ea0e69119e8c7ebdf77ef1c95997753fa3a3bfb958c3933a84ef"
+  ],
+  "soc": [
+    "https://raw.githubusercontent.com/bstellato/ai-teaching-skills/6d3f85726e7b0fedacc8a078e174161293777044/ai-socratic-tutor/SKILL.md",
+    "90e62cff194687baea2392304a84a62bd835b4627d19393806b3053ecbb29d07"
+  ],
+  "mr": [
+    "https://raw.githubusercontent.com/JushBJJ/Mr.-Ranedeer-AI-Tutor/ea29bcf196d28e70eb31100d00b108ebbacceb96/Mr_Ranedeer.txt",
+    "c09558416a1449f0a1260b0b08379dd02e96aa05117fbad9175f263caf3dc3c3"
+  ],
+  "ar": [
+    "https://raw.githubusercontent.com/Imbad0202/academic-research-skills/8fe2f06ed7059b66aa07f40e0ecbfdfb4189dfbb/academic-paper-reviewer/SKILL.md",
+    "ed7e169adfcb4c624b5500b4c3847af30e686690116fe346aadedbed5bf131d5"
+  ],
+  "pj": [
+    "https://raw.githubusercontent.com/Spark-To-Paper-Skills/paperjury/53c75e86285dc5b38e8d60c6eb0b0adaf4838250/SKILL.md",
+    "1cadaa77df17d052ff09f64f966d750f40d631c8749a62d7bd195c19de0c87b7"
+  ],
+  "kr": [
+    "https://raw.githubusercontent.com/K-Dense-AI/scientific-agent-skills/e4e38c16181e688f379e7fbe287a9fae882b447d/skills/peer-review/SKILL.md",
+    "a042ccdc76d3399431b9a6c4cd4f98968eab964b1c14baeea4d9e73de82c7d19"
+  ]
+}

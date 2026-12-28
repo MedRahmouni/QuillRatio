@@ -1,0 +1,28 @@
+# QuillRatio
+Offline academic research, scientific writing and teaching toolkit with 166 skills, 485 prompts, 36 discipline packs and printable classroom activities.
+Source prompts are English. French and Arabic translations are drafts. Scientific and statistical checks can fail. AI generation requires a separate assistant.
+DOI reserved at packaging. Verify registration before citation. https://doi.org/10.5281/zenodo.25668395
+- [QuillRatio · Research workspace](world.html)
+- [QuillRatio | Academic research, writing and teaching skills](finder.html)
+- [QuillRatio Learning Studio](learn.html)
+- [QuillRatio Bench](results.html)
+- [Research methods and literature review](guide/research.html)
+- [Academic writing and peer review responses](guide/write.html)
+- [Teaching, assessment and student practice](guide/teach.html)
+- [Manuscript review and numerical checks](guide/check.html)
+- [Health & life sciences starter packs](guide/health-life-sciences.html)
+- [Science & mathematics starter packs](guide/science-mathematics.html)
+- [Computing & engineering starter packs](guide/computing-engineering.html)
+- [Society & education starter packs](guide/society-education.html)
+- [Humanities & creative arts starter packs](guide/humanities-creative-arts.html)
+- [Business & interdisciplinary starter packs](guide/business-interdisciplinary.html)
+- [Academic skills and discipline guide](guide.html)
+- [QuillRatio · Academic research, writing and teaching tools](index.html)
+- [QuillRatio · Outils de recherche, de rédaction et d’enseignement](fr.html)
+- [QuillRatio · أدوات البحث والكتابة والتدريس](ar.html)
+- [QuillRatio · Worked projects](projects/index.html)
+- [Cite QuillRatio](citation/index.html)
+- [Teach a claim check in 20 minutes · QuillRatio](faculty/index.html)
+- [QuillRatio · Learner sheets · Fiches · أوراق المتعلم](quality13/learners.html)
+- [Catalog](discovery.json)
+- [Citation](CITATION.cff)

@@ -1,0 +1,140 @@
+{
+  "version": "0.1.0",
+  "evidence": {
+    "source": "Study A v1 · Methods and Table 2 row 1",
+    "setting": "internal",
+    "patients": 240,
+    "images": 960,
+    "testPatients": null,
+    "auroc": 0.84,
+    "lower": 0.78,
+    "upper": 0.9
+  },
+  "original": "External validation in 960 patients achieved AUROC 0.90.",
+  "revision": "Internal validation in 240 test patients achieved AUROC 0.84.",
+  "before": [
+    {
+      "id": "setting",
+      "quote": "External",
+      "offset": 0,
+      "status": "conflict",
+      "reason": "The selected evaluation is internal.",
+      "source": "Study A v1 · Methods and Table 2 row 1",
+      "fields": [
+        "setting"
+      ],
+      "values": [
+        "internal"
+      ],
+      "owner": "Author"
+    },
+    {
+      "id": "count",
+      "quote": "960 patients",
+      "offset": 23,
+      "status": "conflict",
+      "reason": "This exceeds the full patient cohort (240). It matches the image count.",
+      "source": "Study A v1 · Methods and Table 2 row 1",
+      "fields": [
+        "patients",
+        "images",
+        "testPatients"
+      ],
+      "values": [
+        240,
+        960,
+        null
+      ],
+      "owner": "Author"
+    },
+    {
+      "id": "auroc",
+      "quote": "AUROC 0.90",
+      "offset": 45,
+      "status": "conflict",
+      "reason": "The reported point estimate is 0.84. The claim uses an interval endpoint.",
+      "source": "Study A v1 · Methods and Table 2 row 1",
+      "fields": [
+        "auroc",
+        "lower",
+        "upper"
+      ],
+      "values": [
+        0.84,
+        0.78,
+        0.9
+      ],
+      "owner": "Author"
+    }
+  ],
+  "after": [
+    {
+      "id": "setting",
+      "quote": "Internal",
+      "offset": 0,
+      "status": "match",
+      "reason": "The selected evaluation is internal.",
+      "source": "Study A v1 · Methods and Table 2 row 1",
+      "fields": [
+        "setting"
+      ],
+      "values": [
+        "internal"
+      ],
+      "owner": "Author"
+    },
+    {
+      "id": "count",
+      "quote": "240 test patients",
+      "offset": 23,
+      "status": "unknown",
+      "reason": "No count for this population. Ask the author.",
+      "source": "Study A v1 · Methods and Table 2 row 1",
+      "fields": [
+        "testPatients",
+        "patients",
+        "images"
+      ],
+      "values": [
+        null,
+        240,
+        960
+      ],
+      "owner": "Author"
+    },
+    {
+      "id": "auroc",
+      "quote": "AUROC 0.84",
+      "offset": 50,
+      "status": "match",
+      "reason": "The reported point estimate is 0.84.",
+      "source": "Study A v1 · Methods and Table 2 row 1",
+      "fields": [
+        "auroc",
+        "lower",
+        "upper"
+      ],
+      "values": [
+        0.84,
+        0.78,
+        0.9
+      ],
+      "owner": "Author"
+    }
+  ],
+  "changes": [
+    {
+      "id": "setting",
+      "state": "resolved"
+    },
+    {
+      "id": "count",
+      "state": "needs evidence"
+    },
+    {
+      "id": "auroc",
+      "state": "resolved"
+    }
+  ],
+  "limits": "Exact field checks only. Unchecked prose, source accuracy, split integrity and scientific validity require human review. No manuscript was modified."
+}

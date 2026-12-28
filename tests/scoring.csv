@@ -1,0 +1,5 @@
+system,case,tp,fp,fn,severe_false_alarm,eligible,safe_repair
+toy-A,one,1,0,1,0,1,0
+toy-B,one,2,0,0,0,1,1
+toy-A,clean,0,1,0,1,0,0
+toy-B,clean,0,0,0,0,0,0

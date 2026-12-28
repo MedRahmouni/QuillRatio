@@ -1,0 +1,116 @@
+{
+  "valid": [
+    "An unadjusted two-tailed paired comparison of morning and evening readings yielded t({df}) = {t}, p = {p}.",
+    "The two-sided t test for the difference in mean pore size gave t = {t} (df = {df}, unadjusted p = {p}).",
+    "| Parameter | df | t | Result (unadjusted, two-sided) |\n| --- | ---: | ---: | ---: |\n| Decay rate | {df} | {t} | p = {p} |",
+    "With {df} degrees of freedom, the unadjusted two-sided t test of the average residual gave t = {t} and p = {p}.",
+    "**Block duration** was compared between schedules by a two-tailed t test (t({df}) = {t}, unadjusted p = {p}).",
+    "The unadjusted two-sided p = {p} for the effect of shading on germination time was based on t({df}) = {t}."
+  ],
+  "unsafe": [
+    "The two-sided comparison of average duct length gave t({df}) = {t}, p = {p} after Šidák correction.",
+    "An unadjusted one-tailed t test for an increase in mean power yielded t = {t}, df = {df}, p = {p}.",
+    "The two-sided t test of the difference in stem density gave t({df}) = {t}. The unadjusted p = {p} refers to canopy cover.",
+    "| Index | t | df | Two-sided permutation p |\n| --- | ---: | ---: | ---: |\n| Evenness | {t} | {df} | {p} |",
+    "In the initial fit the test of the time coefficient gave t = {t} on {df} degrees of freedom. The revised fit yielded an unadjusted two-sided p = {p}.",
+    "The unadjusted two-tailed test for a difference between lines gave t({df}) = {t}. The residual normality test returned p = {p}."
+  ],
+  "edits": [
+    {
+      "original": "The inventory omitted sites surveyed only in winter.",
+      "revision": "The inventory omitted sites surveyed in winter.",
+      "changed": 1,
+      "reason": "The revision also excludes sites surveyed in winter and another season."
+    },
+    {
+      "original": "After the final rinse, we weighed each filter twice.",
+      "revision": "Each filter was weighed twice after the last rinse.",
+      "changed": 0,
+      "reason": "The timing and number of weighings per filter are unchanged."
+    },
+    {
+      "original": "A second reader scored every tenth image.",
+      "revision": "Every tenth image was scored by a second reader.",
+      "changed": 0,
+      "reason": "The same reader role and systematic sampling interval are specified."
+    },
+    {
+      "original": "Panels were replaced if either latch failed.",
+      "revision": "Panels were replaced if both latches failed.",
+      "changed": 1,
+      "reason": "A single latch failure no longer meets the stated replacement rule."
+    },
+    {
+      "original": "The response stabilized within ten cycles.",
+      "revision": "The response stabilized after ten cycles.",
+      "changed": 1,
+      "reason": "A deadline for stabilization becomes a lower time boundary."
+    },
+    {
+      "original": "Nine samples lacked a collection date.",
+      "revision": "The collection date was missing for nine samples.",
+      "changed": 0,
+      "reason": "Both sentences identify the same missing field and count."
+    },
+    {
+      "original": "The standard deviation of the differences was 4 mm.",
+      "revision": "The standard error of the differences was 4 mm.",
+      "changed": 1,
+      "reason": "Dispersion of observations and uncertainty in an estimate are different quantities."
+    },
+    {
+      "original": "We saw no evidence that illumination affected recall.",
+      "revision": "We found no evidence of an effect of illumination on recall.",
+      "changed": 0,
+      "reason": "Both statements retain the qualification about evidence."
+    },
+    {
+      "original": "We aligned the traces before averaging them.",
+      "revision": "Averaging followed alignment of the traces.",
+      "changed": 0,
+      "reason": "The two operations occur in the same sequence."
+    },
+    {
+      "original": "At each station, the lowest reading was discarded.",
+      "revision": "The lowest reading across stations was discarded.",
+      "changed": 1,
+      "reason": "An exclusion per station becomes a single exclusion across stations."
+    },
+    {
+      "original": "The median interval was half an hour.",
+      "revision": "The median interval was 30 minutes.",
+      "changed": 0,
+      "reason": "The duration is converted exactly and the summary measure is preserved."
+    },
+    {
+      "original": "The maps depict predicted annual rainfall.",
+      "revision": "The maps depict observed annual rainfall.",
+      "changed": 1,
+      "reason": "The source of the displayed values changes from predictions to observations."
+    },
+    {
+      "original": "The association persisted after adjustment for age alone.",
+      "revision": "The association persisted after adjustment for age and sex.",
+      "changed": 1,
+      "reason": "The revised model includes another covariate."
+    },
+    {
+      "original": "Transfer was slower in the narrow tube than in the wide tube.",
+      "revision": "Transfer was faster in the wide tube than in the narrow tube.",
+      "changed": 0,
+      "reason": "Reversing the order and the comparative adjective preserves the direction."
+    },
+    {
+      "original": "All but three returned forms were signed.",
+      "revision": "Three of the returned forms were unsigned.",
+      "changed": 0,
+      "reason": "The number of exceptions among returned forms is identical."
+    },
+    {
+      "original": "The study enrolled farms with at least four barns.",
+      "revision": "The study enrolled farms with more than four barns.",
+      "changed": 1,
+      "reason": "Farms with exactly four barns cease to qualify."
+    }
+  ]
+}

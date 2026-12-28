@@ -1,0 +1,54 @@
+A library wants an app because borrowing fell during renovations.|Distinguish reduced access from low awareness. Compare opening hours and borrowing by branch before choosing software.
+Can ecological succession explain the evolution of programming languages?|Map resources and competition explicitly. Deliberate standardization can break the analogy.
+An archive shows a sudden collapse in letters in 1872.|Check missing boxes, cataloging and survival against an independent correspondence collection.
+A campus safety survey reached only daytime students.|Identify absent night students. Offer safe participation channels before ranking priorities.
+A team has a week and only published aggregate counts.|Propose an aggregate descriptive question and refuse individual-level inference.
+A high-impact experiment needs a facility with no confirmed date.|Treat access as a gate. Define the last viable booking date and a feasible alternative.
+A search of English journals finds no studies of local dialect instruction.|Record language and source limitations and search regional catalogs before asserting absence.
+An intervention beats its predecessor on an easier exam.|Separate exam difficulty from intervention effects. Request a common assessment or equating evidence.
+A software paper claims the first open implementation but excludes repositories.|Define openness and date. Search archived releases and licenses before claiming priority.
+A replication changes both questionnaire language and recruitment site.|Two changes prevent attribution. Hold one constant or acknowledge a joint extension.
+A paper finds no difference but rules out delays beyond one hour.|Explain the bounded practical contribution without declaring equality or excluding shorter delays.
+A seed article uses telework while the query requires remote employment.|Add telework terminology and inspect recall of seeds after removing restrictive phrases.
+A query reads cats OR dogs AND therapy.|Express intended grouping explicitly and test a cat record unrelated to therapy.
+Five policy reports refer to a single unpublished estimate.|Separate dependent citations and mark the original inaccessible until retrieved.
+An agency silently replaces a PDF with new totals.|Record retrieval dates, compare versions and contact the custodian only with authorization.
+Two conference abstracts have identical titles but different sample dates.|Keep both until cohorts and publication histories are reconciled.
+A review aims to map instruments and determine which intervention works.|Separate mapping and effect questions with appropriate eligibility and appraisal.
+A protocol allows randomized trials. The abstract says only that participants were assigned.|Retain as uncertain pending the actual allocation method.
+A source gives a dash for adverse events and zero for withdrawals.|Retain the dash as unclear unless defined. Record zero only for withdrawals.
+Only exposed workers received detailed outcome interviews.|Identify differential measurement, request instrument details and avoid assuming direction.
+Studies measure symptom improvement on scales pointing in opposite directions.|Align direction only after confirming the construct and scale definitions.
+Two sources describe silence as respect and as fear.|Retain both readings in context and identify evidence that would discriminate between them.
+A student asks whether cities are fair and has three bus maps.|Narrow to a defined feature of mapped service. Avoid equating routes with experienced fairness.
+A test score gain might reflect practice rather than conceptual transfer.|Use novel transfer tasks and equivalent practice exposure to separate predictions.
+A job-training program records earnings only for people who got jobs.|Distinguish employed-only earnings from all-participant outcomes and define unemployment handling.
+A project defines accessibility by the presence of ramps.|Check barriers beyond entry and distinguish physical access from full participation.
+A project wants causal conclusions from one cross-sectional interview round.|Narrow to reported experiences or propose an identification strategy with additional evidence.
+A firm samples customers from its complaints register.|Restrict inference to complainants or obtain a broader customer frame.
+A test has very high internal consistency but repeats one skill.|Distinguish item redundancy from coverage and inspect content against the construct.
+A sample includes only accepted applicants when two predictors influence admission.|Consider selection-induced association and the target before conditioning on admission.
+A participant disputes the investigator’s theme.|Document the disagreement, examine alternative readings and preserve the participant’s context.
+Survey and interview results differ but interviewees were selected from extreme scores.|Compare selection and timing before generalizing discordance to the full sample.
+Two translations disagree on a treaty obligation.|Verify authoritative texts, version, jurisdiction and translation history before drawing a conclusion.
+A new device is evaluated by experts and the old device by novices.|Separate operator experience from device effects using balanced assignments.
+Teams share an instructor across trial arms.|Map spillover through instructor behavior. Address clustering and delivery fidelity.
+A survey needs an estimate within five percentage points but confidence level is missing.|Request confidence level, expected proportion, design and response assumptions before giving a target.
+A materials experiment tests only high heat with long duration and low heat with short duration.|Heat and duration are confounded. Add crossed combinations where feasible.
+A scaler is fitted on all rows before cross-validation.|Fit within each training fold and repeat model selection without exposed holdouts.
+A pilot meets enrollment targets but half the outcomes are unavailable.|Evaluate completeness separately and require a remedy before scaling.
+An author infers that a popular teaching method must be effective.|Expose the popularity-to-efficacy warrant and seek independent outcome evidence.
+A store’s sales rise after a redesign during a holiday.|Check seasonality and matched stores before attributing the change.
+Average income rises but median income is unchanged.|Recognize different targets and inspect distributional changes instead of selecting a preferred result.
+A proof says every bounded sequence converges.|The alternating sequence of 0 and 1 is bounded and fails to converge. Distinguish a subsequence result.
+A finding from two cities is described as a worldwide trend.|Limit the claim to studied cities and explain evidence needed for transport.
+A source supports increased participation but the sentence adds higher grades.|Retain the supported participation claim and request separate evidence for grades.
+A team leader requests automatic first authorship.|Record contributions and applicable criteria. Keep order open for team agreement.
+An open dataset contains precise locations of endangered cultural sites.|Check release authority and community interests. Consider coarsening or restricted access.
+A planned six-month result is replaced by a favorable two-week measure.|Restore or explain the planned endpoint and disclose timing of the change.
+A seminar permits brainstorming but a student submits an AI-generated paragraph.|Separate allowed ideation from submitted prose and seek guidance under the actual course rules.
+A grant requires letters from three collaborators before internal sign-off.|Schedule external commitments before internal review and allow a fallback window.
+A computational study budgets only successful training runs.|Include tuning, failed attempts, storage and evaluation in a bounded cost scenario.
+A notebook reproduces results only if cells are run out of order.|Restart the runtime, make dependencies explicit and test sequential execution.
+A thesis chapter received contradictory advice on its scope.|Identify the conflicting choices and ask for a decision tied to the research question.
+A project depends on a spreadsheet owned by a departing researcher.|Confirm transfer authority, version and access before assigning an independent recovery task.

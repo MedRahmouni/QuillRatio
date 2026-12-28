@@ -1,0 +1,7 @@
+source,metric,value,level,low,high
+V1 T2,accuracy,0.875,,,
+V1 T2,sensitivity,0.8,,,
+V1 T2,specificity,0.95,,,
+V1 T3,auroc,0.84,95%,0.78,0.90
+V1 T4,p,0.08,,,
+V1 protocol,alpha,0.05,,,

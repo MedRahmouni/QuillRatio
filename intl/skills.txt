@@ -1,0 +1,166 @@
+S01|Définir un problème de recherche|تحديد مشكلة بحثية|problème terrain observation problématique|مشكلة ظاهرة بحثية ملاحظة|investigable practical problem
+S02|Transférer une théorie|نقل نظرية إلى سياق جديد|théorie cadre conceptuel modèle appliquer|نظرية إطار نظري تطبيق|theory context transfer
+S03|Examiner une anomalie|تفسير نتيجة شاذة|anomalie aberrante inattendue bizarre pic|شاذة غريبة مفاجئة متطرفة غير متوقعة|outlier surprising unexpected pattern
+S04|Établir les priorités locales|تحديد أولويات المجتمع|communauté habitants besoins participatif|مجتمع سكان احتياجات أولوية|residents community needs
+S05|Imaginer sous contraintes|اقتراح أفكار ضمن القيود|idées ressources limitées faisable contraintes|أفكار موارد محدودة إمكانات قيود|cheap feasible project idea resources
+S06|Choisir un sujet|اختيار موضوع البحث|sujet thème sélectionner idée comparer|اختيار موضوع مفاضلة مواضيع|choose topic select ideas
+S07|Cartographier les lacunes|تحديد الفجوات البحثية|lacune manque vide littérature inexploré|فجوة فجوات ثغرة أدبيات نقص بحثية|gap knowledge missing literature unanswered
+S08|Repérer les travaux proches|تحديد أقرب الدراسات|travaux proches similaires antérieurs|دراسات مشابهة سابقة أقرب|closest related research
+S09|Évaluer la nouveauté|اختبار أصالة الفكرة|originalité inédit nouveauté déjà fait|جدة أصالة جديد سبق|novel originality already done
+S10|Justifier une réplication|تبرير تكرار الدراسة|réplication répliquer refaire expérience|تكرار إعادة تجربة دراسة|replicate study rationale
+S11|Cerner la contribution|تحديد الإسهام العلمي|apport contribution valeur ajoutée|إسهام مساهمة إضافة علمية|contribution knowledge
+S12|Élargir le vocabulaire|توسيع مصطلحات البحث|synonymes descripteurs termes thésaurus|مرادفات مصطلحات مفردات كلمات مفتاحية|alternative terminology synonyms
+S13|Construire une requête|بناء استعلام بحث|requête booléen bases données équation recherche équation requête booléens opérateurs PubMed Scopus mots clés|استعلام قواعد بيانات معادلة استراتيجية بحث استعلام قاعدة محرك قواعد كلمات منطقية بحث|database query search string boolean boolean search strings databases keywords
+S14|Suivre les citations|تتبع الاستشهادات|cité citent chaîne références boule neige remonter références cités citations bibliographie|تتبع استشهد استشهادات أوراق لاحقة استشهادات مراجع اقتبس تبع|cited citation chaining follow papers snowball backward forward citing
+S15|Trouver la littérature grise|البحث في الأدبيات الرمادية|grise rapports non publiés rapports thèses organismes institutionnels|رمادية تقارير غير منشورة مؤسسات تقارير هيئات|grey gray literature unpublished government reports unpublished
+S16|Actualiser une recherche|تحديث البحث المرجعي|actualiser alerte mise jour veille actualiser veille alertes doublons mise jour|تحديث تنبيهات متابعة مستجدات تحديث تنبيه تكرار مكررة|update searches alerts refresh update alerts newer duplicate previous recent rerun
+S17|Préparer une revue systématique|إعداد بروتوكول مراجعة منهجية|revue systématique protocole portée prisma systématique protocole enregistrer critères|مراجعة منهجية بروتوكول نطاق بريزما تسجيل بروتوكول منهجية مسبقا|systematic review protocol scoping prospero systematic preregister
+S18|Sélectionner les études|فرز الدراسات|inclusion exclusion filtrer éligibilité trier résumés exclure retenir inclure tri titres résumés|إدراج استبعاد فرز اختيار معايير أهلية ملخصات فرز استبعاد إدراج عناوين ملخصات|screen abstracts include exclude screen include exclude abstracts criteria
+S19|Extraire les données|استخراج البيانات من الدراسات|extraire extraction grille tableau données articles grille extraire remplissage extractions données études|استخراج بيانات جدول تلخيص مقالات استخراج بيانات دراسات تعبئة|extract evidence grid compare notes extraction forms studies variables
+S20|Évaluer le risque de biais|تقييم خطر التحيز|risque biais qualité fiabilité étude biais crédibilité fiabilité conflits confiance|تحيز انحياز خطر جودة دراسات تحيز ثقة جودة مصداقية موثوقية|bias appraisal risk assess studies bias quality credibility reliable trust
+S21|Combiner les estimations|دمج التقديرات كميا|méta analyse hétérogénéité effets combiner combiner hétérogénéité pondérer agrégation|تحليل تلوي بعدي عدم تجانس دمج تأثيرات تجميع دمج تقديرات تغاير تلوي|meta analysis pool estimates heterogeneity heterogeneity combine pool effects
+S22|Synthétiser les interprétations|توليف التفسيرات النوعية|synthèse qualitative interprétation thèmes|توليف نوعي تفسيرات مواضيع|qualitative synthesis interpretations
+S23|Affiner la question|صياغة سؤال بحث محدد|question recherche large préciser resserrer délimiter resserrer large précise cibler délimiter|صياغة سؤال بحث تضييق واسع محدد تضييق واسع صياغة سؤال قابل محدد|narrow research question too broad narrow focused broad vague question
+S24|Formuler une hypothèse|صياغة فرضية قابلة للاختبار|hypothèse testable prédiction réfutable prédire prédiction réfutable tester hypothèses|فرضية فرضيات اختبار تنبؤ تنبؤ توقع فرضيات فحص|testable hypothesis predictions prediction hypothesis testable falsify
+S25|Préciser l’effet cible|تعريف الأثر المستهدف|estimand cible population effet quantité|أثر مستهدف كمية مجتمع تقدير|target effect estimate estimand
+S26|Clarifier un concept|تعريف المفهوم إجرائيا|concept définir opérationnaliser sens notion|مفهوم تعريف إجرائي معاني|define concepts operationalize
+S27|Choisir un plan d’étude|اختيار تصميم الدراسة|plan étude transversal longitudinal cohorte méthode choisir plan étude dispositif choisir stratégie|تصميم دراسة مقطعية طولية منهج أنسب تصميم مناسبة أختار نوع دراسة|design choose study type cohort choose study designs suitable feasible
+S28|Construire un échantillon|تصميم العينة|échantillonnage échantillon représentatif recrutement sondage échantillonnage recruter population tirage|معاينة عينة تمثيل اختيار سحب مشاركين عينة اختيار تجنيد مشاركين عشوائية|sample selection sampling frame representative representative recruit sampling participants
+S29|Valider la mesure|فحص صدق القياس وثباته|validité mesure fiabilité questionnaire échelle instrument accord|صدق ثبات مقياس استبيان قياس موثوقية|measurement reliability agreement questionnaire
+S30|Identifier un effet causal|تقييم العلاقة السببية|cause causalité confusion association corrélation attribuer causalité identifier confondant contrôle facteurs|سبب سببية ارتباط إرباك عوامل مربكة تسبب سببية تأثير سببي عوامل مربكة|attribute caused confounding causal observational assignment causal confounding rollout
+S31|Concevoir une étude qualitative|تصميم بحث نوعي|entretiens entrevue qualitatif codage thématique questions ouvertes entretiens semi directifs interroger enquêtés questions ouvertes terrain verbatim codage|نوعي مقابلات مقابلة ترميز محاور أسئلة مفتوحة مقابلات مقابلة مفتوحة نوعية ترميز ميدانية حوار|interview coding thematic transcripts interview qualitative coding open questions neutral
+S32|Croiser les méthodes|دمج المناهج المختلطة|mixte intégrer quantitatif qualitatif triangulation intégrer entretiens questionnaires quantitatif qualitatif|مختلطة دمج كمي نوعي تثليث دمج نوعي كمي مقابلات استبيان|mixed methods integrate interviews survey survey interview integrate combine
+S33|Critiquer une source primaire|نقد مصدر أولي|archives provenance témoignage journal intime lettre historique source primaire source archive date origine auteur témoin|أرشيف تاريخية يوميات رسائل وثيقة شاهد مصدر أولي مصدر وثيقة أصالة تاريخية أرشيف|historical diary letter archive trust provenance historical document provenance authenticity archive
+S34|Choisir les témoins|اختيار المجموعات الضابطة|témoin contrôle comparateur placebo contrôle expérience témoin comparateur|ضابطة مقارنة وهمي شاهد ضابطة شاهد مقارنة تجربة|control comparator baseline control experiment baseline comparator
+S35|Répartir les groupes|التوزيع العشوائي للمجموعات|répartir affecter tirage randomisation aléatoire groupes aléatoire affectation répartition groupes|توزيع تخصيص عشوائي مجموعات قرعة تخصيص توزيع مجموعات عشوائي|assign random allocation groups random assignment allocate groups
+S36|Planifier la taille d’échantillon|تحديد حجم العينة|taille échantillon puissance précision combien participants marge erreur combien taille puissance sujets précision effectif|حجم عينة قدرة قوة إحصائية كم مشارك دقة هامش خطأ حجم كم عدد كاف قوة عينة|power sample size how many participants enough observations participants power size
+S37|Concevoir un plan factoriel|تصميم تجربة عاملية|factoriel interaction facteurs|عاملي تفاعل عوامل|factorial interaction
+S38|Séparer entraînement et test|منع تسرب البيانات|fuite données apprentissage entraînement validation test séparation fuite apprentissage test patients validation entraînement|تسرب تسريب تدريب اختبار تحقق تقسيم بيانات تسرب تقسيم تدريب اختبار مرضى تحقق|train test data leakage split validation validation leakage model split train test
+S39|Décider après un pilote|تقييم الدراسة الاستطلاعية|pilote faisabilité poursuivre arrêter|استطلاعية تجريبية جدوى استمرار توقف|pilot feasibility proceed
+S40|Reconstruire un argument|إعادة بناء الحجة|prémisses argument raisonnement implicite prémisse conclusion argument logique|حجة مقدمات افتراض ضمني منطق مقدمات حجة استنتاج منطق|premise reconstruct argument assumption premises conclusion reasoning argument
+S41|Examiner les explications rivales|مقارنة التفسيرات البديلة|autres explications concurrentes alternatives|تفسير بديل تفسيرات منافسة|rival alternative explanations
+S42|Tester la robustesse|اختبار متانة النتائج|robustesse sensibilité variantes seuils solide robustesse hypothèses sensibilité|متانة حساسية صمود نتائج عتبات متانة حساسية نتائج استقرار|robustness sensitivity assumptions sensitivity stable robust assumptions
+S43|Vérifier une preuve|نقد برهان رياضي|preuve démonstration théorème contre exemple récurrence|برهان إثبات نظرية رياضية مثال مضاد استقراء|proof theorem counterexample induction
+S44|Ajuster la portée des affirmations|ضبط قوة الادعاء|exagérer affirmation justifiée prudence conclure|مبالغة ادعاء استنتاج تبرير أدلة|overclaim evidence supports claims
+S45|Vérifier les citations|التحقق من المراجع والاستشهادات|vérifier citation référence source inventée existe soutient référence étayer affirmation justifier appuyer propos|تحقق توثيق مرجع مراجع اقتباس وهمية استشهاد مصدر يدعم مراجع مرجع تدعم يدعم تثبت دليل جملة استشهاد فعلا كلام سند|verify citations source support references sources really support substantiate claims references
+S46|Décider des signatures|تحديد استحقاق التأليف|auteurs signature premier ordre coauteur crédit signature auteur ordre crédit contributions|تأليف مؤلفين ترتيب أسماء مساهمات مؤلف ترتيب أسماء مساهمة|authorship order credit authors order credit contributions
+S47|Gérer les données|إدارة البيانات وحمايتها|confidentialité anonymiser consentement stockage partage données anonymiser sensibles partage confidentialité conserver|خصوصية موافقة تخزين إخفاء هوية سرية خصوصية شخصية مشاركة بيانات حساسة حفظ|consent privacy stewardship sensitive privacy consent share anonymize
+S48|Vérifier les normes de rédaction|مراجعة معايير الإبلاغ|normes recommandations liste contrôle consort strobe|إبلاغ معايير إرشادات قائمة فحص|reporting guidelines standards
+S49|Encadrer l’IA en recherche|استخدام الذكاء الاصطناعي بمسؤولية|éthique IA recherche responsable|أخلاق ذكاء اصطناعي مسؤول بحث|responsible AI research ethics
+S50|Planifier les étapes|تخطيط مراحل المشروع|calendrier jalons délais planning échéancier rétroplanning calendrier échéances jalons délais|جدول زمني مراحل مواعيد خطة خطة مواعيد مراحل أسابيع إنجاز وقت|timeline milestones schedule backwards deadlines timeline weeks weekly targets schedule
+S51|Estimer le budget|تقدير ميزانية المشروع|budget coûts dépenses financement matériel frais coûts dépenses financement budget|ميزانية تكلفة تكاليف نفقات مصاريف تكاليف ميزانية منحة بنود سفر تمويل|budget costs resources costs grant funding travel expense
+S52|Reproduire une analyse|إعادة إنتاج التحليل|reproductibilité reproduire code environnement dépendances scripts|إعادة إنتاج تحليل تكرار كود بيئة برمجية|reproduce analysis environment dependencies
+S53|Préparer une réunion de suivi|التحضير لاجتماع الإشراف|réunion directeur encadrement suivi|اجتماع مشرف متابعة إشراف|supervisor meeting agenda
+S54|Transmettre un projet|تسليم المشروع|passation transmettre équipe départ projet transmettre passation départ relève équipe|تسليم نقل مشروع فريق تسليم انتقال فريق مغادرة|handover project successor takeover transfer leaving successor
+W01|Structurer le raisonnement|تنظيم الحجة المكتوبة|fil conducteur plan argument logique fil conducteur structure cohérence logique|هيكل تسلسل حجة كتابة منطق تسلسل منطق بناء حجة|argument outline logic structure outline argument structure storyline
+W02|Construire un paragraphe|بناء فقرة|paragraphe phrase principale|فقرة جملة رئيسية|paragraph topic sentence
+W03|Adapter au lectorat|تكييف النص للجمهور|vulgariser public lecteurs profanes simple|تبسيط جمهور قارئ متخصص|plain language public audience
+W04|Rédiger à partir des preuves|الكتابة انطلاقا من الأدلة|rédiger notes preuves brouillon|مسودة كتابة أدلة ملاحظات|draft from evidence notes
+W05|Relier les paragraphes|ربط الفقرات|transition enchaîner fluidité cohésion paragraphes|ترابط انتقال ربط فقرات سلاسة|transition flow paragraphs cohesion
+W06|Trouver un titre|صياغة عنوان|titre accrocheur article titre accrocheur informatif|عنوان بحث مقال عنوان عناوين جذاب|title article title informative catchy
+W07|Structurer le résumé|كتابة ملخص منظم|résumé structuré abstract mots limiter résumé structuré sections objectifs|ملخص منظم خلاصة كلمات ملخص منظم عناوين|abstract structured summary structured abstract headings
+W08|Rédiger un résumé narratif|كتابة ملخص سردي|résumé narratif non structuré|ملخص سردي|narrative abstract
+W09|Choisir des mots-clés|اختيار الكلمات المفتاحية|mots clés points forts indexation|كلمات مفتاحية فهرسة نقاط بارزة|keywords highlights
+W10|Ouvrir l’introduction|كتابة مقدمة مقنعة|introduction début accroche contexte motivation|مقدمة بداية تمهيد أهمية|introduction opening rationale
+W11|Présenter une lacune|وصف الفجوة في المقدمة|formuler lacune introduction|صياغة فجوة مقدمة|state gap introduction
+W12|Situer le cadre théorique|توضيح الموقع النظري|position théorique cadre courant|موقع إطار نظري|theoretical position
+W13|Énoncer l’apport|صياغة الإسهام العلمي|rédiger énoncé apport contribution|صياغة مساهمة علمية|contribution statement
+W14|Rédiger les objectifs|كتابة الأهداف والفرضيات|écrire objectifs hypothèses|أهداف فرضيات كتابة|write objectives hypotheses
+W15|Organiser la revue de littérature|تنظيم مراجعة الأدبيات|revue littérature synthèse thématique auteurs état art|مراجعة أدبيات دراسات سابقة تنظيم موضوعية|literature review related work integrate
+W16|Rapprocher les résultats divergents|مناقشة النتائج المتعارضة|résultats contradictoires désaccord divergent désaccord divergence opposés contradictoire concilier contradictions|نتائج متناقضة تعارض خلاف تناقض تعارض متضاربة نتائج مختلفة|conflicting findings disagree disagree inconsistent conflicting opposite reconcile
+W17|Reformuler avec attribution|إعادة الصياغة مع الإسناد|paraphraser reformuler plagiat citer propres mots reformulation recopier crédit emprunt|إعادة صياغة سرقة انتحال اقتباس كلماتي نقل إعادة صياغة اقتباس نسبة|paraphrase plagiarism own words paraphrase copy plagiarism credit
+W18|Comparer aux travaux antérieurs|مقارنة الأعمال السابقة|comparaison travaux antérieurs|مقارنة أعمال سابقة|compare prior work
+W19|Décrire le plan d’étude|وصف تصميم الدراسة|décrire conception plan méthodes|وصف تصميم منهجية|describe study design
+W20|Décrire la préparation des données|وصف معالجة البيانات|nettoyage données décrire transformation valeurs manquantes imputation|تنظيف معالجة قيم مفقودة تحويل بيانات وصف|preprocessing removed spikes missing imputed
+W21|Rédiger les méthodes statistiques|كتابة الطرق الإحصائية|méthodes statistiques modèle régression décrire analyse|طرق تحليل إحصائي انحدار وصف|statistical methods regression
+W22|Documenter les calculs|توثيق الحوسبة|logiciels versions paramètres reproductibilité code versions bibliothèques environnement logiciels matériel dépendances|برامج إصدارات معاملات توثيق نسخ برمجيات بيئة حاسوب إصدارات|software versions parameters hardware seeds versions packages software dependencies
+W23|Décrire la méthode qualitative|وصف المنهج النوعي|décrire entretiens méthode qualitative|وصف مقابلات أسلوب نوعي|describe qualitative methods
+W24|Présenter le flux de participants|عرض تدفق المشاركين|abandons attrition diagramme flux exclus perdus|انسحاب تسرب مشاركين استبعاد مخطط تدفق|participant flow dropout excluded
+W25|Présenter les effets|عرض تقديرات الأثر|taille effet estimation intervalle confiance présenter effet IC référence intervalle ajusté|فترة ثقة تقدير حجم تأثير عرض تقديرات أثر ثقة فاصل مرجعية|report effect estimate interval adjusted intervals reference effects ratios
+W26|Interpréter un résultat incertain|تفسير نتيجة غير دالة|non significatif nul absence effet incertitude zéro significatif nul non significative incertitude|غير دال دلالة صفر غياب تأثير دلالة معنوية دال فرق غير|nonsignificant no effect null statistically significant insignificant inconclusive null
+W27|Présenter les sous-groupes|عرض نتائج المجموعات الفرعية|sous groupes sensibilité analyse interaction|مجموعات فرعية حساسية تفاعل|subgroup sensitivity stratified breakdown
+W28|Présenter les thèmes qualitatifs|عرض النتائج النوعية|verbatim citations thèmes entretiens qualitatifs|اقتباسات مقابلات نتائج نوعية محاور|themes quotes findings
+W29|Commencer la discussion|بدء المناقشة|discussion premier paragraphe|مناقشة افتتاح|discussion opening
+W30|Expliquer le mécanisme|شرح الآلية|mécanisme explication interprétation|آلية تفسير|mechanism interpretation
+W31|Rédiger les limites|صياغة حدود الدراسة|limites faiblesses généralisation|قيود حدود تعميم نقاط ضعف|limitations generalization
+W32|Préciser les implications|توضيح الآثار العملية|recommandations implications politique pratique|توصيات تطبيق آثار عملية سياسة|policy implications
+W33|Conclure le texte|صياغة الخاتمة|conclusion conclure message final|خاتمة خلاصة استنتاج|conclusion ending
+W34|Préserver la voix|الحفاظ على صوت الكاتب|voix style personnel robotique auteur ton voix personnel style ressemble|أسلوب صوت كاتب شخصي آلي أسلوبي صوتي نبرة|voice style robotic sound like voice personal style
+W35|Alléger le texte|اختصار النص|concis raccourcir réduire mots répétitions longueur|اختصار تقليل كلمات تكرار إيجاز|shorten concise trim words
+W36|Harmoniser les termes|توحيد المصطلحات|terminologie termes incohérents cohérence sigles vocabulaire cohérent homogène termes harmoniser|مصطلحات توحيد اختصارات اتساق مصطلحات توحيد مصطلح اتساق مسميات|terminology consistency acronyms terminology consistent terms names
+W37|Contrôler la traduction|مراجعة دقة الترجمة|traduction fidélité traduire langue bilingue traduire sens traduction fidélité|ترجمة أمانة لغات دقة ترجمة معنى إنجليزية لغة|translation fidelity translation translated faithful
+W38|Corriger la langue|تصحيح اللغة|grammaire orthographe corriger ambiguïté phrase fautes temps accords conjugaison orthographe|قواعد لغة تدقيق نحو أخطاء أخطاء نحو قواعد إملاء|grammar proofreading clarity tense past present spelling grammar punctuation
+W39|Comparer deux versions|مقارنة مسودتين|comparer versions révision changement sens déformation modifié sens reformulation changements déformation|نسختين مسودات مقارنة معنى تغيير تحريف معنى تغير تعديل مقارنة صياغة|meaning drift compare drafts meaning changes edits rewrite drift
+W40|Choisir une figure|اختيار الرسم المناسب|graphique figure visualisation choix diagramme type graphique courbe barres tableau diagramme|اختيار رسم بياني شكل عرض أعمدة خطوط جدول خط اتجاه تمثيل تغير رسم مقارنة|choose chart graph plot plot chart line bar table visualize graph
+W41|Rédiger une légende|كتابة وصف الشكل|légende figure graphique|شرح تعليق شكل رسم|figure legend caption
+W42|Annoter un tableau|كتابة حواشي الجدول|notes tableau abréviations|جدول حاشية ملاحظات|table notes footnotes
+W43|Décrire une image accessible|كتابة نص بديل للشكل|texte alternatif lecteur écran accessibilité image texte alternatif lecteur aveugle accessibilité|نص بديل إتاحة صورة قارئ شاشة بديل وصف قارئ كفيف|alt text screen reader alt screen reader blind accessible
+W44|Repérer un graphique trompeur|كشف الرسم المضلل|graphique trompeur axe tronqué échelle|رسم مضلل محور مقياس|misleading chart axis
+W45|Choisir une revue|اختيار مجلة للنشر|revue soumettre publier journal lectorat choisir revue cible choisir publier journal soumettre|مجلة نشر اختيار مناسبة تقديم مجلة نشر مناسبة اختيار|journal fit where publish choose journal venue fit
+W46|Vérifier le dossier de soumission|مراجعة ملفات التقديم|soumission fichiers liste vérification joindre soumettre dépôt pièces dossier envoi vérifier|ملفات تقديم إرسال متطلبات إرسال تقديم مستندات متطلبات|submission checklist files portal submission upload files checklist
+W47|Écrire la lettre de soumission|كتابة خطاب التقديم|lettre accompagnement éditeur motivation|خطاب رسالة محرر تقديم|cover letter editor
+W48|Rédiger les déclarations|صياغة الإفصاحات|déclaration conflits intérêts financement|إفصاح تضارب مصالح تمويل|interest declarations funding
+W49|Décrire l’accès aux données|بيان إتاحة البيانات|disponibilité données partage accès|إتاحة بيانات مشاركة وصول|data availability statement
+W50|Trier les avis des rapporteurs|فرز تعليقات المحكمين|classer avis contradictoires rapports évaluateurs|تصنيف تعليقات محكمين متعارضة|reviewer comments triage
+W51|Répondre aux rapporteurs|الرد على المحكمين|réponse répondre évaluateurs relecteurs commentaires point rapporteurs réponse remarques évaluateur point commentaires|رد محكم مراجعين تعليقات مراجع نقطة ردود محكمين ملاحظات رد|reviewers response rebuttal responses reviewer comments point reply
+W52|Justifier un désaccord|تبرير الاختلاف مع المحكم|désaccord évaluateur refuser révision|اختلاف رفض اعتراض محكم|disagree reviewer decline
+W53|Vérifier les corrections|التحقق من التعديلات|vérifier modifications corrections révisions|تحقق تعديلات مراجعة تصحيحات|revision verification
+W54|Résumer la nouvelle soumission|تلخيص إعادة التقديم|resoumission soumettre nouveau modifications|إعادة تقديم تعديلات|resubmission summary
+W55|Structurer une thèse|تنظيم فصول الرسالة|thèse mémoire structure chapitres plan plan mémoire chapitres thèse structure|رسالة أطروحة فصول هيكل فصول رسالة ترتيب هيكل|thesis chapters structure thesis structure chapters
+W56|Préparer une demande de financement|إعداد مقترح تمويل|subvention financement projet proposition bourse avant projet mémoire proposition dossier|منحة تمويل مقترح مشروع مقترح خطة رسالة مشروع|grant proposal funding proposal prospectus dissertation
+W57|Écrire le chapitre bibliographique|كتابة فصل الدراسات السابقة|chapitre bibliographique littérature|فصل أدبيات دراسات سابقة|literature chapter
+W58|Rédiger le chapitre de méthode|كتابة فصل المنهجية|chapitre méthodologie thèse|فصل منهجية أطروحة|methods chapter
+W59|Intégrer les chapitres|ربط نتائج الفصول|discussion générale chapitres synthèse finale|دمج فصول مناقشة عامة|integrative discussion chapters
+W60|Préparer la soutenance|التحضير للمناقشة|soutenance jury défendre thèse oral|مناقشة دفاع لجنة رسالة|defense viva panel questions
+quillratio|Vérifier les chiffres|التحقق من الأرقام|statistique valeur p calcul incohérence vérifier nombres test|قيمة احتمالية تحقق أرقام إحصاء تناقض اختبار|p value numerical check
+quillratio-review|Évaluer un manuscrit|تحكيم مخطوطة|évaluer manuscrit rapport relecture article pairs|مخطوطة تقييم تحكيم بحث مراجعة نقدية|manuscript peer review
+T01|Expliquer progressivement|شرح مفهوم بالتدرج|expliquer simplement débutant notion|شرح تبسيط مفهوم مبتدئ|explain beginner simple
+T02|Vérifier les prérequis|تقييم المتطلبات السابقة|prérequis connaissances initiales niveau|معرفة سابقة متطلبات مستوى|prerequisites prior knowledge
+T03|Construire une analogie|بناء تشبيه|analogie métaphore comparaison|تشبيه استعارة مثال مقارن|analogy metaphor
+T04|Montrer un exemple résolu|تقديم مثال محلول|exemple corrigé résolu étapes|مثال محلول خطوات|worked example steps
+T05|Pratiquer le rappel|التدرب على الاسترجاع|réviser examen mémoriser rappel espacé cartes|مذاكرة امتحان مراجعة حفظ استرجاع متباعد بطاقات|study flashcards retrieval practice
+T06|Diagnostiquer un blocage|تشخيص صعوبة في الفهم|diagnostic bloqué comprendre difficulté élève|تشخيص صعوبة فهم تعثر طالب|diagnostic probe understanding
+T07|Donner un indice|تقديم تلميح تدريجي|indice aide sans réponse solution|تلميح مساعدة دون حل إجابة|hint without solution
+T08|Corriger une idée fausse|تصحيح مفهوم خاطئ|erreur confusion fausse idée préjugé mal compris|خطأ فهم خاطئ التباس اعتقاد|misconception confusion thinks mistake
+T09|Expliquer à un pair|التعلم بتعليم الآخرين|expliquer camarade enseigner pair reformuler|شرح زميل تعليم أقران|teach back explain peer
+T10|Raisonner face à l’incertitude|التفكير في عدم اليقين|incertitude confiance raisonnement incertitude certitude indices contradictoires|يقين ثقة استدلال أوازن واثق معلومات معلومتين ثقة يرجح ترجح مختلف يقين|reasoning uncertainty weigh confidence uncertainty evidence
+T11|Définir les objectifs pédagogiques|صياغة أهداف التعلم|objectifs apprentissage pédagogiques mesurables|أهداف تعلم قابلة قياس|learning outcomes objectives
+T12|Aligner objectifs et évaluation|مواءمة الأهداف والتقييم|alignement objectifs évaluation activités|مواءمة أهداف تقويم تقييم نشاط|alignment assessment objectives
+T13|Organiser le programme|تنظيم خطة المقرر|programme syllabus cours semaines séquence|مقرر خطة أسابيع منهج ترتيب|syllabus sequence
+T14|Rendre le cours inclusif|إتاحة التعلم للجميع|accessibilité inclusif handicap aménagement|شمول إتاحة إعاقة تيسيرات|inclusive accessible accommodations
+T15|Améliorer le cours|تحسين المقرر|améliorer cours enquête retours étudiants améliorer cours retours avis assiduité|تحسين مقرر ملاحظات طلبة تطوير تقييم مقرر تحسين|course improvement feedback attendance feedback course improve
+T16|Préparer un cours interactif|إعداد محاضرة تفاعلية|cours interactif leçon séance planifier|تخطيط درس محاضرة تفاعلية|interactive lecture lesson
+T17|Concevoir des diapositives|تصميم شرائح العرض|diapositives présentation support visuel|شرائح عرض تقديمي|slides presentation storyboard
+T18|Animer un séminaire|إدارة حلقة نقاش|séminaire discussion cas classe|ندوة نقاش حالة صف|seminar case discussion
+T19|Organiser un atelier pratique|تنظيم ورشة عملية|atelier travaux pratiques manipulation|ورشة عمل نشاط عملي|workshop hands on
+T20|Préparer un support accessible|إعداد ورقة عمل متاحة|fiche support accessible distribuer|ورقة عمل نشرة ميسرة|accessible handout worksheet
+T21|Planifier un examen|تخطيط اختبار|plan examen couverture épreuves|خطة اختبار جدول مواصفات|exam blueprint
+T22|Créer un QCM|إعداد أسئلة الاختيار المتعدد|qcm choix multiples distracteurs quiz réponses fausses distracteurs choix multiple qcm|اختيار متعدد بدائل مشتتات أسئلة متعدد بدائل مشتتات اختيار|multiple choice distractors quiz multiple choice distractors
+T23|Rédiger une question ouverte|صياغة سؤال مفتوح|question ouverte rédaction dissertation barème questions ouvertes examen justification|سؤال مفتوح مقالي مقالي مفتوحة اختبار إجابة|open ended question essay short answer open written question
+T24|Concevoir une tâche authentique|تصميم مهمة واقعية|tâche authentique évaluation réelle réel authentique épreuve pratique|مهمة واقعية تقييم أصيل واقعية مهنية مهمة|authentic assessment task real practice authentic assessed task
+T25|Contrôler la qualité d’un examen|فحص جودة الاختبار|qualité examen items ambiguïté difficulté|جودة امتحان صعوبة فقرات|exam audit difficulty
+T26|Créer une grille de notation|بناء سلم تقدير|grille notation barème critères niveaux évaluation barème grille critères niveaux notation|سلم تقدير rubric معايير تقييم درجات درجات سلم تقييم معايير مستويات|rubric grading criteria grading scoring rubric criteria
+T27|Harmoniser la notation|توحيد التصحيح|correcteurs harmoniser cohérence accord notes|مصححين تصحيح اتفاق توحيد درجات|graders consistency calibration
+T28|Formuler un retour constructif|تقديم تغذية راجعة|commentaires retour constructif copies feedback retour devoir commentaires constructifs|تغذية راجعة ملاحظات بناءة طالب تغذية راجعة تعليقات بناءة|feedback student comments actionable feedback comments
+T29|Organiser l’évaluation par les pairs|تقييم الأقران|pairs autoévaluation camarades évaluer|أقران ذاتي زملاء تقييم|peer assessment self evaluation
+T30|Examiner l’équité des retours|فحص عدالة الملاحظات|équité biais notation commentaires|عدالة تحيز ملاحظات|grading bias fairness
+T31|Fixer les attentes de supervision|تحديد توقعات الإشراف|attentes encadrement relation directeur|إشراف توقعات مشرف|supervision expectations
+T32|Accueillir un nouveau membre|تهيئة عضو جديد|accueil laboratoire nouveau intégration|مختبر انضمام باحث جديد|lab induction onboarding
+T33|Animer une réunion de recherche|إدارة اجتماع بحثي|réunion équipe laboratoire animer ordre jour|اجتماع فريق بحثي أعمال|research meeting group
+T34|Relancer un projet bloqué|إنقاذ مشروع متعثر|projet bloqué retard relancer|مشروع تعثر تأخر|stalled project rescue
+T35|Favoriser l’autonomie|تعزيز استقلالية الباحث|autonomie mentorat progressivement|استقلالية توجيه باحث|mentoring independence
+T36|Délimiter un mémoire|تحديد نطاق الرسالة|sujet thèse délimiter mémoire trop vaste|نطاق رسالة واسع تضييق أطروحة|thesis scope narrow
+T37|Répéter une proposition|التدرب على عرض المقترح|soutenance projet proposition simulation soutenance projet proposition encadrer|عرض مقترح مناقشة مشروع خطة مناقشة مقترح ماجستير جلسة أجهز طالب|proposal rehearsal pitch proposal defense rehearsal
+T38|Accompagner la révision d’un chapitre|توجيه مراجعة فصل|chapitre commentaires encadrer réécrire doctorant encadrer accompagner chapitre fil conducteur|فصل توجيه مراجعة توجيه طالب فصل مسودة|chapter coaching supervise student chapter coaching
+T39|Simuler une soutenance|محاكاة المناقشة|simulation soutenance questions jury blanc|محاكاة مناقشة أسئلة لجنة تدريب|mock defense viva practice
+T40|Finaliser le mémoire|إتمام الرسالة|terminer déposer mémoire calendrier final terminer thèse rédaction échéance|إنهاء تسليم أطروحة إتمام أطروحة موعد رسالة|finish dissertation thesis finish deadline submission
+T41|Lire un article de façon critique|قراءة بحث نقديا|lecture critique article comprendre argument|قراءة نقدية فهم مقال حجة|read paper understand
+T42|Critiquer une méthode|نقد المنهجية|critiquer méthodologie méthode étude méthode article hypothèses discuter|نقد منهجية طريقة دراسة حلقة افتراضات افتراضاته مساءلة منهجية إحصائي أسئلة اختيار|critique methods assumptions methods interrogate seminar
+T43|Lire un graphique|تفسير رسم بياني|interpréter lire courbe graphique incertitude|تفسير قراءة رسم بياني|interpret graph chart
+T44|Débattre des interprétations|مناقشة تفسيرات متنافسة|débat interprétations argumenter|مناظرة تفسيرات نقاش|debate interpretations
+T45|Animer un club de lecture|إدارة نادي قراءة علمية|club lecture article reproduction|نادي قراءة ورقة علمية|journal club
+T46|Définir les règles d’IA|وضع سياسة الذكاء الاصطناعي|règles IA générative utilisation autorisée cours permis usages interdits autorisé devoir étudiants IA préciser|قواعد سياسة ذكاء اصطناعي مسموح مقرر مسموح استخدام واجب ذكاء اصطناعي ممنوع|AI policy course rules acceptable permitted allowed AI policy students
+T47|Vérifier une réponse d’IA|تقييم إجابات الذكاء الاصطناعي|hallucination vérifier réponse IA sources|هلوسة تحقق إجابة ذكاء اصطناعي مصادر|AI hallucinations fact check
+T48|S’exercer à citer|التدرب على التوثيق|citation bibliographie style attribution plagiat attribuer enseigner citer plagiat|توثيق استشهاد مصادر سرقة علمية ينسبون ينسب نسبة صاحبها فكرة حرفيا أمانة نقل|citation attribution plagiarism credit cite attribution plagiarism activity
+T49|Évaluer la démarche|تقييم مسار العمل|portfolio traces démarche brouillons|ملف إنجاز مسودات تقييم خطوات|portfolio process assessment
+T50|Déclarer l’usage de l’IA|الإفصاح عن استخدام الذكاء الاصطناعي|déclarer usage IA transparence réflexion|إفصاح استخدام ذكاء اصطناعي شفافية|disclose AI reflection

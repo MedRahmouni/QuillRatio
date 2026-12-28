@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none';style-src 'unsafe-inline';script-src 'unsafe-inline';base-uri 'none';form-action 'none'"><title>QuillRatio · Universal Research Library</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f4ed;color:#163936;font:15px/1.55 system-ui,sans-serif}header{background:#103d39;color:white;padding:22px 5% 35px}header div,main{max-width:1320px;margin:auto}main{width:90%}nav,.row{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}strong{font:bold 25px Georgia}h1,h2{font:normal clamp(32px,4vw,53px)/1.1 Georgia;margin:32px 0 12px;letter-spacing:-1px}h2{font-size:35px;margin:8px 0 15px}h3{margin:18px 0 4px;font-size:16px}p{margin:6px 0 12px}header p,header a{color:#c4e4d7}header a{margin-left:10px}a{color:#12665b;text-underline-offset:3px}small,b{font:600 12px system-ui;color:#24695b;letter-spacing:.6px}button,input,select,textarea{font:inherit;color:inherit;border:1px solid #b6c9be;background:white;border-radius:8px;padding:10px;min-width:0;max-width:100%}button,select,summary{cursor:pointer}button:hover{background:#e6f3e9}button:focus-visible,:focus-visible{outline:3px solid #d78629}.bar{display:grid;grid-template-columns:2fr 1.5fr 1fr auto;gap:12px;background:white;padding:16px;border-radius:13px;margin:-18px 0 22px;box-shadow:0 5px 20px #2447370d}label{display:grid;gap:5px;font-size:13px;font-weight:600}input,select{font-size:15px;font-weight:400;width:100%}.layout{display:grid;grid-template-columns:minmax(260px,32%) 1fr;gap:20px;align-items:start}section,aside{min-width:0}section{background:white;border:1px solid #d5ded5;border-radius:14px;padding:clamp(15px,3vw,36px)}#list{max-height:78vh;overflow:auto;padding:4px}#list button{display:block;width:100%;text-align:left;padding:12px 14px;margin-bottom:6px;border-color:#dde2da}#list button.active,.accent{background:#07594f;color:white}.active small{color:#b7e7d7}#list small{display:block;font-size:11px;margin-top:4px}.accent:hover{background:#144c41}.case{background:#eff5ea;padding:16px;border-radius:8px;margin:16px 0}.case p{margin-bottom:4px}summary{color:#07594f;font-weight:600}textarea{width:100%;height:290px;resize:vertical;font:15px/1.55 system-ui;background:#fafbf8;margin:10px 0}#task{width:100%}footer{padding:18px 0 40px;font-size:13px}#status{color:#076251}#reset{align-self:end}ol{padding-left:22px}li{padding:2px 0}@media(max-width:800px){.bar{grid-template-columns:1fr 1fr}.layout{display:block}#list{max-height:210px;margin-bottom:16px}main{width:94%}.bar label:first-child{grid-column:1/-1}#reset{grid-column:1/-1}header{padding-bottom:28px}nav a{margin:0 10px 0 0}}
+</style></head>
+<body><header><div><nav><strong>◩ QuillRatio</strong><span><a href="../teach/Teach.html">Teach</a><a href="../write/Write.html">Write</a><a href="GUIDE.md">Guide</a><a href="../Studio.html">Verify & Review</a><a href="../bench/Bench.html">Bench</a></span></nav>
+<h1>Universal Research Library</h1><p>54 skills &nbsp; / &nbsp; 155 prompts &nbsp; / &nbsp; 10 research areas</p></div></header>
+<main><div class="bar"><label>What are you working on?<input id="query" type="search" placeholder="Try interview, proof, leakage, archive…"></label><label>Research area<select id="category"><option value="">All areas</option></select></label><label>My role<select id="role"></select></label><button id="reset">Reset</button></div>
+<div class="layout"><aside><div id="count" aria-live="polite"></div><div id="list"></div></aside>
+<section id="detail"><div class="row"><b id="meta"></b><a id="skill">Open SKILL.md</a></div>
+<h2 id="name"></h2><b>BRING</b><p id="inputs"></p><b>EXPECTED OUTPUT</b><p id="output"></p><details><summary>How this skill works</summary><ol id="steps"></ol></details>
+<div class="case"><b>TRY A FICTIONAL CASE</b><p id="case"></p><details id="answer"><summary>Show a possible response</summary><p id="solution"></p></details></div>
+<details id="practice"><summary>Practice on a new case</summary><p id="exercise"></p><details id="rubricBox"><summary>Instructor notes</summary><p id="rubric"></p></details></details>
+<label>Choose a task<select id="task"></select></label>
+<textarea id="prompt" aria-label="Prompt preview" readonly></textarea>
+<div class="row"><button class="accent" id="copy">Copy prompt</button><button id="save">Save as text</button><span id="status" role="status"></span></div></section></div>
+<footer>This page works offline. Copy a prompt, replace its bracketed fields and share only authorized material with your chosen assistant. Check sources and local course rules before using an answer.</footer></main>
+<script>
+const db=@@CATALOG@@, $=id=>document.getElementById(id), all=db.skills;
+let current,selected;
+for(const c of new Set(all.map(s=>s.category)))$('category').add(new Option(c,c));
+for(const r of Object.keys(db.roles))$('role').add(new Option(r,r));
+function preview(){
+ if(!current)return;
+ selected=current.prompts.find(p=>p.id===$('task').value);
+ $('prompt').value=db.roles[$('role').value]+'\n\n'+selected.text;
+ $('status').textContent='';$('prompt').scrollTop=0;
+ try{history.replaceState(null,'','#'+selected.id)}catch{}
+}
+function choose(s,id){
+ current=s;$('detail').hidden=false;
+ for(const btn of $('list').children)btn.classList.toggle('active',btn.id===s.id);
+ $('meta').textContent=s.id+' / '+s.category;$('name').textContent=s.name;
+ $('skill').href='skills/'+s.slug+'/SKILL.md';
+ for(const k of ['inputs','output','case'])$(k).textContent=s[k]+'.';
+ $('steps').replaceChildren();
+ for(const step of s.method.slice(0,-1).split('. ')){const li=document.createElement('li');li.textContent=step+'.';$('steps').append(li)}
+ $('answer').open=false;$('solution').textContent=s.answer;
+ $('practice').open=$('rubricBox').open=false;$('exercise').textContent=s.exercise;$('rubric').textContent=s.rubric;
+ $('task').replaceChildren();for(const p of s.prompts)$('task').add(new Option(p.id+' · '+p.title,p.id));
+ if(id)$('task').value=id;preview();
+}
+function filter(deep){
+ const q=$('query').value.toLowerCase().trim(),cat=$('category').value;
+ const found=all.filter(s=>(!cat||s.category===cat)&&[s.id,s.name,s.category,s.inputs,s.method,s.case,s.output,...s.prompts.map(p=>p.id+' '+p.title)].join(' ').toLowerCase().includes(q));
+ $('count').textContent=found.length+' skills · '+found.reduce((n,s)=>n+s.prompts.length,0)+' prompts';
+ $('list').replaceChildren();$('list').scrollTop=0;
+ for(const s of found){const btn=document.createElement('button');btn.id=s.id;btn.textContent=s.name;const label=document.createElement('small');label.textContent=s.category+' · '+s.prompts.length;btn.append(label);btn.onclick=()=>choose(s);$('list').append(btn)}
+ if(!found.length){current=null;$('detail').hidden=true;$('count').textContent='No matches. Try a shorter term or reset.';return}
+ const match=found.find(s=>s.prompts.some(p=>p.id===deep))||found[0];
+ choose(match,match.prompts.find(p=>p.id===deep||q&&(p.id+' '+p.title).toLowerCase().includes(q))?.id);
+ if(deep&&match!==found[0])$('list').scrollTop=$(match.id).offsetTop-$('list').firstChild.offsetTop;
+}
+$('role').onchange=$('task').onchange=preview;$('category').onchange=$('query').oninput=()=>filter();
+$('reset').onclick=()=>{$('query').value=$('category').value='';$('role').selectedIndex=0;filter()};
+$('copy').onclick=async()=>{try{await navigator.clipboard.writeText($('prompt').value);$('status').textContent='Copied '+selected.id}catch{$('prompt').select();$('status').textContent='Press Ctrl/Cmd+C to copy'}};
+$('save').onclick=()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([$('prompt').value],{type:'text/plain;charset=utf-8'}));a.download=selected.id+'-'+current.slug+'-'+$('role').value+'.txt';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1500)};
+const requestedRole=new URLSearchParams(location.search).get('role');
+if(Object.hasOwn(db.roles,requestedRole))$('role').value=requestedRole;
+filter(location.hash.slice(1));
+</script></body></html>

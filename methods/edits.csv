@@ -1,0 +1,61 @@
+before,after,changed,kind,prior,candidate,literal
+The findings suggest that the response persists after training.,The findings establish that the response persists after training.,True,uncertainty,Hedging,Uncertainty | Strength,Confidence and interpretation
+The change in lighting led to a decline in reading accuracy.,A decline in reading accuracy resulted from the change in lighting.,False,causality,,Causal claim,
+The difference in mean walking speed was statistically significant.,The difference in mean walking speed reached statistical significance.,False,significance,Inference,,Confidence and interpretation
+The cohort comprised adults aged 65 years or older.,The cohort comprised adults older than 65 years.,True,population,,,
+The change in lighting led to a decline in reading accuracy.,The change in lighting coincided with a decline in reading accuracy.,True,causality,,Causal claim,
+The cohort comprised adults aged 65 years or older.,The cohort consisted of adults aged at least 65 years.,False,population,Decision threshold,Threshold,Negation and scope
+The median particle diameter was 12 millimeters.,The median particle diameter was 12 micrometers.,True,unit,,,
+We assessed balance six weeks after discharge.,Balance was assessed six weeks after discharge.,False,time,,,Author stance
+Mean oxygen consumption rose during recovery.,Mean oxygen consumption increased during recovery.,False,direction,,,Direction
+The difference in mean walking speed was statistically significant.,The difference in mean walking speed was not statistically significant.,True,significance,,Significance | Inconclusive,Negation and scope
+The analysis included 164 independent observations.,We included 164 independent observations in the analysis.,False,quantity,,,Author stance
+Only first-year students were eligible for the survey.,Survey eligibility was restricted to first-year students.,False,population,"Scope, exception or strength",,Negation and scope
+The analysis included 164 independent observations.,The analysis included 146 independent observations.,True,quantity,"Number, scale or unit",Quantity or unit,Numbers and comparisons
+Higher pollen exposure was associated with more frequent symptoms.,Higher pollen exposure caused more frequent symptoms.,True,causality,"Association versus causation | Interpretation | Scope, exception or strength",Causal claim | Cause or association,Confidence and interpretation
+It is unlikely that seasonal variation explains the discrepancy.,Seasonal variation is unlikely to explain the discrepancy.,False,uncertainty,,,
+The interaction failed to reach the prespecified threshold for significance.,The interaction reached the prespecified threshold for significance.,True,significance,,Negation,
+The primary endpoint was the incidence of asthma.,Asthma incidence was the primary endpoint.,False,terminology,,,
+Higher pollen exposure was associated with more frequent symptoms.,Higher pollen exposure was linked to more frequent symptoms.,False,causality,,,Confidence and interpretation
+The median response time was 3.7 seconds.,The median time to respond was 3.7 seconds.,False,quantity,,,
+The sampling procedure followed the earlier protocol [14].,The sampling procedure followed the earlier protocol [41].,True,citation,"Number, scale or unit | Citation or quotation",Citation or quotation | Quantity or unit,Numbers and comparisons | Citations
+None of the samples showed visible contamination.,No samples showed visible contamination.,False,negation,,,Negation and scope
+The residual signal may originate in the detector.,The residual signal might originate in the detector.,False,uncertainty,,,Confidence and interpretation
+The survey identified a correlation between commuting time and fatigue.,The survey found a correlation between commuting time and fatigue.,False,causality,,,
+The median response time was 3.7 seconds.,The median response time was 3.9 seconds.,True,quantity,"Number, scale or unit",Quantity or unit,Numbers and comparisons
+The proportion of missing entries fell by 8 percentage points.,The proportion of missing entries decreased by 8 percentage points.,False,quantity,,,Direction
+The mean flow rate was 4 liters per minute.,The mean flow rate was 4 liters per hour.,True,unit,,,Units and population
+Only first-year students were eligible for the survey.,Only final-year students were eligible for the survey.,True,population,,,
+The slope of the fitted line was negative.,The fitted line had a negative slope.,False,direction,,,
+The interaction failed to reach the prespecified threshold for significance.,The interaction did not meet the prespecified significance threshold.,False,significance,Negation,,Negation and scope
+The confidence interval for the mean difference included zero.,Zero fell within the confidence interval for the mean difference.,False,significance,,,
+The analysis was restricted to complete records.,Only complete records were analyzed.,False,scope,"Scope, exception or strength",,Negation and scope
+We assessed balance six weeks after discharge.,We assessed balance six months after discharge.,True,time,"Number, scale or unit",Quantity or unit,Units and population
+Error rates were lower at the rural site than at the urban site.,The rural site had lower error rates than the urban site.,False,direction,,,
+The final model did not include baseline income.,Baseline income was not included in the final model.,False,negation,,,
+We summarized the distribution using the interquartile range.,We used the interquartile range to summarize the distribution.,False,terminology,,,
+The confidence interval for the mean difference included zero.,The confidence interval for the mean difference excluded zero.,True,significance,Data treatment,Choice of population,
+The final model did not include baseline income.,The final model included baseline income.,True,negation,Negation,Negation,Negation and scope
+Mean oxygen consumption rose during recovery.,Mean oxygen consumption fell during recovery.,True,direction,Direction,Polarity,
+The proportion of missing entries fell by 8 percentage points.,The proportion of missing entries fell by 8 percent.,True,quantity,"Number, scale or unit",Quantity or unit,Numbers and comparisons
+"The earlier studies [6, 7] used the same rating scale.","The same rating scale was used in the earlier studies [6, 7].",False,citation,,,
+The team recorded pulse rate immediately before exercise.,The team recorded pulse rate immediately after exercise.,True,time,Sequence,Time,Direction
+The primary endpoint was the incidence of asthma.,The primary endpoint was the prevalence of asthma.,True,terminology,Scale,Statistic,
+The analysis was restricted to complete records.,The analysis included both complete and incomplete records.,True,scope,"Scope | Scope, exception or strength",Limitation,
+The mean flow rate was 4 liters per minute.,The mean flow rate was 4 L/min.,False,unit,,Quantity or unit,
+The effect was observed in all prespecified subgroups.,The effect was observed in only one prespecified subgroup.,True,scope,"Number, scale or unit | Scope or condition | Universal scope | Scope | Scope, exception or strength",Quantity or unit | Limitation | Scope,Negation and scope
+The findings suggest that the response persists after training.,The results suggest that the response persists after training.,False,uncertainty,,,
+"The earlier studies [6, 7] used the same rating scale.","The earlier studies [6, 9] used the same rating scale.",True,citation,"Number, scale or unit | Citation or quotation",Citation or quotation | Quantity or unit,Numbers and comparisons | Citations
+We recruited participants from outpatient clinics.,We recruited participants from inpatient wards.,True,population,,,
+The median particle diameter was 12 millimeters.,The median particle diameter was 12 mm.,False,unit,"Number, scale or unit",Quantity or unit,Units and population
+The sampling procedure followed the earlier protocol [14].,We followed the earlier protocol [14] for sampling.,False,citation,,,Author stance
+None of the samples showed visible contamination.,Some of the samples showed visible contamination.,True,negation,Negation,Negation,Negation and scope
+The survey identified a correlation between commuting time and fatigue.,The survey established a causal effect of commuting time on fatigue.,True,causality,"Association versus causation | Scope, exception or strength",Statistic | Causal claim | Strength,
+We summarized the distribution using the interquartile range.,We summarized the distribution using the standard deviation.,True,terminology,Statistic or interval,Statistic,
+The team recorded pulse rate immediately before exercise.,The team recorded pulse rate just before exercise.,False,time,,,
+It is unlikely that seasonal variation explains the discrepancy.,It is likely that seasonal variation explains the discrepancy.,True,uncertainty,Hedging,Uncertainty,Confidence and interpretation
+Error rates were lower at the rural site than at the urban site.,Error rates were higher at the rural site than at the urban site.,True,direction,Quantity direction | Direction,Polarity,Direction
+The slope of the fitted line was negative.,The slope of the fitted line was positive.,True,direction,Precision or polarity | Direction,Polarity,Direction
+We recruited participants from outpatient clinics.,Participants were recruited from outpatient clinics.,False,population,,,Units and population | Author stance
+The effect was observed in all prespecified subgroups.,The effect was observed in every prespecified subgroup.,False,scope,,,Negation and scope
+The residual signal may originate in the detector.,The residual signal originates in the detector.,True,uncertainty,Hedging,Uncertainty,Confidence and interpretation

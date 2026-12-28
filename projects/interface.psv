@@ -1,0 +1,69 @@
+skip|Skip to the project|Aller au projet|انتقل إلى المشروع
+home|Workspace|Espace de travail|مساحة العمل
+language|Language|Langue|اللغة
+role|Role|Rôle|الدور
+Researcher|Researcher|Recherche|باحث
+Student|Student|Études|طالب
+Professor|Professor|Enseignement|أستاذ
+title|From evidence to a claim|Des sources à la conclusion|من الدليل إلى الاستنتاج
+tag|Worked projects|Projets guidés|مشاريع تطبيقية
+intro|Choose a question. Work through the evidence, revise a claim and try a changed case. All records here are fictional teaching material.|Choisissez une question. Examinez les données, révisez une affirmation et explorez une variante. Tous les documents sont fictifs et pédagogiques.|اختر سؤالًا وافحص الأدلة وراجع استنتاجًا ثم جرّب حالة معدّلة. جميع السجلات هنا خيالية أُعدّت للتعليم.
+open|Open project|Ouvrir le projet|افتح المشروع
+all|All projects|Tous les projets|كل المشاريع
+next|Continue|Continuer|متابعة
+back|Back|Retour|رجوع
+path|Project stages|Étapes du projet|مراحل المشروع
+stage1|Sources|Sources|المصادر
+stage2|Analysis|Analyse|التحليل
+stage3|Revision|Révision|المراجعة
+stage4|Transfer|Transfert|التطبيق
+evidence|Evidence record|Dossier de preuves|سجل الأدلة
+legend|Reading guide|Guide de lecture|دليل القراءة
+fiction|Fictional records for practice. These IDs are internal references. Never cite them as real studies.|Documents fictifs pour l’exercice. Ces codes sont internes. Ne les citez jamais comme études réelles.|سجلات خيالية للتدريب. المعرّفات مراجع داخلية. لا تستشهد بها كدراسات حقيقية.
+translation|Original English followed by a draft translation. Quote the original.|Original anglais suivi d’une traduction provisoire. Citez l’original.|النص الإنجليزي الأصلي ثم ترجمة أولية. اقتبس الأصل.
+reviewer|Pilot translation • no independent language review|Traduction pilote • sans révision linguistique indépendante|ترجمة تجريبية • دون مراجعة لغوية مستقلة
+pilot|Worked example • fictional evidence|Exemple guidé • données fictives|مثال تعليمي • أدلة خيالية
+cited|Evidence IDs|Identifiants des sources|معرّفات الأدلة
+plan|A design decision|Choix de méthode|قرار منهجي
+ask|Your task|Votre tâche|مهمتك
+steps|Worked reasoning|Raisonnement détaillé|خطوات الاستدلال
+draft|Flawed draft for review|Brouillon à corriger|مسودة تحتاج إلى تصحيح
+revise|Find the unsupported step. Rewrite the claim with source IDs, a limit and one plausible alternative.|Repérez le raisonnement fragile. Reformulez avec des identifiants de source, une limite et une autre explication plausible.|حدّد الخطوة غير المسندة. أعد الصياغة بمعرّفات المصادر وحدّ للاستنتاج وتفسير بديل معقول.
+comments|Reviewer’s note|Avis de relecture|ملاحظة المراجع
+product|Revised finding|Conclusion révisée|الاستنتاج المنقّح
+adapt|Change one condition|Modifier une condition|غيّر شرطًا واحدًا
+answer|Transfer reasoning|Raisonnement de transfert|استدلال التطبيق
+inputs|Record the question, analysis unit and one source ID. Identify a missing observation.|Notez la question, l’unité d’analyse et un identifiant de source. Relevez une observation manquante.|سجّل السؤال ووحدة التحليل ومعرّف مصدر واحد. حدّد ملاحظة ناقصة.
+reason|Compare two approaches. Record your chosen rule, apply it to the source rows and save the intermediate results.|Comparez deux approches. Notez votre règle, appliquez-la aux sources et conservez les résultats intermédiaires.|قارن بين نهجين. اكتب القاعدة التي اخترتها وطبّقها على السجلات واحتفظ بالنتائج الوسيطة.
+conclude|Carry your intermediate results into a new paragraph. Cite the rows behind each inference.|Réutilisez vos résultats intermédiaires dans un paragraphe. Citez les lignes de chaque inférence.|استخدم نتائجك الوسيطة في فقرة جديدة. اذكر السجلات التي يستند إليها كل استنتاج.
+retest|Revisit your rule. What survives the change and what must be revised?|Reprenez votre règle. Que reste-t-il et que faut-il réviser ?|أعد النظر في القاعدة. ما الذي يبقى صحيحًا وما الذي يجب تعديله؟
+previous|Your previous step|Étape précédente|خطوتك السابقة
+empty|No earlier note yet. Use the source record or return to the previous step.|Aucune note précédente. Consultez les sources ou revenez à l’étape précédente.|لا توجد ملاحظة سابقة. راجع السجلات أو عد إلى الخطوة السابقة.
+notes|Your evidence log|Votre carnet de preuves|سجلّ استدلالك
+privacy|Notes stay in this tab until reload. Download before leaving. Avoid personal data.|Les notes restent dans cet onglet jusqu’au rechargement. Téléchargez-les avant de partir. Évitez toute donnée personnelle.|تبقى الملاحظات في علامة التبويب حتى إعادة التحميل. نزّلها قبل المغادرة. تجنّب البيانات الشخصية.
+export|Download my notes|Télécharger mes notes|نزّل ملاحظاتي
+clear|Clear this project|Effacer ces notes|امسح ملاحظات المشروع
+confirm|Erase all four notes for this role and project?|Effacer les quatre notes de ce rôle et de ce projet ?|هل تريد حذف الملاحظات الأربع لهذا الدور والمشروع؟
+sample|Compare with a worked example|Comparer avec un exemple|قارن بالمثال المحلول
+studentMode|Follow course rules. If assistance is prohibited, stop. When permitted, make your own attempt first and seek feedback from your instructor.|Respectez le règlement du cours. Si l’aide est interdite, arrêtez-vous. Si elle est permise, commencez seul puis demandez un retour à votre enseignant.|اتبع قواعد المقرر. توقّف إذا كانت المساعدة ممنوعة. إن سُمِح بها حاول بنفسك أولًا ثم اطلب ملاحظات الأستاذ.
+researcherMode|Reproduce each finding from the raw rows before opening the example. Test the inference against one competing explanation.|Reproduisez chaque résultat à partir des lignes brutes avant d’ouvrir l’exemple. Testez une explication concurrente.|أعد إنتاج كل نتيجة من السجلات الأولية قبل فتح المثال. اختبر الاستنتاج أمام تفسير منافس.
+professorMode|Run a 20-minute exercise. Share only the learner sheet. Invite written or spoken reasoning before discussing the key.|Prévoyez un exercice de 20 minutes. Partagez uniquement la fiche élève. Recueillez des réponses écrites ou orales avant de discuter du corrigé.|خصّص 20 دقيقة. شارك ورقة المتعلم وحدها. اطلب استدلالًا مكتوبًا أو شفهيًا قبل مناقشة الحل.
+fac1|3 min · Invite a learner to name what one row can establish.|3 min · Demandez ce qu’une ligne permet d’établir.|3 دقائق · اطلب توضيح ما يمكن إثباته بسجل واحد.
+fac2|7 min · Ask pairs to compare their rules and justify one disagreement.|7 min · Faites comparer les règles en binômes et justifier un désaccord.|7 دقائق · اطلب من كل ثنائي مقارنة القواعد وتبرير نقطة اختلاف.
+fac3|5 min · Ask a peer to underline the exact unsupported words in the draft.|5 min · Faites souligner par un pair les mots sans appui dans le brouillon.|5 دقائق · اطلب من زميل تحديد الكلمات غير المسندة في المسودة.
+fac4|5 min · Collect one independent transfer answer. Ask which earlier decision mattered.|5 min · Recueillez une réponse individuelle à la variante. Quelle décision antérieure a compté ?|5 دقائق · اجمع إجابة فردية عن الحالة المعدّلة واسأل عن القرار السابق المؤثر.
+print|Print or save PDF|Imprimer ou enregistrer en PDF|اطبع أو احفظ بصيغة PDF
+sheet|Learner sheet|Fiche élève|ورقة المتعلّم
+key|Instructor key|Corrigé enseignant|دليل الأستاذ
+criteria|A defensible answer identifies the source, shows an intermediate step and limits the claim. Accept a different reading if supported. If reasoning is missing, ask which row would change it. The instructor decides any grade.|Une réponse solide identifie la source, montre une étape intermédiaire et limite la portée. Acceptez une autre lecture étayée. Si le raisonnement manque, demandez quelle ligne le modifierait. La note revient à l’enseignant.|تعيّن الإجابة المدعومة مصدرًا وتبيّن خطوة وسيطة وتقيّد الاستنتاج. اقبل قراءة بديلة مسندة. عند غياب التعليل اسأل عن السجل الذي قد يغيّره. يتولى الأستاذ قرار التقييم.
+sharing|Share this file alone. The full application also contains instructor examples.|Partagez ce fichier seul. L’application complète contient aussi les corrigés.|شارك هذا الملف وحده. يحتوي التطبيق الكامل أيضًا على أمثلة للأستاذ.
+related|Related skill IDs|Codes des compétences|معرّفات المهارات المرتبطة
+compare|Read in two languages|Lecture bilingue|قراءة بلغتين
+off|One language|Une seule langue|لغة واحدة
+control|Coated|Avec film|مغطى
+blank|Bare|Sans film|مكشوف
+time|20 min|20 min|20 دقيقة
+resetDone|Notes cleared.|Notes effacées.|مُسحت الملاحظات.
+fallback|Language unavailable. Using English.|Langue indisponible. Affichage en anglais.|اللغة غير متاحة. يُعرض النص الإنجليزي.
+downloads|Printable materials|Documents imprimables|مواد للطباعة
+nojs|Enable JavaScript to use the guided projects.|Activez JavaScript pour suivre les projets guidés.|فعّل جافاسكربت لاستخدام المشاريع الموجّهة.

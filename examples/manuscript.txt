@@ -1,0 +1,9 @@
+Abstract
+External validation achieved sensitivity 94% and specificity 80%, proving clinical benefit.
+Methods
+100 patients at one hospital split by patient into development and internal test. We selected the threshold maximizing F1 on the test set.
+Results
+Table 2 test: TP 16 FN 4 FP 1 TN 19.
+Accuracy 87.5%. AUROC 0.84 (95% CI 0.78–0.91).
+Discussion
+The model significantly outperformed usual care (p=0.08, prespecified two-sided alpha 0.05).

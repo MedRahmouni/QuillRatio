@@ -1,0 +1,193 @@
+id,split,domain,family,version,p_error,original,updated,guard,statcheck,decision
+dcde4f3bd8,development,Classification,1,clean,0,0,0,0,0,0
+d3e2d3cc0a,development,Classification,1,defective,1,0,1,1,1,1
+978084f56e,development,Classification,1,repaired,0,0,0,0,0,0
+1d0ece58ee,development,Classification,1,regression,1,0,1,1,1,1
+1b6a2e0cad,development,Classification,2,clean,0,0,0,0,0,0
+db610cea6d,development,Classification,2,defective,1,0,1,1,1,1
+d89907e713,development,Classification,2,repaired,0,0,0,0,0,0
+a01ffc9dca,development,Classification,2,regression,0,0,0,0,0,0
+2d307748cc,development,Classification,3,clean,0,0,0,0,0,0
+1c42585dbd,development,Classification,3,defective,1,0,1,1,1,1
+c4d3bf4f1a,development,Classification,3,repaired,0,0,0,0,0,0
+a6ee1729e7,development,Classification,3,regression,0,0,0,0,0,0
+9bbf63ee7e,development,Classification,4,clean,0,0,0,0,0,0
+f221135897,development,Classification,4,defective,1,0,1,1,1,1
+0825bbef44,development,Classification,4,repaired,0,0,0,0,0,0
+6d9061741a,development,Classification,4,regression,1,0,1,1,1,1
+411f294596,development,Segmentation,9,clean,0,0,0,0,1,0
+5431fecd82,development,Segmentation,9,defective,1,0,1,1,1,1
+aa47324ae7,development,Segmentation,9,repaired,0,0,0,0,1,0
+4ab2ba82e2,development,Segmentation,9,regression,0,0,0,0,1,0
+b55f5f0608,development,Segmentation,10,clean,0,0,0,0,0,0
+4c51906cd3,development,Segmentation,10,defective,1,0,1,1,1,1
+884d20787b,development,Segmentation,10,repaired,0,0,0,0,0,0
+c26bfb1e8d,development,Segmentation,10,regression,1,0,1,1,1,1
+92495b835b,development,Segmentation,11,clean,0,0,0,0,1,0
+eba0573d0f,development,Segmentation,11,defective,1,0,1,1,1,1
+d240b951db,development,Segmentation,11,repaired,0,0,0,0,1,0
+f1278364e2,development,Segmentation,11,regression,0,0,0,0,1,0
+b22ad00ebe,development,Segmentation,12,clean,0,0,0,0,0,0
+49c4fc0d07,development,Segmentation,12,defective,1,0,1,1,1,1
+02453bc386,development,Segmentation,12,repaired,0,0,0,0,0,0
+2484f477dd,development,Segmentation,12,regression,0,0,0,0,0,0
+2706a335f7,development,ML methodology,17,clean,0,0,0,0,1,0
+fa9dc50493,development,ML methodology,17,defective,1,0,1,1,1,1
+60dd42f565,development,ML methodology,17,repaired,0,0,0,0,1,0
+2c6bccc10f,development,ML methodology,17,regression,0,0,0,0,1,0
+bee401749d,development,ML methodology,18,clean,0,0,0,0,0,0
+f88c4fca6b,development,ML methodology,18,defective,1,0,1,1,1,1
+3d272cefdf,development,ML methodology,18,repaired,0,0,0,0,0,0
+a63dad91e2,development,ML methodology,18,regression,0,0,0,0,0,0
+6f03d10729,development,ML methodology,19,clean,0,0,0,0,1,0
+072bba9d88,development,ML methodology,19,defective,1,0,1,1,1,1
+edb1e1baa2,development,ML methodology,19,repaired,0,0,0,0,1,0
+69db3aa133,development,ML methodology,19,regression,1,0,1,1,1,1
+03198eece7,development,ML methodology,20,clean,0,0,0,0,0,0
+16a3e5e5f5,development,ML methodology,20,defective,1,0,1,1,1,1
+6c1d5354c4,development,ML methodology,20,repaired,0,0,0,0,0,0
+b0f04e4ffb,development,ML methodology,20,regression,0,0,0,0,0,0
+30ed15e6e1,development,Statistics,25,clean,0,0,0,0,1,0
+9bd50896ab,development,Statistics,25,defective,1,0,1,1,1,1
+b18a7b9734,development,Statistics,25,repaired,0,0,0,0,1,0
+1d7e37bdf7,development,Statistics,25,regression,1,0,1,1,1,1
+21a4188da5,development,Statistics,26,clean,0,0,0,0,0,0
+eece016d56,development,Statistics,26,defective,1,0,1,1,1,1
+40cc7742c9,development,Statistics,26,repaired,0,0,0,0,0,0
+eee00f8d2f,development,Statistics,26,regression,0,0,0,0,0,0
+ef631c53fe,development,Statistics,27,clean,0,0,0,0,1,0
+d8af231d84,development,Statistics,27,defective,1,0,1,1,1,1
+16c5d5ede1,development,Statistics,27,repaired,0,0,0,0,1,0
+101d8f9bd2,development,Statistics,27,regression,0,0,0,0,1,0
+bc60a1b022,development,Statistics,28,clean,0,0,0,0,0,0
+284d074ee2,development,Statistics,28,defective,1,0,1,1,1,1
+ca3ceeb011,development,Statistics,28,repaired,0,0,0,0,0,0
+1f145a42c0,development,Statistics,28,regression,1,0,1,1,1,1
+0d52b04467,development,Clinical prediction,33,clean,0,0,0,0,1,0
+36ed7bc519,development,Clinical prediction,33,defective,1,0,1,1,1,1
+8de4fd47da,development,Clinical prediction,33,repaired,0,0,0,0,1,0
+50f05b6e1e,development,Clinical prediction,33,regression,0,0,0,0,1,0
+08dac62980,development,Clinical prediction,34,clean,0,0,0,0,0,0
+a83f3318ca,development,Clinical prediction,34,defective,1,0,1,1,1,1
+5bb45ccf10,development,Clinical prediction,34,repaired,0,0,0,0,0,0
+a3cabcc773,development,Clinical prediction,34,regression,1,0,1,1,1,1
+80d20445ce,development,Clinical prediction,35,clean,0,0,0,0,0,0
+4d0deb6bf8,development,Clinical prediction,35,defective,1,0,1,1,1,1
+a3d1798dfe,development,Clinical prediction,35,repaired,0,0,0,0,0,0
+6ae8157e0a,development,Clinical prediction,35,regression,0,0,0,0,0,0
+42e868f471,development,Clinical prediction,36,clean,0,0,0,0,0,0
+04b3178792,development,Clinical prediction,36,defective,1,0,1,1,1,1
+a0019d5b09,development,Clinical prediction,36,repaired,0,0,0,0,0,0
+66e99641a3,development,Clinical prediction,36,regression,0,0,0,0,0,0
+7ae7943b38,development,General research,41,clean,0,0,0,0,0,0
+87eae4f843,development,General research,41,defective,1,0,1,1,1,1
+e965efb130,development,General research,41,repaired,0,0,0,0,0,0
+9dca06611c,development,General research,41,regression,0,0,0,0,0,0
+b2f4bc1494,development,General research,42,clean,0,0,0,0,0,0
+2a8dccfe6d,development,General research,42,defective,1,0,1,1,1,1
+800d69a42f,development,General research,42,repaired,0,0,0,0,0,0
+d00b0e1b4e,development,General research,42,regression,0,0,0,0,0,0
+c389d46ba0,development,General research,43,clean,0,0,0,0,1,0
+aa21e77980,development,General research,43,defective,1,0,1,1,1,1
+db4514523b,development,General research,43,repaired,0,0,0,0,1,0
+e38e25fbff,development,General research,43,regression,1,0,1,1,1,1
+a5949a04cf,development,General research,44,clean,0,0,0,0,0,0
+93e1d4e988,development,General research,44,defective,1,0,1,1,1,1
+37cc383674,development,General research,44,repaired,0,0,0,0,0,0
+6d70943962,development,General research,44,regression,0,0,0,0,0,0
+fca3a4f61e,test,Classification,5,clean,0,0,0,0,0,0
+e107458ad5,test,Classification,5,defective,1,0,1,1,1,1
+0cb2cccf7b,test,Classification,5,repaired,0,0,0,0,0,0
+3a4c89ffa6,test,Classification,5,regression,0,0,0,0,0,0
+f0c644c05b,test,Classification,6,clean,0,0,0,0,0,0
+5593e8faf8,test,Classification,6,defective,1,0,1,1,1,1
+c77a522013,test,Classification,6,repaired,0,0,0,0,0,0
+7f46c6f44e,test,Classification,6,regression,0,0,0,0,0,0
+e0b6213c30,test,Classification,7,clean,0,0,0,0,0,0
+ab5d21e66e,test,Classification,7,defective,1,0,1,1,1,1
+83c09a3ec6,test,Classification,7,repaired,0,0,0,0,0,0
+5f0f056a7a,test,Classification,7,regression,1,0,1,1,1,1
+b32571ecb7,test,Classification,8,clean,0,0,0,0,0,0
+105cb05cda,test,Classification,8,defective,1,0,1,1,1,1
+1b02dbd9e0,test,Classification,8,repaired,0,0,0,0,0,0
+5cbb237215,test,Classification,8,regression,0,0,0,0,0,0
+deb1d0439d,test,Segmentation,13,clean,0,0,0,0,1,0
+f37a6c390f,test,Segmentation,13,defective,1,0,1,1,1,1
+7960bbcc36,test,Segmentation,13,repaired,0,0,0,0,1,0
+4b02c9785f,test,Segmentation,13,regression,1,0,1,1,1,1
+c54cd2cdaf,test,Segmentation,14,clean,0,0,0,0,0,0
+c7df6e91e4,test,Segmentation,14,defective,1,0,1,1,1,1
+43c9370855,test,Segmentation,14,repaired,0,0,0,0,0,0
+256689d4f4,test,Segmentation,14,regression,0,0,0,0,0,0
+ca11c2c1c2,test,Segmentation,15,clean,0,0,0,0,0,0
+052218c237,test,Segmentation,15,defective,1,0,1,1,1,1
+c876c3bcd0,test,Segmentation,15,repaired,0,0,0,0,0,0
+36bef9d0da,test,Segmentation,15,regression,0,0,0,0,0,0
+6a357c612b,test,Segmentation,16,clean,0,0,0,0,0,0
+7ad84dbc0a,test,Segmentation,16,defective,1,0,1,1,1,1
+d42ccc493f,test,Segmentation,16,repaired,0,0,0,0,0,0
+acf8fd6aa4,test,Segmentation,16,regression,1,0,1,1,1,1
+2adb67b965,test,ML methodology,21,clean,0,0,0,0,0,0
+8932c6be2b,test,ML methodology,21,defective,1,0,1,1,1,1
+df5655ec27,test,ML methodology,21,repaired,0,0,0,0,0,0
+c465e44c23,test,ML methodology,21,regression,0,0,0,0,0,0
+c5674c1be2,test,ML methodology,22,clean,0,0,0,0,0,0
+0faf54b8f7,test,ML methodology,22,defective,1,0,1,1,1,1
+cfe52f9a77,test,ML methodology,22,repaired,0,0,0,0,0,0
+2ec8e81a2a,test,ML methodology,22,regression,1,0,1,1,1,1
+cea628df0f,test,ML methodology,23,clean,0,0,0,0,1,0
+b1583fe491,test,ML methodology,23,defective,1,0,1,1,1,1
+7225ec4688,test,ML methodology,23,repaired,0,0,0,0,1,0
+7cec7607a8,test,ML methodology,23,regression,0,0,0,0,1,0
+9f72082a65,test,ML methodology,24,clean,0,0,0,0,0,0
+9203a9e4a0,test,ML methodology,24,defective,1,0,1,1,1,1
+9cb8526cff,test,ML methodology,24,repaired,0,0,0,0,0,0
+0b7ceea056,test,ML methodology,24,regression,0,0,0,0,0,0
+2a850fbaae,test,Statistics,29,clean,0,0,0,0,1,0
+b70812d4c8,test,Statistics,29,defective,1,0,1,1,1,1
+418b0d54fd,test,Statistics,29,repaired,0,0,0,0,1,0
+55ecfee415,test,Statistics,29,regression,0,0,0,0,1,0
+2def99b366,test,Statistics,30,clean,0,0,0,0,0,0
+548104c07b,test,Statistics,30,defective,1,0,1,1,1,1
+b95f9029de,test,Statistics,30,repaired,0,0,0,0,0,0
+f8096d566c,test,Statistics,30,regression,0,0,0,0,0,0
+3771e5d1a3,test,Statistics,31,clean,0,0,0,0,1,0
+e424e734fd,test,Statistics,31,defective,1,0,1,1,1,1
+1d08294f11,test,Statistics,31,repaired,0,0,0,0,1,0
+1c1e7eb853,test,Statistics,31,regression,1,0,1,1,1,1
+37a2cda4d3,test,Statistics,32,clean,0,0,0,0,0,0
+b5dc24be12,test,Statistics,32,defective,1,0,1,1,1,1
+73356f94b5,test,Statistics,32,repaired,0,0,0,0,0,0
+103dfa3698,test,Statistics,32,regression,0,0,0,0,0,0
+b8c4f5db43,test,Clinical prediction,37,clean,0,0,0,0,1,0
+e60763aae7,test,Clinical prediction,37,defective,1,0,1,1,1,1
+9ef6bb6734,test,Clinical prediction,37,repaired,0,0,0,0,1,0
+34ee1d096a,test,Clinical prediction,37,regression,1,0,1,1,1,1
+061496d387,test,Clinical prediction,38,clean,0,0,0,0,0,0
+b024cf9b68,test,Clinical prediction,38,defective,1,0,1,1,1,1
+cfa863ea27,test,Clinical prediction,38,repaired,0,0,0,0,0,0
+44ac16d451,test,Clinical prediction,38,regression,0,0,0,0,0,0
+4684b1e60c,test,Clinical prediction,39,clean,0,0,0,0,1,0
+88703c420e,test,Clinical prediction,39,defective,1,0,1,1,1,1
+a98d5ce16e,test,Clinical prediction,39,repaired,0,0,0,0,1,0
+195aaa1141,test,Clinical prediction,39,regression,0,0,0,0,1,0
+9d90ad5d4f,test,Clinical prediction,40,clean,0,0,0,0,0,0
+67753b5fdf,test,Clinical prediction,40,defective,1,0,1,1,1,1
+debc254825,test,Clinical prediction,40,repaired,0,0,0,0,0,0
+20b80d8331,test,Clinical prediction,40,regression,1,0,1,1,1,1
+bef05b5d9c,test,General research,45,clean,0,0,0,0,0,0
+22ede1be29,test,General research,45,defective,1,0,1,1,1,1
+3763aa848b,test,General research,45,repaired,0,0,0,0,0,0
+cae6d4c581,test,General research,45,regression,0,0,0,0,0,0
+9a9382a4d9,test,General research,46,clean,0,0,0,0,0,0
+b15cf68507,test,General research,46,defective,1,0,1,1,1,1
+c60685502e,test,General research,46,repaired,0,0,0,0,0,0
+c0a35ebccb,test,General research,46,regression,1,0,1,1,1,1
+8790c70cc6,test,General research,47,clean,0,0,0,0,1,0
+806c30e69d,test,General research,47,defective,1,0,1,1,1,1
+9de6a4506e,test,General research,47,repaired,0,0,0,0,1,0
+357dc9b01e,test,General research,47,regression,0,0,0,0,1,0
+05cf57f9e1,test,General research,48,clean,0,0,0,0,0,0
+01a13c6813,test,General research,48,defective,1,0,1,1,1,1
+0761378e86,test,General research,48,repaired,0,0,0,0,0,0
+dbe50b56ac,test,General research,48,regression,0,0,0,0,0,0

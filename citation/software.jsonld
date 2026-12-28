@@ -1,0 +1,23 @@
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareSourceCode",
+  "name": "QuillRatio: An Open-Source, Multidisciplinary Toolkit for AI-Assisted Research, Academic Writing, Critical Review and Teaching",
+  "author": {
+    "@type": "Person",
+    "name": "Mohammed Rahmouni-Hassani",
+    "@id": "https://orcid.org/0009-0001-3369-2459"
+  },
+  "version": "1.0.0",
+  "programmingLanguage": [
+    "JavaScript",
+    "Python"
+  ],
+  "license": "https://www.apache.org/licenses/LICENSE-2.0",
+  "hasPart": {
+    "@type": "CreativeWork",
+    "name": "Eligible original academic and teaching material",
+    "license": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "description": "Offline software for exploring academic research, writing and teaching methods. Includes role-specific prompts, worked fictional exercises, printable classroom materials and local checks requiring human review.",
+  "identifier": "https://doi.org/10.5281/zenodo.25668395"
+}

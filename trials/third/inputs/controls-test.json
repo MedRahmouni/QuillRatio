@@ -1,0 +1,416 @@
+{
+  "valid": [
+    "Protein content differed on average by 1.4 g per serving between the recipes (two-sided t test, t({df}) = {t}, unadjusted p = {p}).",
+    "The contrast for time spent searching the menu was tested without a directional hypothesis (t({df}) = {t}, p = {p}, two-tailed and unadjusted).",
+    "We report the unadjusted two-sided test of the blank-corrected absorbance against zero, t({df}) = {t}, p = {p}.",
+    "The unadjusted two-sided test for a change in pupil diameter yielded t({df}) = {t}, p = {p}, comparing each volunteer with their own baseline.",
+    "In the secondary analysis, the coefficient of road gradient had t({df}) = {t} (two-sided test, unadjusted p = {p}).",
+    "The contrast between dry and soaked grain gave t({df}) = {t}, p = {p} under a two-tailed, unadjusted test of equal mean cooking times.",
+    "Compared with the plain handle, the ribbed handle gave a mean grip force difference of 3 N (paired t test, two-sided, unadjusted, t({df}) = {t}, p = {p}).",
+    "At the offshore buoy we tested the mean forecast error against zero (unadjusted two-tailed t test: t({df}) = {t}, p = {p}).",
+    "Time to first submission was compared by a two-sided independent-samples t test (t = {t}, df = {df}, unadjusted p = {p}).",
+    "For the experiment on tool wear, t = {t} and unadjusted p = {p} in the two-tailed comparison of mean edge recession (df = {df}).",
+    "The two-sided test of equality of mean seed counts per fruit gave an unadjusted p = {p} [t({df}) = {t}].",
+    "The two-sided comparison of mean avatar ratings yielded the following unadjusted result: *p* = {p}, *t* = {t}, *df* = {df}.",
+    "Corrosion depth: t({df})={t}; p={p} (unadjusted, two-tailed).",
+    "Appendix B. Test of the mean shift in the optical axis\n\n| unadjusted two-sided probability | residual df | Student statistic |\n|:--|--:|--:|\n| p = {p} | {df} | t = {t} |",
+    "The unadjusted two-tailed t test of the grain-boundary coefficient used df = {df}. Its observed statistic and probability were t = {t} and p = {p}, respectively.",
+    "At 405 nm the unadjusted two-sided result for the difference in reflectance was \\(t({df}) = {t},\\; p = {p}\\).",
+    "**Water activity** · paired measurements · two-sided test · unadjusted  \n`df = {df}`  `t = {t}`  `p = {p}`",
+    "The estimated slope for fractional cloud cover yielded t = {t}. The unadjusted p = {p} uses both tails of Student's t distribution with {df} degrees of freedom, as specified for the two-sided test.",
+    "We evaluated the offset between the two astrometric catalogues with a two-tailed test. For this unadjusted comparison, p = {p} corresponds to t = {t} on {df} d.f.",
+    "Table S4, note d. For the listed means of log auction duration the test is unadjusted and two-sided: df = {df}, p = {p}, t = {t}.",
+    "Uniaxial compression | two-sided Student test | p = {p} (unadjusted) | t({df}) = {t}",
+    "For the difference in reading level between grant abstracts, the unadjusted two-sided *t* test gave *t*({df}) = {t} and *p* = {p}.",
+    "**Schematic versus photograph, mean assembly errors.** With {df} residual degrees of freedom the contrast yielded \\(t = {t}\\) (unadjusted two-tailed \\(p = {p}\\)).",
+    "The null of no deviation from the advertised package weight yielded t = {t} on {df} df (p = {p} for an unadjusted, two-sided test)."
+  ],
+  "unsafe": [
+    "The mean error in the annotated route was tested for a decrease only (unadjusted directional t test, t({df}) = {t}, p = {p}).",
+    "Average tread loss was compared with the manufacturer's limit by an unadjusted two-sided t test (t({df}) = {t}). For compliance with the upper limit the one-sided result was p = {p}.",
+    "The contrast in return rates yielded t({df}) = {t} with two-sided p = {p} after adjustment by the Hochberg procedure.",
+    "Table 5. Contrast between retrieval methods\n\n| t (unadjusted) | df | two-sided result after Benjamini–Yekutieli adjustment |\n|--:|--:|:--|\n| {t} | {df} | p = {p} |",
+    "We calculated t({df}) = {t} for the difference in mean radius. The unadjusted two-sided p = {p} printed alongside it tests a difference in mean cross-sectional area.",
+    "The unadjusted two-sided test gave t = {t} on {df} df for the common slope and p = {p} for the difference between slopes.",
+    "Among the seeded plots t({df}) = {t} for the change from spring to autumn. Across both seeded and unseeded plots the unadjusted two-tailed test of this change returned p = {p}.",
+    "The t statistic and degrees of freedom were copied from the article, t({df}) = {t}. In our independent replication the unadjusted two-sided p = {p}.",
+    "Figure 2 labels the critical value for the unadjusted two-sided test as t({df}) = {t}. The observed result is given separately as p = {p}.",
+    "With the signs of all within-family contrasts randomly reassigned by family, the unadjusted two-tailed probability was p = {p} for t({df}) = {t}.",
+    "The unadjusted two-sided comparison of the average glucose signal yielded t({df}) = {t}. The value p = {p} is the significance of the corresponding rank-sum test supplied for heavily skewed data.",
+    "Mean queue length — t = {t} (df = {df}) for the unadjusted two-sided comparison. The probability in this row, p = {p}, is based on a simultaneous confidence procedure for comparison with a common control.",
+    "Using a two-sided t test with df = {df}, we obtained t = {t}. The unadjusted p = {p} is for the weighted contrast, whereas the statistic shown uses equal weights.",
+    "Test of the period effect (two-sided)\n\n| Analysis | Test detail |\n| --- | --- |\n| With carryover term | t({df}) = {t} |\n| Without carryover term | unadjusted p = {p} |",
+    "The manuscript reads ‘t({df}) = {t}’ in the paragraph on drainage. A marginal note reads ‘two-sided, unadjusted p = {p}’ but does not identify the analysis to which it belongs.",
+    "Raw two-tailed result for housing density: t({df}) = {t}. To protect against optional stopping, we report an anytime-valid p = {p} computed from the running maximum of the evidence process.",
+    "We report t({df}) = {t} from the regression with an intercept. The unadjusted two-sided p = {p} comes from fitting the line through the origin.",
+    "The null was rejected if the unadjusted two-sided probability fell below a boundary set in advance at p = {p}. The observed statistic for compass drift was t({df}) = {t}.",
+    "Estimation sample: t = {t} (df = {df}) for the loading on the first factor. Holdout sample: unadjusted two-sided p = {p} for that loading.",
+    "Given the observed t = {t}, df = {df}, an unadjusted two-sided p = {p} was obtained from the exact null distribution of the statistic over all cyclic shifts of the series.",
+    "**Conjunction test** — We give the statistic for the spatial contrast, t({df}) = {t}. The overall p = {p} is the larger of the unadjusted two-sided probabilities for the spatial and temporal contrasts.",
+    "The tabulated t({df}) = {t} tests the weekend effect at mean income. For the corresponding effect at the tenth income percentile, the unadjusted two-sided p = {p}.",
+    "One laboratory reported the unadjusted two-sided statistic as t({df}) = {t}. We combined evidence across all laboratories by the weighted inverse normal method, giving p = {p}.",
+    "Difference in mean score by completion status: t({df}) = {t}, unadjusted two-tailed p = {p}†.\n\n† All probabilities in this column are provisional placeholders copied from the mock table."
+  ],
+  "edits": [
+    {
+      "original": "The orchard contained 32 trees spread equally across four blocks.",
+      "revision": "Each of the four orchard blocks contained eight trees.",
+      "changed": 0,
+      "reason": "Equal allocation of 32 trees to four blocks gives eight per block."
+    },
+    {
+      "original": "The 40% reduction in water use was calculated relative to the drought year.",
+      "revision": "Water use fell to 40% of its drought-year level.",
+      "changed": 1,
+      "reason": "The original reduction leaves 60 percent of drought-year use. The revision leaves 40 percent."
+    },
+    {
+      "original": "The figures for 1998 are preliminary and subject to revision.",
+      "revision": "The figures for 1998 are provisional and may be revised.",
+      "changed": 0,
+      "reason": "The figures remain tentative and open to revision."
+    },
+    {
+      "original": "We assigned one of three color schemes at random to each web page.",
+      "revision": "We assigned one of three color schemes at random to each visitor.",
+      "changed": 1,
+      "reason": "The unit of randomization changes from a page to a person."
+    },
+    {
+      "original": "The thickness of the oxide layer can be inferred from the fringe spacing.",
+      "revision": "The oxide layer thickness was inferred from the fringe spacing.",
+      "changed": 1,
+      "reason": "A statement about what is possible becomes a report of what was done."
+    },
+    {
+      "original": "We treated the first day of snowfall as day zero.",
+      "revision": "Day zero was defined as the day on which snow first fell.",
+      "changed": 0,
+      "reason": "The time origin remains the first day with snow."
+    },
+    {
+      "original": "The protocol allowed the field team to postpone a count during fog.",
+      "revision": "The protocol required the field team to postpone a count during fog.",
+      "changed": 1,
+      "reason": "A permitted delay becomes compulsory."
+    },
+    {
+      "original": "The two nest boxes were occupied at different times during the season, with no overlap.",
+      "revision": "Both nest boxes were occupied at the same time during the season.",
+      "changed": 1,
+      "reason": "Occupancy changes from disjoint periods to overlapping periods."
+    },
+    {
+      "original": "The lattice repeats after a translation of 0.42 nm along the long axis.",
+      "revision": "Translating the lattice by 0.42 nm along its long axis leaves it unchanged.",
+      "changed": 0,
+      "reason": "Both formulations describe the same translational symmetry."
+    },
+    {
+      "original": "The registers contain no occupation for any apprentice under sixteen.",
+      "revision": "Occupations are missing from the registers for all apprentices younger than sixteen.",
+      "changed": 0,
+      "reason": "The same field is missing for the same age group."
+    },
+    {
+      "original": "The panels were cut from the center of a single sheet.",
+      "revision": "The panels were cut from the centers of several sheets.",
+      "changed": 1,
+      "reason": "The number of source sheets increases from one to several."
+    },
+    {
+      "original": "The journal had accepted the report by the time the registry closed.",
+      "revision": "The report had been submitted to the journal by the time the registry closed.",
+      "changed": 1,
+      "reason": "The revision only establishes submission by the deadline and drops confirmation of acceptance."
+    },
+    {
+      "original": "Each boat made a round trip between the two piers.",
+      "revision": "Each boat sailed from one pier to the other and back.",
+      "changed": 0,
+      "reason": "Every boat traversed the route in both directions."
+    },
+    {
+      "original": "The amount of ink left in the cartridge fell by three quarters.",
+      "revision": "One quarter of the initial amount of ink remained in the cartridge.",
+      "changed": 0,
+      "reason": "Removing three quarters leaves one quarter of the starting amount."
+    },
+    {
+      "original": "A value of zero indicates that the item was not presented.",
+      "revision": "A value of zero indicates that the item was presented but skipped.",
+      "changed": 1,
+      "reason": "The code changes from absence of presentation to absence of a response after presentation."
+    },
+    {
+      "original": "The survey covered six wards, including both riverside wards.",
+      "revision": "Both riverside wards were among the six wards covered by the survey.",
+      "changed": 0,
+      "reason": "The same total and included subset are retained."
+    },
+    {
+      "original": "The apparent change may be an artifact of the switch to digital logging.",
+      "revision": "The apparent change cannot be an artifact of the switch to digital logging.",
+      "changed": 1,
+      "reason": "A possible explanation is now ruled out."
+    },
+    {
+      "original": "The model without interactions was nested in the full model.",
+      "revision": "The full model contained the model without interactions as a special case.",
+      "changed": 0,
+      "reason": "The direction of model nesting remains the same."
+    },
+    {
+      "original": "Each pass through the text identified at least two new references.",
+      "revision": "Two new references were identified across all passes through the text.",
+      "changed": 1,
+      "reason": "A minimum for each pass is replaced by an exact total over all passes."
+    },
+    {
+      "original": "Newly constructed homes were exempt from the inspection fee for the first year.",
+      "revision": "During their first year, newly built homes were exempt from the inspection fee.",
+      "changed": 0,
+      "reason": "The type of fee, eligible homes and exemption period are preserved."
+    },
+    {
+      "original": "The payout depended on the rank of the team's score within its division.",
+      "revision": "The payout depended on the rank of the team's score across all divisions.",
+      "changed": 1,
+      "reason": "The pool of scores used for ranking expands to the entire competition."
+    },
+    {
+      "original": "At the two highest temperatures, the reaction reached equilibrium before the first reading.",
+      "revision": "Equilibrium preceded the first reading at both of the highest temperatures.",
+      "changed": 0,
+      "reason": "The same two temperatures and order of events are specified."
+    },
+    {
+      "original": "The area under the curve was estimated using trapezoids of unequal width.",
+      "revision": "Trapezoids of varying widths were used to estimate the area under the curve.",
+      "changed": 0,
+      "reason": "Both estimates use trapezoidal integration with nonuniform spacing."
+    },
+    {
+      "original": "The outcome was specified in an amendment filed before enrollment began.",
+      "revision": "The outcome was specified in an amendment filed while enrollment was under way.",
+      "changed": 1,
+      "reason": "The amendment moves from before recruitment to the recruitment period."
+    },
+    {
+      "original": "The per-capita estimates use the population at the midpoint of the year.",
+      "revision": "The per-capita estimates use the population averaged over the year.",
+      "changed": 1,
+      "reason": "A count on a particular date is replaced by an average over time."
+    },
+    {
+      "original": "We measured how far the shoreline had moved inland since 1980.",
+      "revision": "We measured the inland displacement of the shoreline since 1980.",
+      "changed": 0,
+      "reason": "Both descriptions measure the same movement over the same interval."
+    },
+    {
+      "original": "Half of the 46 responses were submitted electronically.",
+      "revision": "Of the 46 responses, 23 were submitted electronically.",
+      "changed": 0,
+      "reason": "Half of 46 is 23 and the submission mode is unchanged."
+    },
+    {
+      "original": "Differences in fuel efficiency were attributable only in part to vehicle mass.",
+      "revision": "Differences in fuel efficiency were attributable entirely to vehicle mass.",
+      "changed": 1,
+      "reason": "Vehicle mass is now claimed to provide the whole explanation."
+    },
+    {
+      "original": "The city reimbursed the laboratory for the cost of testing.",
+      "revision": "The laboratory was reimbursed by the city for testing costs.",
+      "changed": 0,
+      "reason": "The payer, recipient and covered expense agree."
+    },
+    {
+      "original": "Candidates were invited for a second interview unless their scores fell below the cutoff.",
+      "revision": "Candidates were invited for a second interview unless their scores fell at or below the cutoff.",
+      "changed": 1,
+      "reason": "A candidate exactly at the cutoff now falls within the exception."
+    },
+    {
+      "original": "The humidity sensor was calibrated against a reference instrument before deployment.",
+      "revision": "The humidity sensor was used to calibrate a reference instrument before deployment.",
+      "changed": 1,
+      "reason": "The instrument being calibrated and the reference exchange roles."
+    },
+    {
+      "original": "The library lends the original maps for display only.",
+      "revision": "The original maps may be borrowed from the library solely for display.",
+      "changed": 0,
+      "reason": "Display remains the sole authorized purpose of the loan."
+    },
+    {
+      "original": "The team coded the first recorded address as the place of birth.",
+      "revision": "The team verified that the first recorded address was the place of birth.",
+      "changed": 1,
+      "reason": "An operational coding decision becomes an assertion of independent confirmation."
+    },
+    {
+      "original": "The manuscript attributes the design of the oldest surviving bridge to an unnamed engineer.",
+      "revision": "According to the manuscript, an engineer whose name is not given designed the oldest surviving bridge.",
+      "changed": 0,
+      "reason": "The attribution remains in the manuscript and the engineer remains unnamed."
+    },
+    {
+      "original": "The question referred to visits in the previous calendar year.",
+      "revision": "The question referred to visits in the preceding twelve months.",
+      "changed": 1,
+      "reason": "A fixed calendar period is replaced with a rolling window."
+    },
+    {
+      "original": "The proportion of unfilled seats was computed separately for each departure.",
+      "revision": "We calculated the fraction of seats left vacant on each departure.",
+      "changed": 0,
+      "reason": "Both measures use the departure as the unit for the vacancy fraction."
+    },
+    {
+      "original": "Adding elevation to the model did not improve prediction on new sites.",
+      "revision": "Adding elevation to the model made prediction on new sites worse.",
+      "changed": 1,
+      "reason": "A lack of improvement also allows unchanged performance, which the revision excludes."
+    },
+    {
+      "original": "The district's western boundary follows the course of the river.",
+      "revision": "The course of the river defines the western boundary of the district.",
+      "changed": 0,
+      "reason": "The same natural feature marks the district's western edge."
+    },
+    {
+      "original": "No row in the matrix sums to more than one.",
+      "revision": "The sum of the entries in each row of the matrix is at most one.",
+      "changed": 0,
+      "reason": "Every row sum has the same inclusive upper bound."
+    },
+    {
+      "original": "The scale was completed by the children with help from a parent.",
+      "revision": "The scale was completed by a parent on behalf of the children.",
+      "changed": 1,
+      "reason": "Parent-assisted self-report is replaced by a proxy report."
+    },
+    {
+      "original": "The canoe could carry the crew and an additional 90 kg of cargo.",
+      "revision": "In addition to the crew, the canoe could carry 90 kg of cargo.",
+      "changed": 0,
+      "reason": "Cargo capacity is specified separately from the weight of the crew."
+    },
+    {
+      "original": "The students selected which of two proofs they preferred.",
+      "revision": "The students selected which of two proofs they believed to be correct.",
+      "changed": 1,
+      "reason": "A preference judgment is replaced by a judgment of correctness."
+    },
+    {
+      "original": "The design included an untreated group at every site.",
+      "revision": "Each site had a group that received no treatment.",
+      "changed": 0,
+      "reason": "An untreated group is retained for every site."
+    },
+    {
+      "original": "In the simulation, the arrival process was assumed to be stationary.",
+      "revision": "In the simulation, the arrival process was shown to be stationary.",
+      "changed": 1,
+      "reason": "A modeling assumption is now presented as an established property."
+    },
+    {
+      "original": "We rounded each line item to the nearest cent before summing.",
+      "revision": "We rounded only the final sum of the line items to the nearest cent.",
+      "changed": 1,
+      "reason": "Rounding moves from individual entries to the total and can change the result."
+    },
+    {
+      "original": "Measurements were taken every six hours over two days.",
+      "revision": "Measurements were taken at six-hour intervals over a 48-hour period.",
+      "changed": 0,
+      "reason": "The duration and sampling interval agree."
+    },
+    {
+      "original": "The editor restored the sentences that had been struck out in the first draft.",
+      "revision": "The editor reinstated the sentences deleted from the first draft.",
+      "changed": 0,
+      "reason": "The same deleted sentences were returned to the text."
+    },
+    {
+      "original": "All units were offered for rent, although several attracted no applications.",
+      "revision": "All units were offered for rent, and each attracted at least one application.",
+      "changed": 1,
+      "reason": "The revision eliminates the reported exceptions to receiving applications."
+    },
+    {
+      "original": "The reconstruction treats missing fragments as gaps in the text.",
+      "revision": "The reconstruction silently fills missing fragments with conjectured words.",
+      "changed": 1,
+      "reason": "Editorial conjectures replace the visible gaps left by absent text."
+    },
+    {
+      "original": "The contract took effect on the first day of the month following signature.",
+      "revision": "The contract became effective on the first day of the month after it was signed.",
+      "changed": 0,
+      "reason": "The same calendar rule sets the effective date."
+    },
+    {
+      "original": "In this cohort, prior work experience predicted completion even after controlling for grades.",
+      "revision": "In this cohort, prior work experience predicted completion only before controlling for grades.",
+      "changed": 1,
+      "reason": "The adjusted association is asserted in the original and denied in the revision."
+    },
+    {
+      "original": "The borehole reached bedrock at a depth of 17.5 m below ground level.",
+      "revision": "Bedrock was encountered in the borehole 17.5 m beneath the ground surface.",
+      "changed": 0,
+      "reason": "The depth, reference surface and material encountered are retained."
+    },
+    {
+      "original": "The denominator included journeys for which no fare was charged.",
+      "revision": "The denominator excluded fare-free journeys.",
+      "changed": 1,
+      "reason": "Journeys with a zero fare change from included to excluded."
+    },
+    {
+      "original": "On the map, parcels sharing a corner but no edge are treated as neighbors.",
+      "revision": "Parcels touching only at a corner count as neighbors on the map.",
+      "changed": 0,
+      "reason": "Corner contact alone remains sufficient for adjacency."
+    },
+    {
+      "original": "The trial runs produced a sawtooth pattern with a period of twelve frames.",
+      "revision": "The sawtooth pattern in the trial runs repeated every twelve frames.",
+      "changed": 0,
+      "reason": "The description of the waveform and its repeat interval is retained."
+    },
+    {
+      "original": "The crossing time was recorded to the nearest tenth of a second.",
+      "revision": "The crossing time was recorded to the nearest hundredth of a second.",
+      "changed": 1,
+      "reason": "The recording increment becomes ten times finer."
+    },
+    {
+      "original": "The original timetable allowed a minimum layover of 45 minutes.",
+      "revision": "Under the original timetable, layovers could be no shorter than 45 minutes.",
+      "changed": 0,
+      "reason": "Both statements impose the same inclusive lower bound on layovers."
+    },
+    {
+      "original": "The data sharing agreement has been drafted but remains unsigned.",
+      "revision": "The data sharing agreement has been signed but has yet to take effect.",
+      "changed": 1,
+      "reason": "The reported status changes from an unsigned draft to an executed agreement."
+    },
+    {
+      "original": "We drew a separate bootstrap sample of firms within each industry.",
+      "revision": "We drew a bootstrap sample of industries and retained every firm in each selected industry.",
+      "changed": 1,
+      "reason": "The resampled units change from firms within strata to whole industry clusters."
+    },
+    {
+      "original": "The ridge separates the valley to the north from the plain to the south.",
+      "revision": "North of the dividing ridge lies the valley, and south of it lies the plain.",
+      "changed": 0,
+      "reason": "The ridge separates the same two landforms in the same orientation."
+    }
+  ]
+}

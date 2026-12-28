@@ -1,0 +1,36 @@
+medicine|Before rescheduling, 12 of 100 appointments were missed. Afterward, 8 of 100 were missed. Median wait fell from 14 to 9 days. Reminder texts began at the same time. Patient IDs are unavailable.
+nursing-allied-health|Day staff documented 18 of 20 handovers. Night staff documented 9 of 15. Five unsigned night forms contain completed notes. Decide what counts as completion.
+public-health|North has 400 of 500 residents within a ten-minute walk, South 600 of 1,000. The map omits a footbridge in South.
+biology-ecology|Plot A yielded 12 species in four morning visits. Plot B yielded nine in one afternoon visit. Two species were seen in every survey.
+neuroscience|The reported attention correlation is 0.32 in one of 20 regions examined. No region was selected in advance. Motion flags are missing for seven participants.
+nutrition-food-science|Of 80 survey respondents, 52 report choosing fruit. The cafeteria sold 70 fruit portions across 200 transactions. Meals brought from home were excluded.
+mathematics|A draft claims n² + n + 41 is prime for every nonnegative integer n. It checks n = 0 through 4 and concludes the pattern continues. Examine the quantifier and test n = 41.
+statistics|Group A scores are 4, 6, 8 and one missing. Group B scores are 5, 5, 7, 7. The scale runs from 0 to 10. The reason for missingness is unknown.
+physics|A one-metre pendulum has recorded periods of 2.01, 2.02 and 2.16 seconds at 5°, 10° and 60°. Timing resolution is 0.02 seconds. Each angle was measured once.
+chemistry|Reference A has peaks at 510 and 620 arbitrary units. Reference B has peaks at 510 and 680. The sample scan stops at 600 and shows a peak at 510.
+earth-ocean-sciences|A 1990 map and a 2020 image suggest an inland shift of eight metres. Their stated horizontal uncertainties are ten and two metres. The first tide state is unknown.
+astronomy|A 24-hour periodicity appears in two seasons. Observations were taken at nearly the same local time each night. A third site reports irregular sampling and no clear peak.
+computer-science-ai|Random splitting gave 93% accuracy on 100 records. An institution holdout gave 76% on 50 records. Fourteen people appear on both sides of the random split.
+data-information-science|The system retrieves 18 of 20 known relevant English records and 5 of 10 Spanish records. Only English queries informed tuning. False positive counts are missing.
+electrical-engineering|A filter cuts average noise from 8 to 3 units. It preserves 18 of 20 long events and 4 of 10 short events. No delay measurements are supplied.
+mechanical-engineering|At 10, 20 and 30 N, measured displacements are 1.1, 2.2 and 3.8 mm. Simulated values are 1.1, 2.2 and 3.3 mm. The first two loads informed calibration.
+civil-engineering|On-time trips rose from 70 of 100 to 85 of 100. During the same weeks a comparison route rose from 65 to 78 of 100. Nearby roadworks ended.
+architecture-urban-planning|Room A had 18 of 20 seats occupied at noon. Room B had 6 of 12 at 8 am. One comment says “The quiet room upstairs has no lift.”
+psychology|Group means are 3.8 and 3.2 on a five-point belonging scale. One language version asks about feeling welcome, the other about knowing classmates. No item-level results are supplied.
+education|Among completers with both scores, voluntary attendees rose from 60 to 72 points and nonattendees from 66 to 75. Only course completers took the final test. Registration records are missing.
+sociology-social-work|Resident A says “The bus stops running before the library closes.” Resident B says “I can walk there, but the computers are always booked.” Both were recruited inside the library.
+anthropology-archaeology|A trader’s ledger calls a bowl an exchange gift. A later museum label describes household use. The excavation location is uncertain and the community account is restricted.
+political-science-policy|Participation rose from 40 in March to 63 in May. The policy was announced in April and implemented in July. Meetings moved online in May.
+law|A fictional statute covers “public meeting spaces.” A higher court applies it to a town hall and speculates about websites. A lower court later includes an online forum under amended wording. The dates and full amended text are unavailable.
+history|The June 3 minutes say “Decision postponed.” A June 8 paper reports approval, citing an undated annotation. A second paper repeats the first report word for word.
+philosophy-religion|Premise one says all applicants receive the same time limit. Premise two says the rule is public. The conclusion says every applicant has a fair chance. Identify the missing bridge.
+literature-languages|Line 1 reads “They called the crossing brave.” Line 2 reads “I kept my boots by the door and waited.” A translation replaces “brave” with “reckless.”
+linguistics|A phrase occurs 30 times in 10,000 spoken tokens and 60 times in 50,000 written tokens. One speaker accounts for 20 spoken occurrences.
+media-communication|Headline A says “City protects park.” Headline B says “City blocks homes.” Five other outlets copy B from the same wire service. No audience survey exists.
+arts-music-design|An artist describes an installation as a place of rest. A visitor reports feeling watched in the open center. A second visitor describes the screened corner as peaceful.
+economics|A fare rises from 2.00 to 2.10 as the price index rises from 100 to 105. Ridership falls 4% and weekly service falls 8%. No comparison route is supplied.
+business-management|Nine of ten new hires remain after three months under the new program. Eight of ten remained after six months in the previous cohort. Transfers count as departures only in the earlier report.
+finance-accounting|Firm A reports revenue of 100 and operating costs of 70 including a one-time expense of 10. Firm B reports revenue of 120 and costs of 90 excluding restructuring. Both report in the same currency.
+environment-climate|A park pixel with 70% canopy measures 29°C in June. A commercial pixel with 10% canopy measures 37°C in July. Both are midday surface readings.
+agriculture-veterinary-science|Farm A reports five plots averaging 4 tonnes per hectare with 500 mm rainfall. Farm B reports one plot yielding 3 tonnes per hectare with 350 mm. The crops differ.
+interdisciplinary-research|Median commute fell from 35 to 28 minutes among app users. A wheelchair user reports a new inaccessible transfer. The app excludes trips without GPS coverage.

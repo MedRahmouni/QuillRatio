@@ -1,0 +1,5443 @@
+{
+  "name": "QuillRatio",
+  "version": "1.0.0",
+  "description": "Offline academic research, scientific writing and teaching toolkit with 166 skills, 485 prompts, 36 discipline packs and printable classroom activities.",
+  "language": "en",
+  "pilotLanguages": [
+    "en",
+    "fr",
+    "ar"
+  ],
+  "workspace": "world.html",
+  "projects": "projects/index.html",
+  "languageCoverage": "intl/coverage.json",
+  "urlBase": "./",
+  "roles": [
+    "Researcher",
+    "Professor",
+    "Student"
+  ],
+  "pages": [
+    {
+      "path": "world.html",
+      "title": "QuillRatio · Research workspace",
+      "desc": "English, Arabic and French pilot with six fictional projects, localized search, 108 workflows and source checks."
+    },
+    {
+      "path": "finder.html",
+      "title": "QuillRatio | Academic research, writing and teaching skills",
+      "desc": "Offline academic research, scientific writing and teaching toolkit with 166 skills, 485 prompts, 36 discipline packs and printable classroom activities."
+    },
+    {
+      "path": "learn.html",
+      "title": "QuillRatio Learning Studio",
+      "desc": "Practice research reasoning with six offline cases, instructor notes and printable student worksheets."
+    },
+    {
+      "path": "results.html",
+      "title": "QuillRatio Bench",
+      "desc": "Inspect synthetic numerical comparisons, editing errors and the limits of instruction-level AI pilots."
+    },
+    {
+      "path": "guide/research.html",
+      "title": "Research methods and literature review",
+      "desc": "Explore 54 QuillRatio skills. Choose a task to open its instructions in the offline finder."
+    },
+    {
+      "path": "guide/write.html",
+      "title": "Academic writing and peer review responses",
+      "desc": "Explore 60 QuillRatio skills. Choose a task to open its instructions in the offline finder."
+    },
+    {
+      "path": "guide/teach.html",
+      "title": "Teaching, assessment and student practice",
+      "desc": "Explore 50 QuillRatio skills. Choose a task to open its instructions in the offline finder."
+    },
+    {
+      "path": "guide/check.html",
+      "title": "Manuscript review and numerical checks",
+      "desc": "Explore 2 QuillRatio skills. Choose a task to open its instructions in the offline finder."
+    },
+    {
+      "path": "guide/health-life-sciences.html",
+      "title": "Health & life sciences starter packs",
+      "desc": "Six fictional cases with research methods, quality checks and role-specific teaching activities. Replace all practice evidence for real projects."
+    },
+    {
+      "path": "guide/science-mathematics.html",
+      "title": "Science & mathematics starter packs",
+      "desc": "Six fictional cases with research methods, quality checks and role-specific teaching activities. Replace all practice evidence for real projects."
+    },
+    {
+      "path": "guide/computing-engineering.html",
+      "title": "Computing & engineering starter packs",
+      "desc": "Six fictional cases with research methods, quality checks and role-specific teaching activities. Replace all practice evidence for real projects."
+    },
+    {
+      "path": "guide/society-education.html",
+      "title": "Society & education starter packs",
+      "desc": "Six fictional cases with research methods, quality checks and role-specific teaching activities. Replace all practice evidence for real projects."
+    },
+    {
+      "path": "guide/humanities-creative-arts.html",
+      "title": "Humanities & creative arts starter packs",
+      "desc": "Six fictional cases with research methods, quality checks and role-specific teaching activities. Replace all practice evidence for real projects."
+    },
+    {
+      "path": "guide/business-interdisciplinary.html",
+      "title": "Business & interdisciplinary starter packs",
+      "desc": "Six fictional cases with research methods, quality checks and role-specific teaching activities. Replace all practice evidence for real projects."
+    },
+    {
+      "path": "guide.html",
+      "title": "Academic skills and discipline guide",
+      "desc": "Offline academic research, scientific writing and teaching toolkit with 166 skills, 485 prompts, 36 discipline packs and printable classroom activities."
+    },
+    {
+      "path": "index.html",
+      "title": "QuillRatio · Academic research, writing and teaching tools",
+      "lang": "en",
+      "desc": "QuillRatio · Academic research, writing and teaching tools"
+    },
+    {
+      "path": "fr.html",
+      "title": "QuillRatio · Outils de recherche, de rédaction et d’enseignement",
+      "lang": "fr",
+      "desc": "QuillRatio · Outils de recherche, de rédaction et d’enseignement"
+    },
+    {
+      "path": "ar.html",
+      "title": "QuillRatio · أدوات البحث والكتابة والتدريس",
+      "lang": "ar",
+      "desc": "QuillRatio · أدوات البحث والكتابة والتدريس"
+    },
+    {
+      "path": "projects/index.html",
+      "title": "QuillRatio · Worked projects",
+      "lang": "en",
+      "desc": "QuillRatio · Worked projects"
+    },
+    {
+      "path": "citation/index.html",
+      "title": "Cite QuillRatio",
+      "lang": "en",
+      "desc": "Cite QuillRatio"
+    },
+    {
+      "path": "faculty/index.html",
+      "title": "Teach a claim check in 20 minutes · QuillRatio",
+      "lang": "en",
+      "desc": "Teach a claim check in 20 minutes · QuillRatio"
+    },
+    {
+      "path": "quality13/learners.html",
+      "title": "QuillRatio · Learner sheets · Fiches · أوراق المتعلم",
+      "lang": "en",
+      "desc": "QuillRatio · Learner sheets · Fiches · أوراق المتعلم"
+    }
+  ],
+  "benchmarks": "results.html",
+  "currentTrial": "search/README.md",
+  "selectionGate": "methods/results.md",
+  "audit": "quality13/README.md",
+  "citation": "CITATION.cff",
+  "catalog": [
+    {
+      "id": "S01",
+      "name": "Problem discovery",
+      "suite": "Research",
+      "description": "Turn a recurring problem into a question you can investigate.",
+      "category": "Research ideation",
+      "source": "library/skills/qr-problem-discovery/SKILL.md",
+      "url": "index.html#S01",
+      "prompts": [
+        {
+          "id": "P001",
+          "title": "Map the problem from three stakeholder perspectives",
+          "url": "index.html#P001"
+        },
+        {
+          "id": "P002",
+          "title": "Design a short interview that could overturn the diagnosis",
+          "url": "index.html#P002"
+        },
+        {
+          "id": "P003",
+          "title": "Rank candidate problems by consequence and tractability",
+          "url": "index.html#P003"
+        }
+      ]
+    },
+    {
+      "id": "S02",
+      "name": "Theory transfer",
+      "suite": "Research",
+      "description": "Test whether a theory holds in a different setting.",
+      "category": "Research ideation",
+      "source": "library/skills/qr-theory-transfer/SKILL.md",
+      "url": "index.html#S02",
+      "prompts": [
+        {
+          "id": "P004",
+          "title": "Build a cross-disciplinary analogy with a concrete failure case",
+          "url": "index.html#P004"
+        },
+        {
+          "id": "P005",
+          "title": "Propose an observation separating the analogy from a local explanation",
+          "url": "index.html#P005"
+        }
+      ]
+    },
+    {
+      "id": "S03",
+      "name": "Anomaly investigation",
+      "suite": "Research",
+      "description": "Investigate unexpected results and rule out simple errors.",
+      "category": "Research ideation",
+      "source": "library/skills/qr-anomaly-investigation/SKILL.md",
+      "url": "index.html#S03",
+      "prompts": [
+        {
+          "id": "P006",
+          "title": "Trace the anomaly through the measurement pipeline",
+          "url": "index.html#P006"
+        },
+        {
+          "id": "P007",
+          "title": "Generate competing explanations with distinct observable signatures",
+          "url": "index.html#P007"
+        },
+        {
+          "id": "P008",
+          "title": "Design an independent replication of the surprising result",
+          "url": "index.html#P008"
+        }
+      ]
+    },
+    {
+      "id": "S04",
+      "name": "Community priorities",
+      "suite": "Research",
+      "description": "Bring community perspectives into the research agenda.",
+      "category": "Research ideation",
+      "source": "library/skills/qr-community-priorities/SKILL.md",
+      "url": "index.html#S04",
+      "prompts": [
+        {
+          "id": "P009",
+          "title": "Translate community concerns into answerable questions",
+          "url": "index.html#P009"
+        },
+        {
+          "id": "P010",
+          "title": "Design a participant feedback session that preserves disagreement",
+          "url": "index.html#P010"
+        }
+      ]
+    },
+    {
+      "id": "S05",
+      "name": "Constraint driven ideas",
+      "suite": "Research",
+      "description": "Generate feasible research ideas within time and resource limits.",
+      "category": "Research ideation",
+      "source": "library/skills/qr-constraint-driven-ideas/SKILL.md",
+      "url": "index.html#S05",
+      "prompts": [
+        {
+          "id": "P011",
+          "title": "Generate a no-new-data project and identify its inferential limit",
+          "url": "index.html#P011"
+        },
+        {
+          "id": "P012",
+          "title": "Reduce an ambitious study to a defensible semester project",
+          "url": "index.html#P012"
+        }
+      ]
+    },
+    {
+      "id": "S06",
+      "name": "Idea selection",
+      "suite": "Research",
+      "description": "Compare candidate projects by value, risk and feasibility.",
+      "category": "Research ideation",
+      "source": "library/skills/qr-idea-selection/SKILL.md",
+      "url": "index.html#S06",
+      "prompts": [
+        {
+          "id": "P013",
+          "title": "Compare ideas under two funding scenarios",
+          "url": "index.html#P013"
+        },
+        {
+          "id": "P014",
+          "title": "Identify which unresolved fact could change the ranking",
+          "url": "index.html#P014"
+        },
+        {
+          "id": "P015",
+          "title": "Build a one-week feasibility challenge for the leading idea",
+          "url": "index.html#P015"
+        }
+      ]
+    },
+    {
+      "id": "S07",
+      "name": "Gap mapping",
+      "suite": "Research",
+      "description": "Find gaps in the literature and turn them into focused research opportunities.",
+      "category": "Research gaps and novelty",
+      "source": "library/skills/qr-gap-mapping/SKILL.md",
+      "url": "index.html#S07",
+      "prompts": [
+        {
+          "id": "P016",
+          "title": "Map empty and weakly supported evidence cells",
+          "url": "index.html#P016"
+        },
+        {
+          "id": "P017",
+          "title": "Challenge a gap using alternative terminology and adjacent disciplines",
+          "url": "index.html#P017"
+        },
+        {
+          "id": "P018",
+          "title": "Turn a consequential gap into a scoped study proposal",
+          "url": "index.html#P018"
+        }
+      ]
+    },
+    {
+      "id": "S08",
+      "name": "Nearest work comparison",
+      "suite": "Research",
+      "description": "Identify the closest prior work and compare it with your project.",
+      "category": "Research gaps and novelty",
+      "source": "library/skills/qr-nearest-work-comparison/SKILL.md",
+      "url": "index.html#S08",
+      "prompts": [
+        {
+          "id": "P019",
+          "title": "Find the closest comparators among supplied works",
+          "url": "index.html#P019"
+        },
+        {
+          "id": "P020",
+          "title": "Audit a comparison table for incompatible denominators",
+          "url": "index.html#P020"
+        },
+        {
+          "id": "P021",
+          "title": "Rewrite the contribution after subtracting prior work",
+          "url": "index.html#P021"
+        }
+      ]
+    },
+    {
+      "id": "S09",
+      "name": "Novelty challenge",
+      "suite": "Research",
+      "description": "Test whether your proposed contribution is genuinely new.",
+      "category": "Research gaps and novelty",
+      "source": "library/skills/qr-novelty-challenge/SKILL.md",
+      "url": "index.html#S09",
+      "prompts": [
+        {
+          "id": "P022",
+          "title": "Stress-test a first-ever claim",
+          "url": "index.html#P022"
+        },
+        {
+          "id": "P023",
+          "title": "Design a falsification search for prior art",
+          "url": "index.html#P023"
+        },
+        {
+          "id": "P024",
+          "title": "Distinguish new evidence from a renamed method",
+          "url": "index.html#P024"
+        }
+      ]
+    },
+    {
+      "id": "S10",
+      "name": "Replication rationale",
+      "suite": "Research",
+      "description": "Explain what a replication could settle and why it matters.",
+      "category": "Research gaps and novelty",
+      "source": "library/skills/qr-replication-rationale/SKILL.md",
+      "url": "index.html#S10",
+      "prompts": [
+        {
+          "id": "P025",
+          "title": "Specify the minimum faithful replication",
+          "url": "index.html#P025"
+        },
+        {
+          "id": "P026",
+          "title": "Plan an extension varying one boundary condition",
+          "url": "index.html#P026"
+        },
+        {
+          "id": "P027",
+          "title": "Explain three outcomes including inconclusive replication",
+          "url": "index.html#P027"
+        }
+      ]
+    },
+    {
+      "id": "S11",
+      "name": "Contribution framing",
+      "suite": "Research",
+      "description": "State who benefits from your research and what it changes.",
+      "category": "Research gaps and novelty",
+      "source": "library/skills/qr-contribution-framing/SKILL.md",
+      "url": "index.html#S11",
+      "prompts": [
+        {
+          "id": "P028",
+          "title": "Write a contribution paragraph without priority language",
+          "url": "index.html#P028"
+        },
+        {
+          "id": "P029",
+          "title": "Map each proposed contribution to its strongest evidence",
+          "url": "index.html#P029"
+        },
+        {
+          "id": "P030",
+          "title": "Explain the value of a precise null finding",
+          "url": "index.html#P030"
+        }
+      ]
+    },
+    {
+      "id": "S12",
+      "name": "Search vocabulary",
+      "suite": "Research",
+      "description": "Expand a search with synonyms and subject headings.",
+      "category": "Literature discovery",
+      "source": "library/skills/qr-search-vocabulary/SKILL.md",
+      "url": "index.html#S12",
+      "prompts": [
+        {
+          "id": "P031",
+          "title": "Build synonym blocks for a sensitive search",
+          "url": "index.html#P031"
+        },
+        {
+          "id": "P032",
+          "title": "Diagnose why a known article is missed",
+          "url": "index.html#P032"
+        },
+        {
+          "id": "P033",
+          "title": "Create a multilingual vocabulary verification plan",
+          "url": "index.html#P033"
+        }
+      ]
+    },
+    {
+      "id": "S13",
+      "name": "Database queries",
+      "suite": "Research",
+      "description": "Build and test database-specific search strings.",
+      "category": "Literature discovery",
+      "source": "library/skills/qr-database-queries/SKILL.md",
+      "url": "index.html#S13",
+      "prompts": [
+        {
+          "id": "P034",
+          "title": "Translate a draft query across two indexes",
+          "url": "index.html#P034"
+        },
+        {
+          "id": "P035",
+          "title": "Audit parentheses and field restrictions for lost recall",
+          "url": "index.html#P035"
+        },
+        {
+          "id": "P036",
+          "title": "Build a search rerun log with update dates",
+          "url": "index.html#P036"
+        }
+      ]
+    },
+    {
+      "id": "S14",
+      "name": "Citation chaining",
+      "suite": "Research",
+      "description": "Follow references and citing papers to extend a search.",
+      "category": "Literature discovery",
+      "source": "library/skills/qr-citation-chaining/SKILL.md",
+      "url": "index.html#S14",
+      "prompts": [
+        {
+          "id": "P037",
+          "title": "Trace a claim to the earliest accessible primary source",
+          "url": "index.html#P037"
+        },
+        {
+          "id": "P038",
+          "title": "Find contradictory descendants of a seed paper",
+          "url": "index.html#P038"
+        },
+        {
+          "id": "P039",
+          "title": "Define a citation snowballing stopping rule",
+          "url": "index.html#P039"
+        }
+      ]
+    },
+    {
+      "id": "S15",
+      "name": "Grey literature",
+      "suite": "Research",
+      "description": "Find relevant reports, theses and unpublished evidence.",
+      "category": "Literature discovery",
+      "source": "library/skills/qr-grey-literature/SKILL.md",
+      "url": "index.html#S15",
+      "prompts": [
+        {
+          "id": "P040",
+          "title": "Plan a search beyond journal databases",
+          "url": "index.html#P040"
+        },
+        {
+          "id": "P041",
+          "title": "Evaluate a sponsored technical report for selective disclosure",
+          "url": "index.html#P041"
+        },
+        {
+          "id": "P042",
+          "title": "Reconcile duplicate reports across agencies",
+          "url": "index.html#P042"
+        }
+      ]
+    },
+    {
+      "id": "S16",
+      "name": "Search maintenance",
+      "suite": "Research",
+      "description": "Update searches and track what changed between runs.",
+      "category": "Literature discovery",
+      "source": "library/skills/qr-search-maintenance/SKILL.md",
+      "url": "index.html#S16",
+      "prompts": [
+        {
+          "id": "P043",
+          "title": "Design a living search update",
+          "url": "index.html#P043"
+        },
+        {
+          "id": "P044",
+          "title": "Resolve ambiguous duplicate records",
+          "url": "index.html#P044"
+        },
+        {
+          "id": "P045",
+          "title": "Audit changes in eligibility since the last run",
+          "url": "index.html#P045"
+        }
+      ]
+    },
+    {
+      "id": "S17",
+      "name": "Review protocol",
+      "suite": "Research",
+      "description": "Plan a systematic review from scope through synthesis.",
+      "category": "Literature review and synthesis",
+      "source": "library/skills/qr-review-protocol/SKILL.md",
+      "url": "index.html#S17",
+      "prompts": [
+        {
+          "id": "P046",
+          "title": "Choose a review type and justify exclusions",
+          "url": "index.html#P046"
+        },
+        {
+          "id": "P047",
+          "title": "Draft prospective eligibility criteria",
+          "url": "index.html#P047"
+        },
+        {
+          "id": "P048",
+          "title": "Prespecify treatment of missing outcomes",
+          "url": "index.html#P048"
+        },
+        {
+          "id": "P049",
+          "title": "Design a transparent protocol amendment log",
+          "url": "index.html#P049"
+        }
+      ]
+    },
+    {
+      "id": "S18",
+      "name": "Eligibility screening",
+      "suite": "Research",
+      "description": "Apply inclusion criteria consistently across candidate studies.",
+      "category": "Literature review and synthesis",
+      "source": "library/skills/qr-eligibility-screening/SKILL.md",
+      "url": "index.html#S18",
+      "prompts": [
+        {
+          "id": "P050",
+          "title": "Screen abstracts with explicit uncertainty",
+          "url": "index.html#P050"
+        },
+        {
+          "id": "P051",
+          "title": "Resolve disagreements between two supplied screening decisions",
+          "url": "index.html#P051"
+        },
+        {
+          "id": "P052",
+          "title": "Audit exclusions for inconsistent rule application",
+          "url": "index.html#P052"
+        }
+      ]
+    },
+    {
+      "id": "S19",
+      "name": "Evidence extraction",
+      "suite": "Research",
+      "description": "Design extraction fields and record evidence with traceable sources.",
+      "category": "Literature review and synthesis",
+      "source": "library/skills/qr-evidence-extraction/SKILL.md",
+      "url": "index.html#S19",
+      "prompts": [
+        {
+          "id": "P053",
+          "title": "Build a piloted extraction codebook",
+          "url": "index.html#P053"
+        },
+        {
+          "id": "P054",
+          "title": "Extract outcomes with precise evidence locations",
+          "url": "index.html#P054"
+        },
+        {
+          "id": "P055",
+          "title": "Reconcile conflicting table and narrative results",
+          "url": "index.html#P055"
+        },
+        {
+          "id": "P056",
+          "title": "Identify multiple publications of one cohort",
+          "url": "index.html#P056"
+        }
+      ]
+    },
+    {
+      "id": "S20",
+      "name": "Bias appraisal",
+      "suite": "Research",
+      "description": "Identify risks of bias and their effect on your conclusions.",
+      "category": "Literature review and synthesis",
+      "source": "library/skills/qr-bias-appraisal/SKILL.md",
+      "url": "index.html#S20",
+      "prompts": [
+        {
+          "id": "P057",
+          "title": "Appraise bias for one outcome",
+          "url": "index.html#P057"
+        },
+        {
+          "id": "P058",
+          "title": "Explain plausible bias mechanisms without guessing direction",
+          "url": "index.html#P058"
+        },
+        {
+          "id": "P059",
+          "title": "Plan a synthesis excluding high-risk evidence",
+          "url": "index.html#P059"
+        }
+      ]
+    },
+    {
+      "id": "S21",
+      "name": "Quantitative synthesis",
+      "suite": "Research",
+      "description": "Decide whether and how to combine numerical findings.",
+      "category": "Literature review and synthesis",
+      "source": "library/skills/qr-quantitative-synthesis/SKILL.md",
+      "url": "index.html#S21",
+      "prompts": [
+        {
+          "id": "P060",
+          "title": "Assess whether estimates are commensurable",
+          "url": "index.html#P060"
+        },
+        {
+          "id": "P061",
+          "title": "Plan dependency-aware pooling and influence checks",
+          "url": "index.html#P061"
+        },
+        {
+          "id": "P062",
+          "title": "Explain why a pooled estimate may mislead",
+          "url": "index.html#P062"
+        }
+      ]
+    },
+    {
+      "id": "S22",
+      "name": "Interpretive synthesis",
+      "suite": "Research",
+      "description": "Connect themes across studies while preserving differences.",
+      "category": "Literature review and synthesis",
+      "source": "library/skills/qr-interpretive-synthesis/SKILL.md",
+      "url": "index.html#S22",
+      "prompts": [
+        {
+          "id": "P063",
+          "title": "Build themes from traceable passages",
+          "url": "index.html#P063"
+        },
+        {
+          "id": "P064",
+          "title": "Develop a rival interpretation using negative cases",
+          "url": "index.html#P064"
+        },
+        {
+          "id": "P065",
+          "title": "Write an integrative synthesis across methods",
+          "url": "index.html#P065"
+        }
+      ]
+    },
+    {
+      "id": "S23",
+      "name": "Question refinement",
+      "suite": "Research",
+      "description": "Narrow a broad topic into a clear, answerable research question.",
+      "category": "Research questions",
+      "source": "library/skills/qr-question-refinement/SKILL.md",
+      "url": "index.html#S23",
+      "prompts": [
+        {
+          "id": "P066",
+          "title": "Turn a broad topic into three bounded questions",
+          "url": "index.html#P066"
+        },
+        {
+          "id": "P067",
+          "title": "Match question wording to the available evidence",
+          "url": "index.html#P067"
+        },
+        {
+          "id": "P068",
+          "title": "Identify the smallest answerable subquestion",
+          "url": "index.html#P068"
+        }
+      ]
+    },
+    {
+      "id": "S24",
+      "name": "Hypothesis design",
+      "suite": "Research",
+      "description": "Define a testable prediction and what would refute it.",
+      "category": "Research questions",
+      "source": "library/skills/qr-hypothesis-design/SKILL.md",
+      "url": "index.html#S24",
+      "prompts": [
+        {
+          "id": "P069",
+          "title": "Derive discriminating predictions from rival theories",
+          "url": "index.html#P069"
+        },
+        {
+          "id": "P070",
+          "title": "Write a preregistration-ready hypothesis and falsifier",
+          "url": "index.html#P070"
+        }
+      ]
+    },
+    {
+      "id": "S25",
+      "name": "Estimand definition",
+      "suite": "Research",
+      "description": "Specify the exact quantity or effect you want to estimate.",
+      "category": "Research questions",
+      "source": "library/skills/qr-estimand-definition/SKILL.md",
+      "url": "index.html#S25",
+      "prompts": [
+        {
+          "id": "P071",
+          "title": "Define a target effect before selecting a model",
+          "url": "index.html#P071"
+        },
+        {
+          "id": "P072",
+          "title": "Compare two estimands under attrition",
+          "url": "index.html#P072"
+        },
+        {
+          "id": "P073",
+          "title": "Detect mismatched time origins in a study question",
+          "url": "index.html#P073"
+        }
+      ]
+    },
+    {
+      "id": "S26",
+      "name": "Concept clarification",
+      "suite": "Research",
+      "description": "Clarify a construct and distinguish it from neighboring ideas.",
+      "category": "Research questions",
+      "source": "library/skills/qr-concept-clarification/SKILL.md",
+      "url": "index.html#S26",
+      "prompts": [
+        {
+          "id": "P074",
+          "title": "Clarify a contested construct using borderline cases",
+          "url": "index.html#P074"
+        },
+        {
+          "id": "P075",
+          "title": "Test whether a proxy captures the intended concept",
+          "url": "index.html#P075"
+        }
+      ]
+    },
+    {
+      "id": "S27",
+      "name": "Design selection",
+      "suite": "Research",
+      "description": "Choose a study design that fits your question and constraints.",
+      "category": "Research methodology",
+      "source": "library/skills/qr-design-selection/SKILL.md",
+      "url": "index.html#S27",
+      "prompts": [
+        {
+          "id": "P076",
+          "title": "Compare three feasible designs for one question",
+          "url": "index.html#P076"
+        },
+        {
+          "id": "P077",
+          "title": "Match design limitations to claims that must be dropped",
+          "url": "index.html#P077"
+        },
+        {
+          "id": "P078",
+          "title": "Redesign a project after losing access to a site",
+          "url": "index.html#P078"
+        }
+      ]
+    },
+    {
+      "id": "S28",
+      "name": "Sampling strategy",
+      "suite": "Research",
+      "description": "Choose how to recruit or select a representative sample.",
+      "category": "Research methodology",
+      "source": "library/skills/qr-sampling-strategy/SKILL.md",
+      "url": "index.html#S28",
+      "prompts": [
+        {
+          "id": "P079",
+          "title": "Audit a sampling frame for hidden exclusions",
+          "url": "index.html#P079"
+        },
+        {
+          "id": "P080",
+          "title": "Design a purposive variation matrix",
+          "url": "index.html#P080"
+        },
+        {
+          "id": "P081",
+          "title": "Plan nonresponse monitoring and follow-up",
+          "url": "index.html#P081"
+        }
+      ]
+    },
+    {
+      "id": "S29",
+      "name": "Measurement validity",
+      "suite": "Research",
+      "description": "Check whether a measure captures the intended construct.",
+      "category": "Research methodology",
+      "source": "library/skills/qr-measurement-validity/SKILL.md",
+      "url": "index.html#S29",
+      "prompts": [
+        {
+          "id": "P082",
+          "title": "Audit item coverage against a construct map",
+          "url": "index.html#P082"
+        },
+        {
+          "id": "P083",
+          "title": "Design cognitive interviews for a translated scale",
+          "url": "index.html#P083"
+        },
+        {
+          "id": "P084",
+          "title": "Assess whether group comparisons are defensible",
+          "url": "index.html#P084"
+        }
+      ]
+    },
+    {
+      "id": "S30",
+      "name": "Causal identification",
+      "suite": "Research",
+      "description": "Identify confounders and assumptions behind a causal claim.",
+      "category": "Research methodology",
+      "source": "library/skills/qr-causal-identification/SKILL.md",
+      "url": "index.html#S30",
+      "prompts": [
+        {
+          "id": "P085",
+          "title": "Audit a proposed adjustment set",
+          "url": "index.html#P085"
+        },
+        {
+          "id": "P086",
+          "title": "Find a selection mechanism that could reverse the result",
+          "url": "index.html#P086"
+        },
+        {
+          "id": "P087",
+          "title": "Design a negative control and state its assumptions",
+          "url": "index.html#P087"
+        }
+      ]
+    },
+    {
+      "id": "S31",
+      "name": "Qualitative inquiry",
+      "suite": "Research",
+      "description": "Plan interviews and a transparent approach to interpretation.",
+      "category": "Research methodology",
+      "source": "library/skills/qr-qualitative-inquiry/SKILL.md",
+      "url": "index.html#S31",
+      "prompts": [
+        {
+          "id": "P088",
+          "title": "Draft a nonleading interview guide",
+          "url": "index.html#P088"
+        },
+        {
+          "id": "P089",
+          "title": "Develop a reflexive coding memo",
+          "url": "index.html#P089"
+        },
+        {
+          "id": "P090",
+          "title": "Plan analysis of contradictory participant accounts",
+          "url": "index.html#P090"
+        }
+      ]
+    },
+    {
+      "id": "S32",
+      "name": "Mixed methods",
+      "suite": "Research",
+      "description": "Connect numerical and qualitative evidence in one study.",
+      "category": "Research methodology",
+      "source": "library/skills/qr-mixed-methods/SKILL.md",
+      "url": "index.html#S32",
+      "prompts": [
+        {
+          "id": "P091",
+          "title": "Design an explanatory sequential study",
+          "url": "index.html#P091"
+        },
+        {
+          "id": "P092",
+          "title": "Build a joint display for divergent evidence",
+          "url": "index.html#P092"
+        },
+        {
+          "id": "P093",
+          "title": "Identify where integration changes the conclusion",
+          "url": "index.html#P093"
+        }
+      ]
+    },
+    {
+      "id": "S33",
+      "name": "Primary source criticism",
+      "suite": "Research",
+      "description": "Assess the provenance, context and limits of historical evidence.",
+      "category": "Research methodology",
+      "source": "library/skills/qr-primary-source-criticism/SKILL.md",
+      "url": "index.html#S33",
+      "prompts": [
+        {
+          "id": "P094",
+          "title": "Evaluate provenance and author incentives",
+          "url": "index.html#P094"
+        },
+        {
+          "id": "P095",
+          "title": "Compare two conflicting accounts without erasing uncertainty",
+          "url": "index.html#P095"
+        }
+      ]
+    },
+    {
+      "id": "S34",
+      "name": "Controls and comparators",
+      "suite": "Research",
+      "description": "Select a comparator that makes the contrast meaningful.",
+      "category": "Experimental design",
+      "source": "library/skills/qr-controls-and-comparators/SKILL.md",
+      "url": "index.html#S34",
+      "prompts": [
+        {
+          "id": "P096",
+          "title": "Design controls for a competing explanation",
+          "url": "index.html#P096"
+        },
+        {
+          "id": "P097",
+          "title": "Audit baseline fairness under unequal resources",
+          "url": "index.html#P097"
+        },
+        {
+          "id": "P098",
+          "title": "Interpret a failed positive control",
+          "url": "index.html#P098"
+        }
+      ]
+    },
+    {
+      "id": "S35",
+      "name": "Allocation planning",
+      "suite": "Research",
+      "description": "Plan assignment to groups and protect allocation integrity.",
+      "category": "Experimental design",
+      "source": "library/skills/qr-allocation-planning/SKILL.md",
+      "url": "index.html#S35",
+      "prompts": [
+        {
+          "id": "P099",
+          "title": "Design an allocation plan around delivery constraints",
+          "url": "index.html#P099"
+        },
+        {
+          "id": "P100",
+          "title": "Find contamination pathways between conditions",
+          "url": "index.html#P100"
+        }
+      ]
+    },
+    {
+      "id": "S36",
+      "name": "Precision planning",
+      "suite": "Research",
+      "description": "Connect sample size to the precision your decision needs.",
+      "category": "Experimental design",
+      "source": "library/skills/qr-precision-planning/SKILL.md",
+      "url": "index.html#S36",
+      "prompts": [
+        {
+          "id": "P101",
+          "title": "Build a precision-based sample plan",
+          "url": "index.html#P101"
+        },
+        {
+          "id": "P102",
+          "title": "Stress-test power under attrition and clustering",
+          "url": "index.html#P102"
+        },
+        {
+          "id": "P103",
+          "title": "Explain why a numerical sample target cannot yet be justified",
+          "url": "index.html#P103"
+        }
+      ]
+    },
+    {
+      "id": "S37",
+      "name": "Factorial design",
+      "suite": "Research",
+      "description": "Design comparisons that separate main effects from interactions.",
+      "category": "Experimental design",
+      "source": "library/skills/qr-factorial-design/SKILL.md",
+      "url": "index.html#S37",
+      "prompts": [
+        {
+          "id": "P104",
+          "title": "Construct a balanced factor comparison",
+          "url": "index.html#P104"
+        },
+        {
+          "id": "P105",
+          "title": "Diagnose interaction aliasing in a reduced design",
+          "url": "index.html#P105"
+        }
+      ]
+    },
+    {
+      "id": "S38",
+      "name": "Evaluation splits",
+      "suite": "Research",
+      "description": "Keep training and evaluation data independent.",
+      "category": "Experimental design",
+      "source": "library/skills/qr-evaluation-splits/SKILL.md",
+      "url": "index.html#S38",
+      "prompts": [
+        {
+          "id": "P106",
+          "title": "Trace information flow through a prediction pipeline",
+          "url": "index.html#P106"
+        },
+        {
+          "id": "P107",
+          "title": "Design a temporal or site-based holdout",
+          "url": "index.html#P107"
+        },
+        {
+          "id": "P108",
+          "title": "Diagnose whether an exposed test set remains usable",
+          "url": "index.html#P108"
+        }
+      ]
+    },
+    {
+      "id": "S39",
+      "name": "Pilot decisions",
+      "suite": "Research",
+      "description": "Set criteria for proceeding, adapting or stopping after a pilot.",
+      "category": "Experimental design",
+      "source": "library/skills/qr-pilot-decisions/SKILL.md",
+      "url": "index.html#S39",
+      "prompts": [
+        {
+          "id": "P109",
+          "title": "Define go and stop criteria for a pilot",
+          "url": "index.html#P109"
+        },
+        {
+          "id": "P110",
+          "title": "Redesign an underperforming recruitment pilot",
+          "url": "index.html#P110"
+        }
+      ]
+    },
+    {
+      "id": "S40",
+      "name": "Argument reconstruction",
+      "suite": "Research",
+      "description": "Map an argument into premises, warrants and conclusions.",
+      "category": "Critical thinking and reasoning",
+      "source": "library/skills/qr-argument-reconstruction/SKILL.md",
+      "url": "index.html#S40",
+      "prompts": [
+        {
+          "id": "P111",
+          "title": "Map a complex argument into dependent premises",
+          "url": "index.html#P111"
+        },
+        {
+          "id": "P112",
+          "title": "Steelman the opposing argument before critique",
+          "url": "index.html#P112"
+        },
+        {
+          "id": "P113",
+          "title": "Identify which premise carries the conclusion",
+          "url": "index.html#P113"
+        }
+      ]
+    },
+    {
+      "id": "S41",
+      "name": "Rival explanations",
+      "suite": "Research",
+      "description": "Find competing explanations and evidence that distinguishes them.",
+      "category": "Critical thinking and reasoning",
+      "source": "library/skills/qr-rival-explanations/SKILL.md",
+      "url": "index.html#S41",
+      "prompts": [
+        {
+          "id": "P114",
+          "title": "Generate rivals that fit the same observations",
+          "url": "index.html#P114"
+        },
+        {
+          "id": "P115",
+          "title": "Design a discriminator between two mechanisms",
+          "url": "index.html#P115"
+        },
+        {
+          "id": "P116",
+          "title": "Update the explanation after surprising evidence",
+          "url": "index.html#P116"
+        }
+      ]
+    },
+    {
+      "id": "S42",
+      "name": "Robustness audit",
+      "suite": "Research",
+      "description": "Test which assumptions drive a result.",
+      "category": "Critical thinking and reasoning",
+      "source": "library/skills/qr-robustness-audit/SKILL.md",
+      "url": "index.html#S42",
+      "prompts": [
+        {
+          "id": "P117",
+          "title": "Construct a sensitivity analysis grid",
+          "url": "index.html#P117"
+        },
+        {
+          "id": "P118",
+          "title": "Audit selectively reported model variants",
+          "url": "index.html#P118"
+        },
+        {
+          "id": "P119",
+          "title": "Explain which conclusion survives alternative specifications",
+          "url": "index.html#P119"
+        }
+      ]
+    },
+    {
+      "id": "S43",
+      "name": "Proof critique",
+      "suite": "Research",
+      "description": "Inspect each step of a proof for hidden assumptions or gaps.",
+      "category": "Critical thinking and reasoning",
+      "source": "library/skills/qr-proof-critique/SKILL.md",
+      "url": "index.html#S43",
+      "prompts": [
+        {
+          "id": "P120",
+          "title": "Locate the earliest unjustified implication",
+          "url": "index.html#P120"
+        },
+        {
+          "id": "P121",
+          "title": "Test boundary cases against a conjecture",
+          "url": "index.html#P121"
+        },
+        {
+          "id": "P122",
+          "title": "Turn a proof gap into a sequence of learning questions",
+          "url": "index.html#P122"
+        }
+      ]
+    },
+    {
+      "id": "S44",
+      "name": "Claim calibration",
+      "suite": "Research",
+      "description": "Match the strength of a claim to the evidence available.",
+      "category": "Critical thinking and reasoning",
+      "source": "library/skills/qr-claim-calibration/SKILL.md",
+      "url": "index.html#S44",
+      "prompts": [
+        {
+          "id": "P123",
+          "title": "Rewrite an overstated abstract conclusion",
+          "url": "index.html#P123"
+        },
+        {
+          "id": "P124",
+          "title": "Distinguish uncertainty from equivalence",
+          "url": "index.html#P124"
+        },
+        {
+          "id": "P125",
+          "title": "Assess whether a headline preserves the evidence",
+          "url": "index.html#P125"
+        }
+      ]
+    },
+    {
+      "id": "S45",
+      "name": "Citation support",
+      "suite": "Research",
+      "description": "Check whether each citation supports the claim beside it.",
+      "category": "Research integrity",
+      "source": "library/skills/qr-citation-support/SKILL.md",
+      "url": "index.html#S45",
+      "prompts": [
+        {
+          "id": "P126",
+          "title": "Check whether each citation supports its sentence",
+          "url": "index.html#P126"
+        },
+        {
+          "id": "P127",
+          "title": "Separate bibliographic mismatches from unsupported claims",
+          "url": "index.html#P127"
+        },
+        {
+          "id": "P128",
+          "title": "Trace an indirect quotation through supplied sources",
+          "url": "index.html#P128"
+        }
+      ]
+    },
+    {
+      "id": "S46",
+      "name": "Authorship decisions",
+      "suite": "Research",
+      "description": "Resolve contribution, credit and author-order questions.",
+      "category": "Research integrity",
+      "source": "library/skills/qr-authorship-decisions/SKILL.md",
+      "url": "index.html#S46",
+      "prompts": [
+        {
+          "id": "P129",
+          "title": "Prepare a contribution discussion without assigning credit by seniority",
+          "url": "index.html#P129"
+        },
+        {
+          "id": "P130",
+          "title": "Identify missing author confirmations",
+          "url": "index.html#P130"
+        },
+        {
+          "id": "P131",
+          "title": "Draft an update after responsibilities change",
+          "url": "index.html#P131"
+        }
+      ]
+    },
+    {
+      "id": "S47",
+      "name": "Data stewardship",
+      "suite": "Research",
+      "description": "Plan responsible access, storage and sharing of research data.",
+      "category": "Research integrity",
+      "source": "library/skills/qr-data-stewardship/SKILL.md",
+      "url": "index.html#S47",
+      "prompts": [
+        {
+          "id": "P132",
+          "title": "Map permissions across the data lifecycle",
+          "url": "index.html#P132"
+        },
+        {
+          "id": "P133",
+          "title": "Design a minimal reproducibility release for restricted data",
+          "url": "index.html#P133"
+        },
+        {
+          "id": "P134",
+          "title": "Identify reidentification risks in proposed examples",
+          "url": "index.html#P134"
+        }
+      ]
+    },
+    {
+      "id": "S48",
+      "name": "Transparent reporting",
+      "suite": "Research",
+      "description": "Identify missing reporting details before submission.",
+      "category": "Research integrity",
+      "source": "library/skills/qr-transparent-reporting/SKILL.md",
+      "url": "index.html#S48",
+      "prompts": [
+        {
+          "id": "P135",
+          "title": "Audit outcome switching against a dated plan",
+          "url": "index.html#P135"
+        },
+        {
+          "id": "P136",
+          "title": "Write a transparent deviations paragraph",
+          "url": "index.html#P136"
+        },
+        {
+          "id": "P137",
+          "title": "Check whether negative findings remain visible",
+          "url": "index.html#P137"
+        }
+      ]
+    },
+    {
+      "id": "S49",
+      "name": "Responsible AI use",
+      "suite": "Research",
+      "description": "Set appropriate limits and disclosure for AI-assisted research.",
+      "category": "Research integrity",
+      "source": "library/skills/qr-responsible-ai-use/SKILL.md",
+      "url": "index.html#S49",
+      "prompts": [
+        {
+          "id": "P138",
+          "title": "Audit an AI assistance record for undisclosed work",
+          "url": "index.html#P138"
+        },
+        {
+          "id": "P139",
+          "title": "Draft an accurate use declaration from verified actions",
+          "url": "index.html#P139"
+        },
+        {
+          "id": "P140",
+          "title": "Design a learning exercise that preserves independent authorship",
+          "url": "index.html#P140"
+        }
+      ]
+    },
+    {
+      "id": "S50",
+      "name": "Milestone planning",
+      "suite": "Research",
+      "description": "Break a project into milestones with dependencies and deadlines.",
+      "category": "Research planning and productivity",
+      "source": "library/skills/qr-milestone-planning/SKILL.md",
+      "url": "index.html#S50",
+      "prompts": [
+        {
+          "id": "P141",
+          "title": "Build a semester research calendar",
+          "url": "index.html#P141"
+        },
+        {
+          "id": "P142",
+          "title": "Identify the bottleneck in a proposed schedule",
+          "url": "index.html#P142"
+        },
+        {
+          "id": "P143",
+          "title": "Recover a delayed project while protecting review time",
+          "url": "index.html#P143"
+        }
+      ]
+    },
+    {
+      "id": "S51",
+      "name": "Resource budgeting",
+      "suite": "Research",
+      "description": "Estimate project costs and decide where resources matter most.",
+      "category": "Research planning and productivity",
+      "source": "library/skills/qr-resource-budgeting/SKILL.md",
+      "url": "index.html#S51",
+      "prompts": [
+        {
+          "id": "P144",
+          "title": "Estimate project costs from a small pilot",
+          "url": "index.html#P144"
+        },
+        {
+          "id": "P145",
+          "title": "Design a lower-cost study preserving the primary question",
+          "url": "index.html#P145"
+        },
+        {
+          "id": "P146",
+          "title": "Compare alternative uses of limited research funds",
+          "url": "index.html#P146"
+        }
+      ]
+    },
+    {
+      "id": "S52",
+      "name": "Reproducible workspace",
+      "suite": "Research",
+      "description": "Organize files, versions and instructions for a reproducible project.",
+      "category": "Research planning and productivity",
+      "source": "library/skills/qr-reproducible-workspace/SKILL.md",
+      "url": "index.html#S52",
+      "prompts": [
+        {
+          "id": "P147",
+          "title": "Organize a project for independent reproduction",
+          "url": "index.html#P147"
+        },
+        {
+          "id": "P148",
+          "title": "Trace a reported value through its transformations",
+          "url": "index.html#P148"
+        },
+        {
+          "id": "P149",
+          "title": "Design a clean-environment replay test",
+          "url": "index.html#P149"
+        }
+      ]
+    },
+    {
+      "id": "S53",
+      "name": "Supervision meetings",
+      "suite": "Research",
+      "description": "Prepare an agenda and turn supervisor feedback into actions.",
+      "category": "Research planning and productivity",
+      "source": "library/skills/qr-supervision-meetings/SKILL.md",
+      "url": "index.html#S53",
+      "prompts": [
+        {
+          "id": "P150",
+          "title": "Turn progress notes into a focused supervision agenda",
+          "url": "index.html#P150"
+        },
+        {
+          "id": "P151",
+          "title": "Prepare oral defense questions tied to a draft",
+          "url": "index.html#P151"
+        },
+        {
+          "id": "P152",
+          "title": "Convert supervisor feedback into verifiable actions",
+          "url": "index.html#P152"
+        }
+      ]
+    },
+    {
+      "id": "S54",
+      "name": "Research handover",
+      "suite": "Research",
+      "description": "Transfer project knowledge, files and unresolved decisions.",
+      "category": "Research planning and productivity",
+      "source": "library/skills/qr-research-handover/SKILL.md",
+      "url": "index.html#S54",
+      "prompts": [
+        {
+          "id": "P153",
+          "title": "Prepare a lab handover for a new researcher",
+          "url": "index.html#P153"
+        },
+        {
+          "id": "P154",
+          "title": "Audit a project for single-person dependencies",
+          "url": "index.html#P154"
+        },
+        {
+          "id": "P155",
+          "title": "Design a restart exercise after a long interruption",
+          "url": "index.html#P155"
+        }
+      ]
+    },
+    {
+      "id": "W01",
+      "name": "Argument spine",
+      "suite": "Write",
+      "description": "Map each paragraph to the paper’s central argument.",
+      "category": "Academic writing fundamentals",
+      "source": "write/skills/qr-write-argument-spine/SKILL.md",
+      "url": "index.html#W01",
+      "prompts": [
+        {
+          "id": "WP001",
+          "title": "Reverse-outline the draft",
+          "url": "index.html#WP001"
+        },
+        {
+          "id": "WP002",
+          "title": "Repair a broken inference",
+          "url": "index.html#WP002"
+        },
+        {
+          "id": "WP003",
+          "title": "Write a reader roadmap",
+          "url": "index.html#WP003"
+        }
+      ]
+    },
+    {
+      "id": "W02",
+      "name": "Paragraph craft",
+      "suite": "Write",
+      "description": "Give a paragraph one clear purpose and a strong topic sentence.",
+      "category": "Academic writing fundamentals",
+      "source": "write/skills/qr-write-paragraph-craft/SKILL.md",
+      "url": "index.html#W02",
+      "prompts": [
+        {
+          "id": "WP004",
+          "title": "Restructure a dense paragraph",
+          "url": "index.html#WP004"
+        },
+        {
+          "id": "WP005",
+          "title": "Repair a topic sentence",
+          "url": "index.html#WP005"
+        },
+        {
+          "id": "WP006",
+          "title": "Split competing arguments",
+          "url": "index.html#WP006"
+        }
+      ]
+    },
+    {
+      "id": "W03",
+      "name": "Audience adaptation",
+      "suite": "Write",
+      "description": "Adapt the language and detail to your intended readers.",
+      "category": "Academic writing fundamentals",
+      "source": "write/skills/qr-write-audience-adaptation/SKILL.md",
+      "url": "index.html#W03",
+      "prompts": [
+        {
+          "id": "WP007",
+          "title": "Adapt for a neighboring discipline",
+          "url": "index.html#WP007"
+        },
+        {
+          "id": "WP008",
+          "title": "Write a public summary",
+          "url": "index.html#WP008"
+        },
+        {
+          "id": "WP009",
+          "title": "Prepare an expert version",
+          "url": "index.html#WP009"
+        }
+      ]
+    },
+    {
+      "id": "W04",
+      "name": "Evidence led drafting",
+      "suite": "Write",
+      "description": "Draft from supplied evidence while tracking unsupported claims.",
+      "category": "Academic writing fundamentals",
+      "source": "write/skills/qr-write-evidence-led-drafting/SKILL.md",
+      "url": "index.html#W04",
+      "prompts": [
+        {
+          "id": "WP010",
+          "title": "Draft from research notes",
+          "url": "index.html#WP010"
+        },
+        {
+          "id": "WP011",
+          "title": "Audit claim provenance",
+          "url": "index.html#WP011"
+        },
+        {
+          "id": "WP012",
+          "title": "Write around an evidence gap",
+          "url": "index.html#WP012"
+        }
+      ]
+    },
+    {
+      "id": "W05",
+      "name": "Transitions and cohesion",
+      "suite": "Write",
+      "description": "Connect ideas smoothly across sentences and sections.",
+      "category": "Academic writing fundamentals",
+      "source": "write/skills/qr-write-transitions-and-cohesion/SKILL.md",
+      "url": "index.html#W05",
+      "prompts": [
+        {
+          "id": "WP013",
+          "title": "Connect methods to motivation",
+          "url": "index.html#WP013"
+        },
+        {
+          "id": "WP014",
+          "title": "Connect conflicting findings",
+          "url": "index.html#WP014"
+        },
+        {
+          "id": "WP015",
+          "title": "Remove formulaic signposting",
+          "url": "index.html#WP015"
+        }
+      ]
+    },
+    {
+      "id": "W06",
+      "name": "Title design",
+      "suite": "Write",
+      "description": "Create precise, informative titles that match your study.",
+      "category": "Titles and abstracts",
+      "source": "write/skills/qr-write-title-design/SKILL.md",
+      "url": "index.html#W06",
+      "prompts": [
+        {
+          "id": "WP016",
+          "title": "Generate three title strategies",
+          "url": "index.html#WP016"
+        },
+        {
+          "id": "WP017",
+          "title": "Shorten a title",
+          "url": "index.html#WP017"
+        },
+        {
+          "id": "WP018",
+          "title": "Audit title discoverability",
+          "url": "index.html#WP018"
+        }
+      ]
+    },
+    {
+      "id": "W07",
+      "name": "Structured abstract",
+      "suite": "Write",
+      "description": "Shape your findings into a clear abstract that fits the journal’s word limit.",
+      "category": "Titles and abstracts",
+      "source": "write/skills/qr-write-structured-abstract/SKILL.md",
+      "url": "index.html#W07",
+      "prompts": [
+        {
+          "id": "WP019",
+          "title": "Build a structured abstract",
+          "url": "index.html#WP019"
+        },
+        {
+          "id": "WP020",
+          "title": "Compress to the abstract limit",
+          "url": "index.html#WP020"
+        },
+        {
+          "id": "WP021",
+          "title": "Reconcile abstract numbers",
+          "url": "index.html#WP021"
+        }
+      ]
+    },
+    {
+      "id": "W08",
+      "name": "Narrative abstract",
+      "suite": "Write",
+      "description": "Build a coherent abstract without section headings.",
+      "category": "Titles and abstracts",
+      "source": "write/skills/qr-write-narrative-abstract/SKILL.md",
+      "url": "index.html#W08",
+      "prompts": [
+        {
+          "id": "WP022",
+          "title": "Draft a humanities abstract",
+          "url": "index.html#WP022"
+        },
+        {
+          "id": "WP023",
+          "title": "Write a theoretical abstract",
+          "url": "index.html#WP023"
+        },
+        {
+          "id": "WP024",
+          "title": "Adapt an abstract for a conference",
+          "url": "index.html#WP024"
+        }
+      ]
+    },
+    {
+      "id": "W09",
+      "name": "Keywords and summaries",
+      "suite": "Write",
+      "description": "Choose discoverable keywords and write short summaries.",
+      "category": "Titles and abstracts",
+      "source": "write/skills/qr-write-keywords-and-summaries/SKILL.md",
+      "url": "index.html#W09",
+      "prompts": [
+        {
+          "id": "WP025",
+          "title": "Select indexing keywords",
+          "url": "index.html#WP025"
+        },
+        {
+          "id": "WP026",
+          "title": "Write research highlights",
+          "url": "index.html#WP026"
+        },
+        {
+          "id": "WP027",
+          "title": "Draft a running title",
+          "url": "index.html#WP027"
+        }
+      ]
+    },
+    {
+      "id": "W10",
+      "name": "Opening rationale",
+      "suite": "Write",
+      "description": "Open the introduction with a compelling reason for the study.",
+      "category": "Introductions and positioning",
+      "source": "write/skills/qr-write-opening-rationale/SKILL.md",
+      "url": "index.html#W10",
+      "prompts": [
+        {
+          "id": "WP028",
+          "title": "Open with a decision",
+          "url": "index.html#WP028"
+        },
+        {
+          "id": "WP029",
+          "title": "Open with a theoretical tension",
+          "url": "index.html#WP029"
+        },
+        {
+          "id": "WP030",
+          "title": "Replace inflated urgency",
+          "url": "index.html#WP030"
+        }
+      ]
+    },
+    {
+      "id": "W11",
+      "name": "Gap articulation",
+      "suite": "Write",
+      "description": "Explain what remains unknown and why it matters.",
+      "category": "Introductions and positioning",
+      "source": "write/skills/qr-write-gap-articulation/SKILL.md",
+      "url": "index.html#W11",
+      "prompts": [
+        {
+          "id": "WP031",
+          "title": "Write a bounded gap",
+          "url": "index.html#WP031"
+        },
+        {
+          "id": "WP032",
+          "title": "Challenge a gap statement",
+          "url": "index.html#WP032"
+        },
+        {
+          "id": "WP033",
+          "title": "Connect gap to design",
+          "url": "index.html#WP033"
+        }
+      ]
+    },
+    {
+      "id": "W12",
+      "name": "Conceptual positioning",
+      "suite": "Write",
+      "description": "Position your study within the relevant theoretical debate.",
+      "category": "Introductions and positioning",
+      "source": "write/skills/qr-write-conceptual-positioning/SKILL.md",
+      "url": "index.html#W12",
+      "prompts": [
+        {
+          "id": "WP034",
+          "title": "Introduce a framework",
+          "url": "index.html#WP034"
+        },
+        {
+          "id": "WP035",
+          "title": "Compare conceptual traditions",
+          "url": "index.html#WP035"
+        },
+        {
+          "id": "WP036",
+          "title": "Define an original construct",
+          "url": "index.html#WP036"
+        }
+      ]
+    },
+    {
+      "id": "W13",
+      "name": "Contribution statement",
+      "suite": "Write",
+      "description": "State the contribution without overstating novelty.",
+      "category": "Introductions and positioning",
+      "source": "write/skills/qr-write-contribution-statement/SKILL.md",
+      "url": "index.html#W13",
+      "prompts": [
+        {
+          "id": "WP037",
+          "title": "State contributions succinctly",
+          "url": "index.html#WP037"
+        },
+        {
+          "id": "WP038",
+          "title": "Remove exaggerated novelty",
+          "url": "index.html#WP038"
+        },
+        {
+          "id": "WP039",
+          "title": "Differentiate replication and extension",
+          "url": "index.html#WP039"
+        }
+      ]
+    },
+    {
+      "id": "W14",
+      "name": "Objectives and hypotheses",
+      "suite": "Write",
+      "description": "Write objectives and hypotheses that match the analysis.",
+      "category": "Introductions and positioning",
+      "source": "write/skills/qr-write-objectives-and-hypotheses/SKILL.md",
+      "url": "index.html#W14",
+      "prompts": [
+        {
+          "id": "WP040",
+          "title": "Write the final introduction paragraph",
+          "url": "index.html#WP040"
+        },
+        {
+          "id": "WP041",
+          "title": "Clarify hypothesis status",
+          "url": "index.html#WP041"
+        },
+        {
+          "id": "WP042",
+          "title": "Align multiple aims",
+          "url": "index.html#WP042"
+        }
+      ]
+    },
+    {
+      "id": "W15",
+      "name": "Thematic related work",
+      "suite": "Write",
+      "description": "Organize related work around themes and debates.",
+      "category": "Related work and synthesis",
+      "source": "write/skills/qr-write-thematic-related-work/SKILL.md",
+      "url": "index.html#W15",
+      "prompts": [
+        {
+          "id": "WP043",
+          "title": "Replace a citation catalogue",
+          "url": "index.html#WP043"
+        },
+        {
+          "id": "WP044",
+          "title": "Draft a thematic outline",
+          "url": "index.html#WP044"
+        },
+        {
+          "id": "WP045",
+          "title": "Write a synthesis paragraph",
+          "url": "index.html#WP045"
+        }
+      ]
+    },
+    {
+      "id": "W16",
+      "name": "Conflicting findings",
+      "suite": "Write",
+      "description": "Explain disagreements across published findings.",
+      "category": "Related work and synthesis",
+      "source": "write/skills/qr-write-conflicting-findings/SKILL.md",
+      "url": "index.html#W16",
+      "prompts": [
+        {
+          "id": "WP046",
+          "title": "Explain apparent disagreement",
+          "url": "index.html#WP046"
+        },
+        {
+          "id": "WP047",
+          "title": "Present rival interpretations",
+          "url": "index.html#WP047"
+        },
+        {
+          "id": "WP048",
+          "title": "Write a cautious synthesis",
+          "url": "index.html#WP048"
+        }
+      ]
+    },
+    {
+      "id": "W17",
+      "name": "Attribution and paraphrase",
+      "suite": "Write",
+      "description": "Paraphrase accurately while keeping sources visible.",
+      "category": "Related work and synthesis",
+      "source": "write/skills/qr-write-attribution-and-paraphrase/SKILL.md",
+      "url": "index.html#W17",
+      "prompts": [
+        {
+          "id": "WP049",
+          "title": "Paraphrase without patchwriting",
+          "url": "index.html#WP049"
+        },
+        {
+          "id": "WP050",
+          "title": "Audit quotation fidelity",
+          "url": "index.html#WP050"
+        },
+        {
+          "id": "WP051",
+          "title": "Repair citation placement",
+          "url": "index.html#WP051"
+        }
+      ]
+    },
+    {
+      "id": "W18",
+      "name": "Comparative prior work",
+      "suite": "Write",
+      "description": "Compare your approach directly with earlier work.",
+      "category": "Related work and synthesis",
+      "source": "write/skills/qr-write-comparative-prior-work/SKILL.md",
+      "url": "index.html#W18",
+      "prompts": [
+        {
+          "id": "WP052",
+          "title": "Write a fair baseline comparison",
+          "url": "index.html#WP052"
+        },
+        {
+          "id": "WP053",
+          "title": "Position a method against its nearest neighbor",
+          "url": "index.html#WP053"
+        },
+        {
+          "id": "WP054",
+          "title": "Summarize a comparison table",
+          "url": "index.html#WP054"
+        }
+      ]
+    },
+    {
+      "id": "W19",
+      "name": "Study design reporting",
+      "suite": "Write",
+      "description": "Describe the study setting, design and selection process.",
+      "category": "Methods and reproducibility",
+      "source": "write/skills/qr-write-study-design-reporting/SKILL.md",
+      "url": "index.html#W19",
+      "prompts": [
+        {
+          "id": "WP055",
+          "title": "Draft a design subsection",
+          "url": "index.html#WP055"
+        },
+        {
+          "id": "WP056",
+          "title": "Document procedural deviations",
+          "url": "index.html#WP056"
+        },
+        {
+          "id": "WP057",
+          "title": "Describe allocation and masking",
+          "url": "index.html#WP057"
+        }
+      ]
+    },
+    {
+      "id": "W20",
+      "name": "Data preparation reporting",
+      "suite": "Write",
+      "description": "Document exclusions, cleaning and preparation of data.",
+      "category": "Methods and reproducibility",
+      "source": "write/skills/qr-write-data-preparation-reporting/SKILL.md",
+      "url": "index.html#W20",
+      "prompts": [
+        {
+          "id": "WP058",
+          "title": "Describe preprocessing",
+          "url": "index.html#WP058"
+        },
+        {
+          "id": "WP059",
+          "title": "Explain missing-data handling",
+          "url": "index.html#WP059"
+        },
+        {
+          "id": "WP060",
+          "title": "Report dataset partitions",
+          "url": "index.html#WP060"
+        }
+      ]
+    },
+    {
+      "id": "W21",
+      "name": "Analysis specification",
+      "suite": "Write",
+      "description": "Describe analyses clearly enough for readers to evaluate them.",
+      "category": "Methods and reproducibility",
+      "source": "write/skills/qr-write-analysis-specification/SKILL.md",
+      "url": "index.html#W21",
+      "prompts": [
+        {
+          "id": "WP061",
+          "title": "Translate an analysis script into prose",
+          "url": "index.html#WP061"
+        },
+        {
+          "id": "WP062",
+          "title": "Explain uncertainty estimation",
+          "url": "index.html#WP062"
+        },
+        {
+          "id": "WP063",
+          "title": "Write a multiplicity statement",
+          "url": "index.html#WP063"
+        }
+      ]
+    },
+    {
+      "id": "W22",
+      "name": "Computational reproducibility",
+      "suite": "Write",
+      "description": "Report software, environments and computational steps.",
+      "category": "Methods and reproducibility",
+      "source": "write/skills/qr-write-computational-reproducibility/SKILL.md",
+      "url": "index.html#W22",
+      "prompts": [
+        {
+          "id": "WP064",
+          "title": "Write computational methods",
+          "url": "index.html#WP064"
+        },
+        {
+          "id": "WP065",
+          "title": "Document model selection",
+          "url": "index.html#WP065"
+        },
+        {
+          "id": "WP066",
+          "title": "Prepare a replication appendix",
+          "url": "index.html#WP066"
+        }
+      ]
+    },
+    {
+      "id": "W23",
+      "name": "Qualitative methods writing",
+      "suite": "Write",
+      "description": "Describe qualitative sampling, coding and researcher position.",
+      "category": "Methods and reproducibility",
+      "source": "write/skills/qr-write-qualitative-methods-writing/SKILL.md",
+      "url": "index.html#W23",
+      "prompts": [
+        {
+          "id": "WP067",
+          "title": "Describe fieldwork",
+          "url": "index.html#WP067"
+        },
+        {
+          "id": "WP068",
+          "title": "Write an analytic process account",
+          "url": "index.html#WP068"
+        },
+        {
+          "id": "WP069",
+          "title": "Develop a reflexivity statement",
+          "url": "index.html#WP069"
+        }
+      ]
+    },
+    {
+      "id": "W24",
+      "name": "Participant flow",
+      "suite": "Write",
+      "description": "Account for participants at each stage of the study.",
+      "category": "Results and interpretation",
+      "source": "write/skills/qr-write-participant-flow/SKILL.md",
+      "url": "index.html#W24",
+      "prompts": [
+        {
+          "id": "WP070",
+          "title": "Write sample flow",
+          "url": "index.html#WP070"
+        },
+        {
+          "id": "WP071",
+          "title": "Audit attrition prose",
+          "url": "index.html#WP071"
+        },
+        {
+          "id": "WP072",
+          "title": "Reconcile competing sample counts",
+          "url": "index.html#WP072"
+        }
+      ]
+    },
+    {
+      "id": "W25",
+      "name": "Effect estimates",
+      "suite": "Write",
+      "description": "Report effect sizes and uncertainty in interpretable units.",
+      "category": "Results and interpretation",
+      "source": "write/skills/qr-write-effect-estimates/SKILL.md",
+      "url": "index.html#W25",
+      "prompts": [
+        {
+          "id": "WP073",
+          "title": "Write a primary effect sentence",
+          "url": "index.html#WP073"
+        },
+        {
+          "id": "WP074",
+          "title": "Explain absolute versus relative change",
+          "url": "index.html#WP074"
+        },
+        {
+          "id": "WP075",
+          "title": "Audit interval wording",
+          "url": "index.html#WP075"
+        }
+      ]
+    },
+    {
+      "id": "W26",
+      "name": "Null and uncertain results",
+      "suite": "Write",
+      "description": "Explain inconclusive results without claiming equivalence.",
+      "category": "Results and interpretation",
+      "source": "write/skills/qr-write-null-and-uncertain-results/SKILL.md",
+      "url": "index.html#W26",
+      "prompts": [
+        {
+          "id": "WP076",
+          "title": "Report an inconclusive result",
+          "url": "index.html#WP076"
+        },
+        {
+          "id": "WP077",
+          "title": "Review an equivalence claim",
+          "url": "index.html#WP077"
+        },
+        {
+          "id": "WP078",
+          "title": "Explain limited precision",
+          "url": "index.html#WP078"
+        }
+      ]
+    },
+    {
+      "id": "W27",
+      "name": "Subgroups and sensitivity",
+      "suite": "Write",
+      "description": "Report secondary analyses and distinguish exploratory work.",
+      "category": "Results and interpretation",
+      "source": "write/skills/qr-write-subgroups-and-sensitivity/SKILL.md",
+      "url": "index.html#W27",
+      "prompts": [
+        {
+          "id": "WP079",
+          "title": "Write subgroup results",
+          "url": "index.html#WP079"
+        },
+        {
+          "id": "WP080",
+          "title": "Summarize sensitivity checks",
+          "url": "index.html#WP080"
+        },
+        {
+          "id": "WP081",
+          "title": "Disclose selective exploration",
+          "url": "index.html#WP081"
+        }
+      ]
+    },
+    {
+      "id": "W28",
+      "name": "Qualitative findings",
+      "suite": "Write",
+      "description": "Connect qualitative themes to supporting excerpts.",
+      "category": "Results and interpretation",
+      "source": "write/skills/qr-write-qualitative-findings/SKILL.md",
+      "url": "index.html#W28",
+      "prompts": [
+        {
+          "id": "WP082",
+          "title": "Write a theme section",
+          "url": "index.html#WP082"
+        },
+        {
+          "id": "WP083",
+          "title": "Integrate a negative case",
+          "url": "index.html#WP083"
+        },
+        {
+          "id": "WP084",
+          "title": "Protect participant voice",
+          "url": "index.html#WP084"
+        }
+      ]
+    },
+    {
+      "id": "W29",
+      "name": "Discussion opening",
+      "suite": "Write",
+      "description": "Open the discussion with a calibrated interpretation of findings.",
+      "category": "Discussion and conclusions",
+      "source": "write/skills/qr-write-discussion-opening/SKILL.md",
+      "url": "index.html#W29",
+      "prompts": [
+        {
+          "id": "WP085",
+          "title": "Open with the main answer",
+          "url": "index.html#WP085"
+        },
+        {
+          "id": "WP086",
+          "title": "Connect findings to prior work",
+          "url": "index.html#WP086"
+        },
+        {
+          "id": "WP087",
+          "title": "Restructure a scattered discussion",
+          "url": "index.html#WP087"
+        }
+      ]
+    },
+    {
+      "id": "W30",
+      "name": "Mechanistic interpretation",
+      "suite": "Write",
+      "description": "Separate possible mechanisms from demonstrated explanations.",
+      "category": "Discussion and conclusions",
+      "source": "write/skills/qr-write-mechanistic-interpretation/SKILL.md",
+      "url": "index.html#W30",
+      "prompts": [
+        {
+          "id": "WP088",
+          "title": "Draft a mechanism hypothesis",
+          "url": "index.html#WP088"
+        },
+        {
+          "id": "WP089",
+          "title": "Test a causal interpretation",
+          "url": "index.html#WP089"
+        },
+        {
+          "id": "WP090",
+          "title": "Connect theory to observation",
+          "url": "index.html#WP090"
+        }
+      ]
+    },
+    {
+      "id": "W31",
+      "name": "Limitations writing",
+      "suite": "Write",
+      "description": "Explain how each limitation affects interpretation.",
+      "category": "Discussion and conclusions",
+      "source": "write/skills/qr-write-limitations-writing/SKILL.md",
+      "url": "index.html#W31",
+      "prompts": [
+        {
+          "id": "WP091",
+          "title": "Write a substantive limitations section",
+          "url": "index.html#WP091"
+        },
+        {
+          "id": "WP092",
+          "title": "Remove defensive language",
+          "url": "index.html#WP092"
+        },
+        {
+          "id": "WP093",
+          "title": "Distinguish unresolved bias from imprecision",
+          "url": "index.html#WP093"
+        }
+      ]
+    },
+    {
+      "id": "W32",
+      "name": "Practical implications",
+      "suite": "Write",
+      "description": "Translate findings into appropriately bounded recommendations.",
+      "category": "Discussion and conclusions",
+      "source": "write/skills/qr-write-practical-implications/SKILL.md",
+      "url": "index.html#W32",
+      "prompts": [
+        {
+          "id": "WP094",
+          "title": "Write a practitioner-facing implication",
+          "url": "index.html#WP094"
+        },
+        {
+          "id": "WP095",
+          "title": "Assess transfer to another setting",
+          "url": "index.html#WP095"
+        },
+        {
+          "id": "WP096",
+          "title": "Temper a policy recommendation",
+          "url": "index.html#WP096"
+        }
+      ]
+    },
+    {
+      "id": "W33",
+      "name": "Closing conclusions",
+      "suite": "Write",
+      "description": "Close the paper with a clear answer and remaining uncertainty.",
+      "category": "Discussion and conclusions",
+      "source": "write/skills/qr-write-closing-conclusions/SKILL.md",
+      "url": "index.html#W33",
+      "prompts": [
+        {
+          "id": "WP097",
+          "title": "Write a two-sentence conclusion",
+          "url": "index.html#WP097"
+        },
+        {
+          "id": "WP098",
+          "title": "Audit a final paragraph for new claims",
+          "url": "index.html#WP098"
+        },
+        {
+          "id": "WP099",
+          "title": "Prioritize future work",
+          "url": "index.html#WP099"
+        }
+      ]
+    },
+    {
+      "id": "W34",
+      "name": "Voice preservation",
+      "suite": "Write",
+      "description": "Edit a passage while retaining the author’s voice and terminology.",
+      "category": "Scientific language and editing",
+      "source": "write/skills/qr-write-voice-preservation/SKILL.md",
+      "url": "index.html#W34",
+      "prompts": [
+        {
+          "id": "WP100",
+          "title": "Make a light copyedit",
+          "url": "index.html#WP100"
+        },
+        {
+          "id": "WP101",
+          "title": "Recover the author’s voice",
+          "url": "index.html#WP101"
+        },
+        {
+          "id": "WP102",
+          "title": "Compare two editing depths",
+          "url": "index.html#WP102"
+        }
+      ]
+    },
+    {
+      "id": "W35",
+      "name": "Concise scientific prose",
+      "suite": "Write",
+      "description": "Cut unnecessary words while preserving meaning and nuance.",
+      "category": "Scientific language and editing",
+      "source": "write/skills/qr-write-concise-scientific-prose/SKILL.md",
+      "url": "index.html#W35",
+      "prompts": [
+        {
+          "id": "WP103",
+          "title": "Cut a passage by a specified amount",
+          "url": "index.html#WP103"
+        },
+        {
+          "id": "WP104",
+          "title": "Replace nominalizations",
+          "url": "index.html#WP104"
+        },
+        {
+          "id": "WP105",
+          "title": "Trim repeated findings",
+          "url": "index.html#WP105"
+        }
+      ]
+    },
+    {
+      "id": "W36",
+      "name": "Terminology consistency",
+      "suite": "Write",
+      "description": "Make terminology, symbols and abbreviations consistent.",
+      "category": "Scientific language and editing",
+      "source": "write/skills/qr-write-terminology-consistency/SKILL.md",
+      "url": "index.html#W36",
+      "prompts": [
+        {
+          "id": "WP106",
+          "title": "Build a controlled glossary",
+          "url": "index.html#WP106"
+        },
+        {
+          "id": "WP107",
+          "title": "Audit abbreviations",
+          "url": "index.html#WP107"
+        },
+        {
+          "id": "WP108",
+          "title": "Normalize variable names",
+          "url": "index.html#WP108"
+        }
+      ]
+    },
+    {
+      "id": "W37",
+      "name": "Translation fidelity",
+      "suite": "Write",
+      "description": "Check that a translation preserves the original claims.",
+      "category": "Scientific language and editing",
+      "source": "write/skills/qr-write-translation-fidelity/SKILL.md",
+      "url": "index.html#W37",
+      "prompts": [
+        {
+          "id": "WP109",
+          "title": "Translate a scholarly paragraph",
+          "url": "index.html#WP109"
+        },
+        {
+          "id": "WP110",
+          "title": "Audit a supplied translation",
+          "url": "index.html#WP110"
+        },
+        {
+          "id": "WP111",
+          "title": "Prepare a bilingual glossary",
+          "url": "index.html#WP111"
+        }
+      ]
+    },
+    {
+      "id": "W38",
+      "name": "Grammar and precision",
+      "suite": "Write",
+      "description": "Improve sentence clarity, grammar and precision.",
+      "category": "Scientific language and editing",
+      "source": "write/skills/qr-write-grammar-and-precision/SKILL.md",
+      "url": "index.html#W38",
+      "prompts": [
+        {
+          "id": "WP112",
+          "title": "Correct grammar only",
+          "url": "index.html#WP112"
+        },
+        {
+          "id": "WP113",
+          "title": "Repair ambiguous modifiers",
+          "url": "index.html#WP113"
+        },
+        {
+          "id": "WP114",
+          "title": "Audit tense and agency",
+          "url": "index.html#WP114"
+        }
+      ]
+    },
+    {
+      "id": "W39",
+      "name": "Meaning drift audit",
+      "suite": "Write",
+      "description": "Compare drafts for subtle changes in meaning, scope or certainty.",
+      "category": "Scientific language and editing",
+      "source": "write/skills/qr-write-meaning-drift-audit/SKILL.md",
+      "url": "index.html#W39",
+      "prompts": [
+        {
+          "id": "WP115",
+          "title": "Compare a revision with its original",
+          "url": "index.html#WP115"
+        },
+        {
+          "id": "WP116",
+          "title": "Audit a shortened abstract",
+          "url": "index.html#WP116"
+        },
+        {
+          "id": "WP117",
+          "title": "Review an AI rewrite",
+          "url": "index.html#WP117"
+        }
+      ]
+    },
+    {
+      "id": "W40",
+      "name": "Display selection",
+      "suite": "Write",
+      "description": "Choose a chart or table that fits the comparison.",
+      "category": "Figures tables and captions",
+      "source": "write/skills/qr-write-display-selection/SKILL.md",
+      "url": "index.html#W40",
+      "prompts": [
+        {
+          "id": "WP118",
+          "title": "Choose a table or visualization",
+          "url": "index.html#WP118"
+        },
+        {
+          "id": "WP119",
+          "title": "Plan a multipanel figure",
+          "url": "index.html#WP119"
+        },
+        {
+          "id": "WP120",
+          "title": "Reduce redundant displays",
+          "url": "index.html#WP120"
+        }
+      ]
+    },
+    {
+      "id": "W41",
+      "name": "Figure legends",
+      "suite": "Write",
+      "description": "Write captions that explain panels, units and uncertainty.",
+      "category": "Figures tables and captions",
+      "source": "write/skills/qr-write-figure-legends/SKILL.md",
+      "url": "index.html#W41",
+      "prompts": [
+        {
+          "id": "WP121",
+          "title": "Draft a standalone caption",
+          "url": "index.html#WP121"
+        },
+        {
+          "id": "WP122",
+          "title": "Audit a multipanel legend",
+          "url": "index.html#WP122"
+        },
+        {
+          "id": "WP123",
+          "title": "Clarify uncertainty encoding",
+          "url": "index.html#WP123"
+        }
+      ]
+    },
+    {
+      "id": "W42",
+      "name": "Table notes",
+      "suite": "Write",
+      "description": "Clarify tables with labels, units and explanatory notes.",
+      "category": "Figures tables and captions",
+      "source": "write/skills/qr-write-table-notes/SKILL.md",
+      "url": "index.html#W42",
+      "prompts": [
+        {
+          "id": "WP124",
+          "title": "Write table footnotes",
+          "url": "index.html#WP124"
+        },
+        {
+          "id": "WP125",
+          "title": "Reconcile table totals",
+          "url": "index.html#WP125"
+        },
+        {
+          "id": "WP126",
+          "title": "Improve table headings",
+          "url": "index.html#WP126"
+        }
+      ]
+    },
+    {
+      "id": "W43",
+      "name": "Accessible figure text",
+      "suite": "Write",
+      "description": "Describe a figure for readers using assistive technology.",
+      "category": "Figures tables and captions",
+      "source": "write/skills/qr-write-accessible-figure-text/SKILL.md",
+      "url": "index.html#W43",
+      "prompts": [
+        {
+          "id": "WP127",
+          "title": "Write concise alternative text",
+          "url": "index.html#WP127"
+        },
+        {
+          "id": "WP128",
+          "title": "Prepare a long description",
+          "url": "index.html#WP128"
+        },
+        {
+          "id": "WP129",
+          "title": "Audit nonvisual comprehension",
+          "url": "index.html#WP129"
+        }
+      ]
+    },
+    {
+      "id": "W44",
+      "name": "Display integrity",
+      "suite": "Write",
+      "description": "Check visual scales, labels and comparisons for distortion.",
+      "category": "Figures tables and captions",
+      "source": "write/skills/qr-write-display-integrity/SKILL.md",
+      "url": "index.html#W44",
+      "prompts": [
+        {
+          "id": "WP130",
+          "title": "Verify text against displays",
+          "url": "index.html#WP130"
+        },
+        {
+          "id": "WP131",
+          "title": "Audit example selection",
+          "url": "index.html#WP131"
+        },
+        {
+          "id": "WP132",
+          "title": "Check figure provenance",
+          "url": "index.html#WP132"
+        }
+      ]
+    },
+    {
+      "id": "W45",
+      "name": "Venue fit",
+      "suite": "Write",
+      "description": "Compare journals by audience, scope and submission requirements.",
+      "category": "Journal selection and submission",
+      "source": "write/skills/qr-write-venue-fit/SKILL.md",
+      "url": "index.html#W45",
+      "prompts": [
+        {
+          "id": "WP133",
+          "title": "Shortlist suitable venues",
+          "url": "index.html#WP133"
+        },
+        {
+          "id": "WP134",
+          "title": "Compare publication constraints",
+          "url": "index.html#WP134"
+        },
+        {
+          "id": "WP135",
+          "title": "Audit a venue recommendation",
+          "url": "index.html#WP135"
+        }
+      ]
+    },
+    {
+      "id": "W46",
+      "name": "Submission checklist",
+      "suite": "Write",
+      "description": "Check that every required submission item is ready.",
+      "category": "Journal selection and submission",
+      "source": "write/skills/qr-write-submission-checklist/SKILL.md",
+      "url": "index.html#W46",
+      "prompts": [
+        {
+          "id": "WP136",
+          "title": "Build a submission checklist",
+          "url": "index.html#WP136"
+        },
+        {
+          "id": "WP137",
+          "title": "Audit length and structure",
+          "url": "index.html#WP137"
+        },
+        {
+          "id": "WP138",
+          "title": "Prepare a double-anonymous review check",
+          "url": "index.html#WP138"
+        }
+      ]
+    },
+    {
+      "id": "W47",
+      "name": "Cover letter",
+      "suite": "Write",
+      "description": "Draft an editor cover letter grounded in the manuscript.",
+      "category": "Journal selection and submission",
+      "source": "write/skills/qr-write-cover-letter/SKILL.md",
+      "url": "index.html#W47",
+      "prompts": [
+        {
+          "id": "WP139",
+          "title": "Draft a concise editorial letter",
+          "url": "index.html#WP139"
+        },
+        {
+          "id": "WP140",
+          "title": "Revise an overstated pitch",
+          "url": "index.html#WP140"
+        },
+        {
+          "id": "WP141",
+          "title": "Adapt a transfer letter",
+          "url": "index.html#WP141"
+        }
+      ]
+    },
+    {
+      "id": "W48",
+      "name": "Research declarations",
+      "suite": "Write",
+      "description": "Prepare accurate ethics, funding and conflict statements.",
+      "category": "Journal selection and submission",
+      "source": "write/skills/qr-write-research-declarations/SKILL.md",
+      "url": "index.html#W48",
+      "prompts": [
+        {
+          "id": "WP142",
+          "title": "Prepare an ethics statement",
+          "url": "index.html#WP142"
+        },
+        {
+          "id": "WP143",
+          "title": "Draft funding and interest disclosures",
+          "url": "index.html#WP143"
+        },
+        {
+          "id": "WP144",
+          "title": "Document AI assistance",
+          "url": "index.html#WP144"
+        }
+      ]
+    },
+    {
+      "id": "W49",
+      "name": "Availability statements",
+      "suite": "Write",
+      "description": "Describe where and how readers can access data and code.",
+      "category": "Journal selection and submission",
+      "source": "write/skills/qr-write-availability-statements/SKILL.md",
+      "url": "index.html#W49",
+      "prompts": [
+        {
+          "id": "WP145",
+          "title": "Write a data availability statement",
+          "url": "index.html#WP145"
+        },
+        {
+          "id": "WP146",
+          "title": "Describe software availability",
+          "url": "index.html#WP146"
+        },
+        {
+          "id": "WP147",
+          "title": "Plan a restricted-data supplement",
+          "url": "index.html#WP147"
+        }
+      ]
+    },
+    {
+      "id": "W50",
+      "name": "Comment triage",
+      "suite": "Write",
+      "description": "Group reviewer comments by issue, priority and dependency.",
+      "category": "Reviewer responses and revision",
+      "source": "write/skills/qr-write-comment-triage/SKILL.md",
+      "url": "index.html#W50",
+      "prompts": [
+        {
+          "id": "WP148",
+          "title": "Decompose reviewer comments",
+          "url": "index.html#WP148"
+        },
+        {
+          "id": "WP149",
+          "title": "Resolve conflicting feedback",
+          "url": "index.html#WP149"
+        },
+        {
+          "id": "WP150",
+          "title": "Plan the revision sequence",
+          "url": "index.html#WP150"
+        }
+      ]
+    },
+    {
+      "id": "W51",
+      "name": "Point by point replies",
+      "suite": "Write",
+      "description": "Respond to each reviewer with a clear answer and traceable change.",
+      "category": "Reviewer responses and revision",
+      "source": "write/skills/qr-write-point-by-point-replies/SKILL.md",
+      "url": "index.html#W51",
+      "prompts": [
+        {
+          "id": "WP151",
+          "title": "Draft responses to accepted changes",
+          "url": "index.html#WP151"
+        },
+        {
+          "id": "WP152",
+          "title": "Respond to a misunderstanding",
+          "url": "index.html#WP152"
+        },
+        {
+          "id": "WP153",
+          "title": "Audit a response letter",
+          "url": "index.html#WP153"
+        }
+      ]
+    },
+    {
+      "id": "W52",
+      "name": "Reasoned disagreement",
+      "suite": "Write",
+      "description": "Disagree respectfully with a reviewer using evidence.",
+      "category": "Reviewer responses and revision",
+      "source": "write/skills/qr-write-reasoned-disagreement/SKILL.md",
+      "url": "index.html#W52",
+      "prompts": [
+        {
+          "id": "WP154",
+          "title": "Decline an inappropriate analysis",
+          "url": "index.html#WP154"
+        },
+        {
+          "id": "WP155",
+          "title": "Respond to an infeasible request",
+          "url": "index.html#WP155"
+        },
+        {
+          "id": "WP156",
+          "title": "Handle a suggested citation",
+          "url": "index.html#WP156"
+        }
+      ]
+    },
+    {
+      "id": "W53",
+      "name": "Revision verification",
+      "suite": "Write",
+      "description": "Check that promised revisions appear throughout the paper.",
+      "category": "Reviewer responses and revision",
+      "source": "write/skills/qr-write-revision-verification/SKILL.md",
+      "url": "index.html#W53",
+      "prompts": [
+        {
+          "id": "WP157",
+          "title": "Check promised changes",
+          "url": "index.html#WP157"
+        },
+        {
+          "id": "WP158",
+          "title": "Detect regression after editing",
+          "url": "index.html#WP158"
+        },
+        {
+          "id": "WP159",
+          "title": "Prepare a final review summary",
+          "url": "index.html#WP159"
+        }
+      ]
+    },
+    {
+      "id": "W54",
+      "name": "Resubmission narrative",
+      "suite": "Write",
+      "description": "Summarize major changes for the editor on resubmission.",
+      "category": "Reviewer responses and revision",
+      "source": "write/skills/qr-write-resubmission-narrative/SKILL.md",
+      "url": "index.html#W54",
+      "prompts": [
+        {
+          "id": "WP160",
+          "title": "Draft a resubmission letter",
+          "url": "index.html#WP160"
+        },
+        {
+          "id": "WP161",
+          "title": "Explain a changed conclusion",
+          "url": "index.html#WP161"
+        },
+        {
+          "id": "WP162",
+          "title": "Prepare a clean change summary",
+          "url": "index.html#WP162"
+        }
+      ]
+    },
+    {
+      "id": "W55",
+      "name": "Thesis architecture",
+      "suite": "Write",
+      "description": "Plan a thesis around one coherent contribution.",
+      "category": "Thesis and dissertation writing",
+      "source": "write/skills/qr-write-thesis-architecture/SKILL.md",
+      "url": "index.html#W55",
+      "prompts": [
+        {
+          "id": "WP163",
+          "title": "Design a dissertation outline",
+          "url": "index.html#WP163"
+        },
+        {
+          "id": "WP164",
+          "title": "Audit chapter dependencies",
+          "url": "index.html#WP164"
+        },
+        {
+          "id": "WP165",
+          "title": "Adapt an article collection",
+          "url": "index.html#WP165"
+        }
+      ]
+    },
+    {
+      "id": "W56",
+      "name": "Proposal development",
+      "suite": "Write",
+      "description": "Develop a proposal linking aims, methods and feasibility.",
+      "category": "Thesis and dissertation writing",
+      "source": "write/skills/qr-write-proposal-development/SKILL.md",
+      "url": "index.html#W56",
+      "prompts": [
+        {
+          "id": "WP166",
+          "title": "Draft a proposal synopsis",
+          "url": "index.html#WP166"
+        },
+        {
+          "id": "WP167",
+          "title": "Write a feasibility section",
+          "url": "index.html#WP167"
+        },
+        {
+          "id": "WP168",
+          "title": "Prepare a contingency plan",
+          "url": "index.html#WP168"
+        }
+      ]
+    },
+    {
+      "id": "W57",
+      "name": "Literature chapter",
+      "suite": "Write",
+      "description": "Build a literature chapter around the thesis question.",
+      "category": "Thesis and dissertation writing",
+      "source": "write/skills/qr-write-literature-chapter/SKILL.md",
+      "url": "index.html#W57",
+      "prompts": [
+        {
+          "id": "WP169",
+          "title": "Plan a critical literature chapter",
+          "url": "index.html#WP169"
+        },
+        {
+          "id": "WP170",
+          "title": "Introduce a scholarly debate",
+          "url": "index.html#WP170"
+        },
+        {
+          "id": "WP171",
+          "title": "Write a chapter-to-question bridge",
+          "url": "index.html#WP171"
+        }
+      ]
+    },
+    {
+      "id": "W58",
+      "name": "Thesis methods chapter",
+      "suite": "Write",
+      "description": "Document the choices behind a thesis methodology.",
+      "category": "Thesis and dissertation writing",
+      "source": "write/skills/qr-write-thesis-methods-chapter/SKILL.md",
+      "url": "index.html#W58",
+      "prompts": [
+        {
+          "id": "WP172",
+          "title": "Write a design justification",
+          "url": "index.html#WP172"
+        },
+        {
+          "id": "WP173",
+          "title": "Document a protocol change",
+          "url": "index.html#WP173"
+        },
+        {
+          "id": "WP174",
+          "title": "Connect methods across studies",
+          "url": "index.html#WP174"
+        }
+      ]
+    },
+    {
+      "id": "W59",
+      "name": "Integrative discussion",
+      "suite": "Write",
+      "description": "Connect findings across chapters into one discussion.",
+      "category": "Thesis and dissertation writing",
+      "source": "write/skills/qr-write-integrative-discussion/SKILL.md",
+      "url": "index.html#W59",
+      "prompts": [
+        {
+          "id": "WP175",
+          "title": "Synthesize across chapters",
+          "url": "index.html#WP175"
+        },
+        {
+          "id": "WP176",
+          "title": "Address inconsistent findings",
+          "url": "index.html#WP176"
+        },
+        {
+          "id": "WP177",
+          "title": "Write the thesis contribution",
+          "url": "index.html#WP177"
+        }
+      ]
+    },
+    {
+      "id": "W60",
+      "name": "Defense preparation",
+      "suite": "Write",
+      "description": "Prepare concise answers to likely defense questions.",
+      "category": "Thesis and dissertation writing",
+      "source": "write/skills/qr-write-defense-preparation/SKILL.md",
+      "url": "index.html#W60",
+      "prompts": [
+        {
+          "id": "WP178",
+          "title": "Conduct a mock viva",
+          "url": "index.html#WP178"
+        },
+        {
+          "id": "WP179",
+          "title": "Prepare a defense opening",
+          "url": "index.html#WP179"
+        },
+        {
+          "id": "WP180",
+          "title": "Rehearse difficult questions",
+          "url": "index.html#WP180"
+        }
+      ]
+    },
+    {
+      "id": "quillratio",
+      "name": "Verify",
+      "suite": "Check",
+      "description": "Compare selected numerical claims with one supplied analysis. Check simple two-sided t reports for consistency.",
+      "category": "Evidence",
+      "source": "skills/quillratio/SKILL.md",
+      "url": "index.html#quillratio",
+      "prompts": []
+    },
+    {
+      "id": "quillratio-review",
+      "name": "Review",
+      "suite": "Check",
+      "description": "Review a manuscript for unsupported claims and prioritize revisions.",
+      "category": "Evidence",
+      "source": "skills/quillratio-review/SKILL.md",
+      "url": "index.html#quillratio-review",
+      "prompts": []
+    },
+    {
+      "id": "T01",
+      "name": "Concept ladder",
+      "suite": "Teach",
+      "description": "Explain a difficult concept at three levels of depth.",
+      "category": "Concept explanation and learning",
+      "source": "teach/skills/qr-teach-concept-ladder/SKILL.md",
+      "url": "index.html#T01",
+      "prompts": [
+        {
+          "id": "TP001",
+          "title": "Explain a concept at three levels",
+          "url": "index.html#TP001"
+        },
+        {
+          "id": "TP002",
+          "title": "Repair an oversimplified explanation",
+          "url": "index.html#TP002"
+        },
+        {
+          "id": "TP003",
+          "title": "Build a teach-back check",
+          "url": "index.html#TP003"
+        }
+      ]
+    },
+    {
+      "id": "T02",
+      "name": "Prerequisite diagnosis",
+      "suite": "Teach",
+      "description": "Find missing foundations before introducing new material.",
+      "category": "Concept explanation and learning",
+      "source": "teach/skills/qr-teach-prerequisite-diagnosis/SKILL.md",
+      "url": "index.html#T02",
+      "prompts": [
+        {
+          "id": "TP004",
+          "title": "Locate a missing prerequisite",
+          "url": "index.html#TP004"
+        },
+        {
+          "id": "TP005",
+          "title": "Design a short catch-up lesson",
+          "url": "index.html#TP005"
+        },
+        {
+          "id": "TP006",
+          "title": "Separate terminology from understanding",
+          "url": "index.html#TP006"
+        }
+      ]
+    },
+    {
+      "id": "T03",
+      "name": "Analogies and limits",
+      "suite": "Teach",
+      "description": "Teach through analogy and show where it breaks down.",
+      "category": "Concept explanation and learning",
+      "source": "teach/skills/qr-teach-analogies-and-limits/SKILL.md",
+      "url": "index.html#T03",
+      "prompts": [
+        {
+          "id": "TP007",
+          "title": "Construct a bounded analogy",
+          "url": "index.html#TP007"
+        },
+        {
+          "id": "TP008",
+          "title": "Critique a misleading metaphor",
+          "url": "index.html#TP008"
+        },
+        {
+          "id": "TP009",
+          "title": "Test transfer beyond a metaphor",
+          "url": "index.html#TP009"
+        }
+      ]
+    },
+    {
+      "id": "T04",
+      "name": "Worked examples",
+      "suite": "Teach",
+      "description": "Demonstrate a process with explicit reasoning at each step.",
+      "category": "Concept explanation and learning",
+      "source": "teach/skills/qr-teach-worked-examples/SKILL.md",
+      "url": "index.html#T04",
+      "prompts": [
+        {
+          "id": "TP010",
+          "title": "Annotate a worked solution",
+          "url": "index.html#TP010"
+        },
+        {
+          "id": "TP011",
+          "title": "Fade guidance across examples",
+          "url": "index.html#TP011"
+        },
+        {
+          "id": "TP012",
+          "title": "Check independent method choice",
+          "url": "index.html#TP012"
+        }
+      ]
+    },
+    {
+      "id": "T05",
+      "name": "Retrieval practice",
+      "suite": "Teach",
+      "description": "Build practice questions that strengthen recall over time.",
+      "category": "Concept explanation and learning",
+      "source": "teach/skills/qr-teach-retrieval-practice/SKILL.md",
+      "url": "index.html#T05",
+      "prompts": [
+        {
+          "id": "TP013",
+          "title": "Create a retrieval set",
+          "url": "index.html#TP013"
+        },
+        {
+          "id": "TP014",
+          "title": "Plan spaced review",
+          "url": "index.html#TP014"
+        },
+        {
+          "id": "TP015",
+          "title": "Build an error journal",
+          "url": "index.html#TP015"
+        }
+      ]
+    },
+    {
+      "id": "T06",
+      "name": "Diagnostic dialogue",
+      "suite": "Teach",
+      "description": "Use questions to locate where reasoning goes off course.",
+      "category": "Socratic tutoring",
+      "source": "teach/skills/qr-teach-diagnostic-dialogue/SKILL.md",
+      "url": "index.html#T06",
+      "prompts": [
+        {
+          "id": "TP016",
+          "title": "Start a Socratic exchange",
+          "url": "index.html#TP016"
+        },
+        {
+          "id": "TP017",
+          "title": "Respond to an incomplete answer",
+          "url": "index.html#TP017"
+        },
+        {
+          "id": "TP018",
+          "title": "Decide when to stop prompting",
+          "url": "index.html#TP018"
+        }
+      ]
+    },
+    {
+      "id": "T07",
+      "name": "Graduated hints",
+      "suite": "Teach",
+      "description": "Get one hint at a time while keeping the solution yours.",
+      "category": "Socratic tutoring",
+      "source": "teach/skills/qr-teach-graduated-hints/SKILL.md",
+      "url": "index.html#T07",
+      "prompts": [
+        {
+          "id": "TP019",
+          "title": "Give the least revealing hint",
+          "url": "index.html#TP019"
+        },
+        {
+          "id": "TP020",
+          "title": "Build a three-level hint ladder",
+          "url": "index.html#TP020"
+        },
+        {
+          "id": "TP021",
+          "title": "Recover from excessive help",
+          "url": "index.html#TP021"
+        }
+      ]
+    },
+    {
+      "id": "T08",
+      "name": "Misconception repair",
+      "suite": "Teach",
+      "description": "Uncover and correct a common misunderstanding.",
+      "category": "Socratic tutoring",
+      "source": "teach/skills/qr-teach-misconception-repair/SKILL.md",
+      "url": "index.html#T08",
+      "prompts": [
+        {
+          "id": "TP022",
+          "title": "Surface an implicit rule",
+          "url": "index.html#TP022"
+        },
+        {
+          "id": "TP023",
+          "title": "Design a counterexample",
+          "url": "index.html#TP023"
+        },
+        {
+          "id": "TP024",
+          "title": "Verify conceptual repair",
+          "url": "index.html#TP024"
+        }
+      ]
+    },
+    {
+      "id": "T09",
+      "name": "Learning by teaching",
+      "suite": "Teach",
+      "description": "Practice by teaching a concept back in your own words.",
+      "category": "Socratic tutoring",
+      "source": "teach/skills/qr-teach-learning-by-teaching/SKILL.md",
+      "url": "index.html#T09",
+      "prompts": [
+        {
+          "id": "TP025",
+          "title": "Play an inquisitive novice",
+          "url": "index.html#TP025"
+        },
+        {
+          "id": "TP026",
+          "title": "Find the hidden step",
+          "url": "index.html#TP026"
+        },
+        {
+          "id": "TP027",
+          "title": "Assess a revised explanation",
+          "url": "index.html#TP027"
+        }
+      ]
+    },
+    {
+      "id": "T10",
+      "name": "Reasoning under uncertainty",
+      "suite": "Teach",
+      "description": "Practice decisions when evidence is incomplete.",
+      "category": "Socratic tutoring",
+      "source": "teach/skills/qr-teach-reasoning-under-uncertainty/SKILL.md",
+      "url": "index.html#T10",
+      "prompts": [
+        {
+          "id": "TP028",
+          "title": "Elicit an initial judgment",
+          "url": "index.html#TP028"
+        },
+        {
+          "id": "TP029",
+          "title": "Challenge a favored explanation",
+          "url": "index.html#TP029"
+        },
+        {
+          "id": "TP030",
+          "title": "Practice a calibrated conclusion",
+          "url": "index.html#TP030"
+        }
+      ]
+    },
+    {
+      "id": "T11",
+      "name": "Outcome design",
+      "suite": "Teach",
+      "description": "Write measurable learning outcomes for a lesson or course.",
+      "category": "Course and curriculum development",
+      "source": "teach/skills/qr-teach-outcome-design/SKILL.md",
+      "url": "index.html#T11",
+      "prompts": [
+        {
+          "id": "TP031",
+          "title": "Rewrite vague outcomes",
+          "url": "index.html#TP031"
+        },
+        {
+          "id": "TP032",
+          "title": "Audit cognitive demand",
+          "url": "index.html#TP032"
+        },
+        {
+          "id": "TP033",
+          "title": "Define progression",
+          "url": "index.html#TP033"
+        }
+      ]
+    },
+    {
+      "id": "T12",
+      "name": "Constructive alignment",
+      "suite": "Teach",
+      "description": "Connect objectives, classroom activities and assessment.",
+      "category": "Course and curriculum development",
+      "source": "teach/skills/qr-teach-constructive-alignment/SKILL.md",
+      "url": "index.html#T12",
+      "prompts": [
+        {
+          "id": "TP034",
+          "title": "Map a course to its assessments",
+          "url": "index.html#TP034"
+        },
+        {
+          "id": "TP035",
+          "title": "Repair an assessment mismatch",
+          "url": "index.html#TP035"
+        },
+        {
+          "id": "TP036",
+          "title": "Find redundant content",
+          "url": "index.html#TP036"
+        }
+      ]
+    },
+    {
+      "id": "T13",
+      "name": "Syllabus sequencing",
+      "suite": "Teach",
+      "description": "Sequence course topics, practice and assessments.",
+      "category": "Course and curriculum development",
+      "source": "teach/skills/qr-teach-syllabus-sequencing/SKILL.md",
+      "url": "index.html#T13",
+      "prompts": [
+        {
+          "id": "TP037",
+          "title": "Organize a semester",
+          "url": "index.html#TP037"
+        },
+        {
+          "id": "TP038",
+          "title": "Create a spiral sequence",
+          "url": "index.html#TP038"
+        },
+        {
+          "id": "TP039",
+          "title": "Compress a course calendar",
+          "url": "index.html#TP039"
+        }
+      ]
+    },
+    {
+      "id": "T14",
+      "name": "Inclusive course pathways",
+      "suite": "Teach",
+      "description": "Offer different ways to engage with the same learning goals.",
+      "category": "Course and curriculum development",
+      "source": "teach/skills/qr-teach-inclusive-course-pathways/SKILL.md",
+      "url": "index.html#T14",
+      "prompts": [
+        {
+          "id": "TP040",
+          "title": "Audit barriers to participation",
+          "url": "index.html#TP040"
+        },
+        {
+          "id": "TP041",
+          "title": "Design equivalent alternatives",
+          "url": "index.html#TP041"
+        },
+        {
+          "id": "TP042",
+          "title": "Prepare a low-bandwidth route",
+          "url": "index.html#TP042"
+        }
+      ]
+    },
+    {
+      "id": "T15",
+      "name": "Course improvement",
+      "suite": "Teach",
+      "description": "Turn course feedback into specific improvements.",
+      "category": "Course and curriculum development",
+      "source": "teach/skills/qr-teach-course-improvement/SKILL.md",
+      "url": "index.html#T15",
+      "prompts": [
+        {
+          "id": "TP043",
+          "title": "Diagnose a weak module",
+          "url": "index.html#TP043"
+        },
+        {
+          "id": "TP044",
+          "title": "Plan a small teaching pilot",
+          "url": "index.html#TP044"
+        },
+        {
+          "id": "TP045",
+          "title": "Summarize course evidence",
+          "url": "index.html#TP045"
+        }
+      ]
+    },
+    {
+      "id": "T16",
+      "name": "Interactive lecture",
+      "suite": "Teach",
+      "description": "Plan an interactive class with questions and short activities.",
+      "category": "Lectures and teaching materials",
+      "source": "teach/skills/qr-teach-interactive-lecture/SKILL.md",
+      "url": "index.html#T16",
+      "prompts": [
+        {
+          "id": "TP046",
+          "title": "Build a timed lecture",
+          "url": "index.html#TP046"
+        },
+        {
+          "id": "TP047",
+          "title": "Insert a hinge question",
+          "url": "index.html#TP047"
+        },
+        {
+          "id": "TP048",
+          "title": "Recover lost class time",
+          "url": "index.html#TP048"
+        }
+      ]
+    },
+    {
+      "id": "T17",
+      "name": "Slide storyboard",
+      "suite": "Teach",
+      "description": "Turn a lecture into a sequence of purposeful slides.",
+      "category": "Lectures and teaching materials",
+      "source": "teach/skills/qr-teach-slide-storyboard/SKILL.md",
+      "url": "index.html#T17",
+      "prompts": [
+        {
+          "id": "TP049",
+          "title": "Storyboard a lesson",
+          "url": "index.html#TP049"
+        },
+        {
+          "id": "TP050",
+          "title": "Edit overloaded slides",
+          "url": "index.html#TP050"
+        },
+        {
+          "id": "TP051",
+          "title": "Prepare speaker notes",
+          "url": "index.html#TP051"
+        }
+      ]
+    },
+    {
+      "id": "T18",
+      "name": "Case based seminar",
+      "suite": "Teach",
+      "description": "Build a seminar around a case and discussion questions.",
+      "category": "Lectures and teaching materials",
+      "source": "teach/skills/qr-teach-case-based-seminar/SKILL.md",
+      "url": "index.html#T18",
+      "prompts": [
+        {
+          "id": "TP052",
+          "title": "Write a teaching case",
+          "url": "index.html#TP052"
+        },
+        {
+          "id": "TP053",
+          "title": "Facilitate a case discussion",
+          "url": "index.html#TP053"
+        },
+        {
+          "id": "TP054",
+          "title": "Debrief decisions",
+          "url": "index.html#TP054"
+        }
+      ]
+    },
+    {
+      "id": "T19",
+      "name": "Practical workshop",
+      "suite": "Teach",
+      "description": "Plan a hands-on workshop with checkpoints and feedback.",
+      "category": "Lectures and teaching materials",
+      "source": "teach/skills/qr-teach-practical-workshop/SKILL.md",
+      "url": "index.html#T19",
+      "prompts": [
+        {
+          "id": "TP055",
+          "title": "Plan a hands-on session",
+          "url": "index.html#TP055"
+        },
+        {
+          "id": "TP056",
+          "title": "Create a troubleshooting guide",
+          "url": "index.html#TP056"
+        },
+        {
+          "id": "TP057",
+          "title": "Design an independent challenge",
+          "url": "index.html#TP057"
+        }
+      ]
+    },
+    {
+      "id": "T20",
+      "name": "Accessible handouts",
+      "suite": "Teach",
+      "description": "Make handouts readable and accessible across formats.",
+      "category": "Lectures and teaching materials",
+      "source": "teach/skills/qr-teach-accessible-handouts/SKILL.md",
+      "url": "index.html#T20",
+      "prompts": [
+        {
+          "id": "TP058",
+          "title": "Write a one-page guide",
+          "url": "index.html#TP058"
+        },
+        {
+          "id": "TP059",
+          "title": "Convert visual material to text",
+          "url": "index.html#TP059"
+        },
+        {
+          "id": "TP060",
+          "title": "Prepare guided notes",
+          "url": "index.html#TP060"
+        }
+      ]
+    },
+    {
+      "id": "T21",
+      "name": "Assessment blueprint",
+      "suite": "Teach",
+      "description": "Balance assessment coverage across learning outcomes.",
+      "category": "Assessments and examinations",
+      "source": "teach/skills/qr-teach-assessment-blueprint/SKILL.md",
+      "url": "index.html#T21",
+      "prompts": [
+        {
+          "id": "TP061",
+          "title": "Construct an exam blueprint",
+          "url": "index.html#TP061"
+        },
+        {
+          "id": "TP062",
+          "title": "Audit coverage",
+          "url": "index.html#TP062"
+        },
+        {
+          "id": "TP063",
+          "title": "Build equivalent versions",
+          "url": "index.html#TP063"
+        }
+      ]
+    },
+    {
+      "id": "T22",
+      "name": "Multiple choice design",
+      "suite": "Teach",
+      "description": "Create multiple-choice questions with plausible distractors.",
+      "category": "Assessments and examinations",
+      "source": "teach/skills/qr-teach-multiple-choice-design/SKILL.md",
+      "url": "index.html#T22",
+      "prompts": [
+        {
+          "id": "TP064",
+          "title": "Create a concept question",
+          "url": "index.html#TP064"
+        },
+        {
+          "id": "TP065",
+          "title": "Audit ambiguous items",
+          "url": "index.html#TP065"
+        },
+        {
+          "id": "TP066",
+          "title": "Analyze response patterns",
+          "url": "index.html#TP066"
+        }
+      ]
+    },
+    {
+      "id": "T23",
+      "name": "Open response assessment",
+      "suite": "Teach",
+      "description": "Design open questions that reveal how learners reason.",
+      "category": "Assessments and examinations",
+      "source": "teach/skills/qr-teach-open-response-assessment/SKILL.md",
+      "url": "index.html#T23",
+      "prompts": [
+        {
+          "id": "TP067",
+          "title": "Write a demanding essay task",
+          "url": "index.html#TP067"
+        },
+        {
+          "id": "TP068",
+          "title": "Design a partial-credit problem",
+          "url": "index.html#TP068"
+        },
+        {
+          "id": "TP069",
+          "title": "Develop alternate solution paths",
+          "url": "index.html#TP069"
+        }
+      ]
+    },
+    {
+      "id": "T24",
+      "name": "Authentic assessment",
+      "suite": "Teach",
+      "description": "Assess learning through a realistic task or project.",
+      "category": "Assessments and examinations",
+      "source": "teach/skills/qr-teach-authentic-assessment/SKILL.md",
+      "url": "index.html#T24",
+      "prompts": [
+        {
+          "id": "TP070",
+          "title": "Design a realistic performance task",
+          "url": "index.html#TP070"
+        },
+        {
+          "id": "TP071",
+          "title": "Check individual accountability",
+          "url": "index.html#TP071"
+        },
+        {
+          "id": "TP072",
+          "title": "Reduce resource inequity",
+          "url": "index.html#TP072"
+        }
+      ]
+    },
+    {
+      "id": "T25",
+      "name": "Exam quality audit",
+      "suite": "Teach",
+      "description": "Identify ambiguous, unfair or misaligned exam items.",
+      "category": "Assessments and examinations",
+      "source": "teach/skills/qr-teach-exam-quality-audit/SKILL.md",
+      "url": "index.html#T25",
+      "prompts": [
+        {
+          "id": "TP073",
+          "title": "Stress-test a draft exam",
+          "url": "index.html#TP073"
+        },
+        {
+          "id": "TP074",
+          "title": "Verify an answer key",
+          "url": "index.html#TP074"
+        },
+        {
+          "id": "TP075",
+          "title": "Plan a post-exam correction",
+          "url": "index.html#TP075"
+        }
+      ]
+    },
+    {
+      "id": "T26",
+      "name": "Analytic rubric",
+      "suite": "Teach",
+      "description": "Build a grading rubric with observable criteria and clear performance levels.",
+      "category": "Rubrics and constructive feedback",
+      "source": "teach/skills/qr-teach-analytic-rubric/SKILL.md",
+      "url": "index.html#T26",
+      "prompts": [
+        {
+          "id": "TP076",
+          "title": "Build a criterion-based rubric",
+          "url": "index.html#TP076"
+        },
+        {
+          "id": "TP077",
+          "title": "Rewrite vague descriptors",
+          "url": "index.html#TP077"
+        },
+        {
+          "id": "TP078",
+          "title": "Test edge cases",
+          "url": "index.html#TP078"
+        }
+      ]
+    },
+    {
+      "id": "T27",
+      "name": "Marker calibration",
+      "suite": "Teach",
+      "description": "Help graders apply the same standards consistently.",
+      "category": "Rubrics and constructive feedback",
+      "source": "teach/skills/qr-teach-marker-calibration/SKILL.md",
+      "url": "index.html#T27",
+      "prompts": [
+        {
+          "id": "TP079",
+          "title": "Prepare calibration exemplars",
+          "url": "index.html#TP079"
+        },
+        {
+          "id": "TP080",
+          "title": "Reconcile marker feedback",
+          "url": "index.html#TP080"
+        },
+        {
+          "id": "TP081",
+          "title": "Monitor scoring drift",
+          "url": "index.html#TP081"
+        }
+      ]
+    },
+    {
+      "id": "T28",
+      "name": "Formative feedback",
+      "suite": "Teach",
+      "description": "Give actionable feedback that guides a learner’s next attempt.",
+      "category": "Rubrics and constructive feedback",
+      "source": "teach/skills/qr-teach-formative-feedback/SKILL.md",
+      "url": "index.html#T28",
+      "prompts": [
+        {
+          "id": "TP082",
+          "title": "Give focused feedback",
+          "url": "index.html#TP082"
+        },
+        {
+          "id": "TP083",
+          "title": "Turn criticism into a revision task",
+          "url": "index.html#TP083"
+        },
+        {
+          "id": "TP084",
+          "title": "Review a second attempt",
+          "url": "index.html#TP084"
+        }
+      ]
+    },
+    {
+      "id": "T29",
+      "name": "Peer review workshop",
+      "suite": "Teach",
+      "description": "Structure constructive peer feedback in the classroom.",
+      "category": "Rubrics and constructive feedback",
+      "source": "teach/skills/qr-teach-peer-review-workshop/SKILL.md",
+      "url": "index.html#T29",
+      "prompts": [
+        {
+          "id": "TP085",
+          "title": "Prepare a peer review session",
+          "url": "index.html#TP085"
+        },
+        {
+          "id": "TP086",
+          "title": "Improve a peer comment",
+          "url": "index.html#TP086"
+        },
+        {
+          "id": "TP087",
+          "title": "Resolve conflicting suggestions",
+          "url": "index.html#TP087"
+        }
+      ]
+    },
+    {
+      "id": "T30",
+      "name": "Fair feedback audit",
+      "suite": "Teach",
+      "description": "Check feedback for uneven standards and assumptions.",
+      "category": "Rubrics and constructive feedback",
+      "source": "teach/skills/qr-teach-fair-feedback-audit/SKILL.md",
+      "url": "index.html#T30",
+      "prompts": [
+        {
+          "id": "TP088",
+          "title": "Audit a feedback letter",
+          "url": "index.html#TP088"
+        },
+        {
+          "id": "TP089",
+          "title": "Check consistency across examples",
+          "url": "index.html#TP089"
+        },
+        {
+          "id": "TP090",
+          "title": "Prepare a grade-review discussion",
+          "url": "index.html#TP090"
+        }
+      ]
+    },
+    {
+      "id": "T31",
+      "name": "Supervision agreement",
+      "suite": "Teach",
+      "description": "Clarify expectations between supervisor and researcher.",
+      "category": "Research supervision",
+      "source": "teach/skills/qr-teach-supervision-agreement/SKILL.md",
+      "url": "index.html#T31",
+      "prompts": [
+        {
+          "id": "TP091",
+          "title": "Draft a supervision compact",
+          "url": "index.html#TP091"
+        },
+        {
+          "id": "TP092",
+          "title": "Clarify decision ownership",
+          "url": "index.html#TP092"
+        },
+        {
+          "id": "TP093",
+          "title": "Reset a strained collaboration",
+          "url": "index.html#TP093"
+        }
+      ]
+    },
+    {
+      "id": "T32",
+      "name": "Research onboarding",
+      "suite": "Teach",
+      "description": "Help new researchers join a project with confidence.",
+      "category": "Research supervision",
+      "source": "teach/skills/qr-teach-research-onboarding/SKILL.md",
+      "url": "index.html#T32",
+      "prompts": [
+        {
+          "id": "TP094",
+          "title": "Plan a first research week",
+          "url": "index.html#TP094"
+        },
+        {
+          "id": "TP095",
+          "title": "Teach a project workflow",
+          "url": "index.html#TP095"
+        },
+        {
+          "id": "TP096",
+          "title": "Check independent readiness",
+          "url": "index.html#TP096"
+        }
+      ]
+    },
+    {
+      "id": "T33",
+      "name": "Research meeting facilitation",
+      "suite": "Teach",
+      "description": "Run a research meeting with clear decisions and follow-up.",
+      "category": "Research supervision",
+      "source": "teach/skills/qr-teach-research-meeting-facilitation/SKILL.md",
+      "url": "index.html#T33",
+      "prompts": [
+        {
+          "id": "TP097",
+          "title": "Run a decision-focused meeting",
+          "url": "index.html#TP097"
+        },
+        {
+          "id": "TP098",
+          "title": "Convert updates into evidence",
+          "url": "index.html#TP098"
+        },
+        {
+          "id": "TP099",
+          "title": "Close a meeting constructively",
+          "url": "index.html#TP099"
+        }
+      ]
+    },
+    {
+      "id": "T34",
+      "name": "Project rescue",
+      "suite": "Teach",
+      "description": "Help a stalled research project regain direction.",
+      "category": "Research supervision",
+      "source": "teach/skills/qr-teach-project-rescue/SKILL.md",
+      "url": "index.html#T34",
+      "prompts": [
+        {
+          "id": "TP100",
+          "title": "Diagnose stalled progress",
+          "url": "index.html#TP100"
+        },
+        {
+          "id": "TP101",
+          "title": "Design a fallback project",
+          "url": "index.html#TP101"
+        },
+        {
+          "id": "TP102",
+          "title": "Set a pivot decision",
+          "url": "index.html#TP102"
+        }
+      ]
+    },
+    {
+      "id": "T35",
+      "name": "Research independence",
+      "suite": "Teach",
+      "description": "Gradually transfer research decisions to a mentee.",
+      "category": "Research supervision",
+      "source": "teach/skills/qr-teach-research-independence/SKILL.md",
+      "url": "index.html#T35",
+      "prompts": [
+        {
+          "id": "TP103",
+          "title": "Design a progression to autonomy",
+          "url": "index.html#TP103"
+        },
+        {
+          "id": "TP104",
+          "title": "Coach research judgment",
+          "url": "index.html#TP104"
+        },
+        {
+          "id": "TP105",
+          "title": "Assess readiness to lead",
+          "url": "index.html#TP105"
+        }
+      ]
+    },
+    {
+      "id": "T36",
+      "name": "Thesis scope clinic",
+      "suite": "Teach",
+      "description": "Narrow a thesis to a manageable scope.",
+      "category": "Thesis and dissertation mentoring",
+      "source": "teach/skills/qr-teach-thesis-scope-clinic/SKILL.md",
+      "url": "index.html#T36",
+      "prompts": [
+        {
+          "id": "TP106",
+          "title": "Narrow a thesis proposal",
+          "url": "index.html#TP106"
+        },
+        {
+          "id": "TP107",
+          "title": "Check degree-level contribution",
+          "url": "index.html#TP107"
+        },
+        {
+          "id": "TP108",
+          "title": "Define a viable fallback",
+          "url": "index.html#TP108"
+        }
+      ]
+    },
+    {
+      "id": "T37",
+      "name": "Proposal rehearsal",
+      "suite": "Teach",
+      "description": "Rehearse a proposal presentation and anticipate questions.",
+      "category": "Thesis and dissertation mentoring",
+      "source": "teach/skills/qr-teach-proposal-rehearsal/SKILL.md",
+      "url": "index.html#T37",
+      "prompts": [
+        {
+          "id": "TP109",
+          "title": "Simulate a proposal panel",
+          "url": "index.html#TP109"
+        },
+        {
+          "id": "TP110",
+          "title": "Challenge a feasibility claim",
+          "url": "index.html#TP110"
+        },
+        {
+          "id": "TP111",
+          "title": "Rehearse a negative result",
+          "url": "index.html#TP111"
+        }
+      ]
+    },
+    {
+      "id": "T38",
+      "name": "Chapter coaching",
+      "suite": "Teach",
+      "description": "Coach a student through revising a thesis chapter.",
+      "category": "Thesis and dissertation mentoring",
+      "source": "teach/skills/qr-teach-chapter-coaching/SKILL.md",
+      "url": "index.html#T38",
+      "prompts": [
+        {
+          "id": "TP112",
+          "title": "Diagnose a chapter argument",
+          "url": "index.html#TP112"
+        },
+        {
+          "id": "TP113",
+          "title": "Coach a revision without ghostwriting",
+          "url": "index.html#TP113"
+        },
+        {
+          "id": "TP114",
+          "title": "Assess chapter integration",
+          "url": "index.html#TP114"
+        }
+      ]
+    },
+    {
+      "id": "T39",
+      "name": "Defense simulation",
+      "suite": "Teach",
+      "description": "Run a mock thesis defense with follow-up questions.",
+      "category": "Thesis and dissertation mentoring",
+      "source": "teach/skills/qr-teach-defense-simulation/SKILL.md",
+      "url": "index.html#T39",
+      "prompts": [
+        {
+          "id": "TP115",
+          "title": "Run a mock defense",
+          "url": "index.html#TP115"
+        },
+        {
+          "id": "TP116",
+          "title": "Challenge the weakest warrant",
+          "url": "index.html#TP116"
+        },
+        {
+          "id": "TP117",
+          "title": "Debrief a rehearsal",
+          "url": "index.html#TP117"
+        }
+      ]
+    },
+    {
+      "id": "T40",
+      "name": "Thesis completion",
+      "suite": "Teach",
+      "description": "Plan the final steps toward thesis submission.",
+      "category": "Thesis and dissertation mentoring",
+      "source": "teach/skills/qr-teach-thesis-completion/SKILL.md",
+      "url": "index.html#T40",
+      "prompts": [
+        {
+          "id": "TP118",
+          "title": "Plan a final thesis audit",
+          "url": "index.html#TP118"
+        },
+        {
+          "id": "TP119",
+          "title": "Track examiner corrections",
+          "url": "index.html#TP119"
+        },
+        {
+          "id": "TP120",
+          "title": "Rehearse final handover",
+          "url": "index.html#TP120"
+        }
+      ]
+    },
+    {
+      "id": "T41",
+      "name": "Paper reconstruction",
+      "suite": "Teach",
+      "description": "Read a paper by rebuilding its argument from evidence.",
+      "category": "Journal clubs and critical reading",
+      "source": "teach/skills/qr-teach-paper-reconstruction/SKILL.md",
+      "url": "index.html#T41",
+      "prompts": [
+        {
+          "id": "TP121",
+          "title": "Build a journal club briefing",
+          "url": "index.html#TP121"
+        },
+        {
+          "id": "TP122",
+          "title": "Reconstruct the paper from evidence",
+          "url": "index.html#TP122"
+        },
+        {
+          "id": "TP123",
+          "title": "Audit abstract-to-body consistency",
+          "url": "index.html#TP123"
+        }
+      ]
+    },
+    {
+      "id": "T42",
+      "name": "Methods interrogation",
+      "suite": "Teach",
+      "description": "Question the methods behind a published result.",
+      "category": "Journal clubs and critical reading",
+      "source": "teach/skills/qr-teach-methods-interrogation/SKILL.md",
+      "url": "index.html#T42",
+      "prompts": [
+        {
+          "id": "TP124",
+          "title": "Run a methods cross-examination",
+          "url": "index.html#TP124"
+        },
+        {
+          "id": "TP125",
+          "title": "Identify a decisive assumption",
+          "url": "index.html#TP125"
+        },
+        {
+          "id": "TP126",
+          "title": "Separate flaws from reporting gaps",
+          "url": "index.html#TP126"
+        }
+      ]
+    },
+    {
+      "id": "T43",
+      "name": "Reading figures",
+      "suite": "Teach",
+      "description": "Practice reading charts and interpreting uncertainty.",
+      "category": "Journal clubs and critical reading",
+      "source": "teach/skills/qr-teach-reading-figures/SKILL.md",
+      "url": "index.html#T43",
+      "prompts": [
+        {
+          "id": "TP127",
+          "title": "Lead a figure-first discussion",
+          "url": "index.html#TP127"
+        },
+        {
+          "id": "TP128",
+          "title": "Audit a visual claim",
+          "url": "index.html#TP128"
+        },
+        {
+          "id": "TP129",
+          "title": "Teach uncertainty in a display",
+          "url": "index.html#TP129"
+        }
+      ]
+    },
+    {
+      "id": "T44",
+      "name": "Evidence debate",
+      "suite": "Teach",
+      "description": "Lead a discussion around competing interpretations of evidence.",
+      "category": "Journal clubs and critical reading",
+      "source": "teach/skills/qr-teach-evidence-debate/SKILL.md",
+      "url": "index.html#T44",
+      "prompts": [
+        {
+          "id": "TP130",
+          "title": "Stage a balanced evidence debate",
+          "url": "index.html#TP130"
+        },
+        {
+          "id": "TP131",
+          "title": "Prepare cross-examination questions",
+          "url": "index.html#TP131"
+        },
+        {
+          "id": "TP132",
+          "title": "Synthesize unresolved disagreement",
+          "url": "index.html#TP132"
+        }
+      ]
+    },
+    {
+      "id": "T45",
+      "name": "Replication journal club",
+      "suite": "Teach",
+      "description": "Run a journal club focused on whether results could replicate.",
+      "category": "Journal clubs and critical reading",
+      "source": "teach/skills/qr-teach-replication-journal-club/SKILL.md",
+      "url": "index.html#T45",
+      "prompts": [
+        {
+          "id": "TP133",
+          "title": "Scope a reproducibility exercise",
+          "url": "index.html#TP133"
+        },
+        {
+          "id": "TP134",
+          "title": "Plan a conceptual replication",
+          "url": "index.html#TP134"
+        },
+        {
+          "id": "TP135",
+          "title": "Interpret a failed rerun",
+          "url": "index.html#TP135"
+        }
+      ]
+    },
+    {
+      "id": "T46",
+      "name": "AI use boundaries",
+      "suite": "Teach",
+      "description": "Set clear rules for AI use in a course or assignment.",
+      "category": "Responsible AI and academic integrity",
+      "source": "teach/skills/qr-teach-ai-use-boundaries/SKILL.md",
+      "url": "index.html#T46",
+      "prompts": [
+        {
+          "id": "TP136",
+          "title": "Interpret an AI policy",
+          "url": "index.html#TP136"
+        },
+        {
+          "id": "TP137",
+          "title": "Design an AI-optional assignment",
+          "url": "index.html#TP137"
+        },
+        {
+          "id": "TP138",
+          "title": "Draft an instructor clarification",
+          "url": "index.html#TP138"
+        }
+      ]
+    },
+    {
+      "id": "T47",
+      "name": "AI output verification",
+      "suite": "Teach",
+      "description": "Teach learners to check AI answers against reliable sources.",
+      "category": "Responsible AI and academic integrity",
+      "source": "teach/skills/qr-teach-ai-output-verification/SKILL.md",
+      "url": "index.html#T47",
+      "prompts": [
+        {
+          "id": "TP139",
+          "title": "Teach a fact-checking routine",
+          "url": "index.html#TP139"
+        },
+        {
+          "id": "TP140",
+          "title": "Audit an AI-generated bibliography",
+          "url": "index.html#TP140"
+        },
+        {
+          "id": "TP141",
+          "title": "Compare an answer to source evidence",
+          "url": "index.html#TP141"
+        }
+      ]
+    },
+    {
+      "id": "T48",
+      "name": "Attribution practice",
+      "suite": "Teach",
+      "description": "Practice crediting sources and distinguishing borrowed ideas.",
+      "category": "Responsible AI and academic integrity",
+      "source": "teach/skills/qr-teach-attribution-practice/SKILL.md",
+      "url": "index.html#T48",
+      "prompts": [
+        {
+          "id": "TP142",
+          "title": "Teach faithful paraphrasing",
+          "url": "index.html#TP142"
+        },
+        {
+          "id": "TP143",
+          "title": "Trace a borrowed idea",
+          "url": "index.html#TP143"
+        },
+        {
+          "id": "TP144",
+          "title": "Review quotation handling",
+          "url": "index.html#TP144"
+        }
+      ]
+    },
+    {
+      "id": "T49",
+      "name": "Process based assessment",
+      "suite": "Teach",
+      "description": "Assess how students developed their work across drafts.",
+      "category": "Responsible AI and academic integrity",
+      "source": "teach/skills/qr-teach-process-based-assessment/SKILL.md",
+      "url": "index.html#T49",
+      "prompts": [
+        {
+          "id": "TP145",
+          "title": "Design an authorship-preserving task",
+          "url": "index.html#TP145"
+        },
+        {
+          "id": "TP146",
+          "title": "Plan a fair clarification meeting",
+          "url": "index.html#TP146"
+        },
+        {
+          "id": "TP147",
+          "title": "Audit a proposed integrity intervention",
+          "url": "index.html#TP147"
+        }
+      ]
+    },
+    {
+      "id": "T50",
+      "name": "AI reflection and disclosure",
+      "suite": "Teach",
+      "description": "Guide students in explaining their use of AI.",
+      "category": "Responsible AI and academic integrity",
+      "source": "teach/skills/qr-teach-ai-reflection-and-disclosure/SKILL.md",
+      "url": "index.html#T50",
+      "prompts": [
+        {
+          "id": "TP148",
+          "title": "Build an assistance log",
+          "url": "index.html#TP148"
+        },
+        {
+          "id": "TP149",
+          "title": "Draft a truthful disclosure",
+          "url": "index.html#TP149"
+        },
+        {
+          "id": "TP150",
+          "title": "Reflect on learning with AI",
+          "url": "index.html#TP150"
+        }
+      ]
+    }
+  ],
+  "fields": [
+    {
+      "name": "Medicine",
+      "group": "Health & life sciences",
+      "question": "Does a shorter clinic wait coincide with fewer missed visits?",
+      "url": "index.html#pack-medicine",
+      "routes": {
+        "Researcher": [
+          "S25",
+          "S27",
+          "S20",
+          "W25",
+          "W31"
+        ],
+        "Professor": [
+          "T11",
+          "T18",
+          "S20",
+          "T26",
+          "T28"
+        ],
+        "Student": [
+          "T02",
+          "T41",
+          "S25",
+          "T43",
+          "T09"
+        ]
+      }
+    },
+    {
+      "name": "Nursing & allied health",
+      "group": "Health & life sciences",
+      "question": "How do documentation rules change the measured handover completion rate?",
+      "url": "index.html#pack-nursing-allied-health",
+      "routes": {
+        "Researcher": [
+          "S26",
+          "S29",
+          "S42",
+          "W25",
+          "W32"
+        ],
+        "Professor": [
+          "T11",
+          "T18",
+          "T04",
+          "T24",
+          "T28"
+        ],
+        "Student": [
+          "T02",
+          "T01",
+          "S29",
+          "T10",
+          "T09"
+        ]
+      }
+    },
+    {
+      "name": "Public health",
+      "group": "Health & life sciences",
+      "question": "Which districts have lower access to parks?",
+      "url": "index.html#pack-public-health",
+      "routes": {
+        "Researcher": [
+          "S25",
+          "S29",
+          "S42",
+          "W40",
+          "W32"
+        ],
+        "Professor": [
+          "T11",
+          "T43",
+          "S29",
+          "T22",
+          "T28"
+        ],
+        "Student": [
+          "T02",
+          "T43",
+          "S25",
+          "T10",
+          "T09"
+        ]
+      }
+    },
+    {
+      "name": "Biology & ecology",
+      "group": "Health & life sciences",
+      "question": "How does observed bird species richness differ between urban tree plots?",
+      "url": "index.html#pack-biology-ecology",
+      "routes": {
+        "Researcher": [
+          "S24",
+          "S28",
+          "S34",
+          "W25",
+          "W31"
+        ],
+        "Professor": [
+          "T11",
+          "T19",
+          "S28",
+          "T26",
+          "T28"
+        ],
+        "Student": [
+          "T02",
+          "T04",
+          "S28",
+          "S41",
+          "T09"
+        ]
+      }
+    },
+    {
+      "name": "Neuroscience",
+      "group": "Health & life sciences",
+      "question": "Do attention scores covary with a published imaging measure?",
+      "url": "index.html#pack-neuroscience",
+      "routes": {
+        "Researcher": [
+          "S29",
+          "S20",
+          "S42",
+          "W27",
+          "W31"
+        ],
+        "Professor": [
+          "T11",
+          "T18",
+          "S20",
+          "T25",
+          "T28"
+        ],
+        "Student": [
+          "T02",
+          "T01",
+          "S20",
+          "S41",
+          "T09"
+        ]
+      }
+    },
+    {
+      "name": "Nutrition & food science",
+      "group": "Health & life sciences",
+      "question": "How well do survey responses capture cafeteria choices?",
+      "url": "index.html#pack-nutrition-food-science",
+      "routes": {
+        "Researcher": [
+          "S26",
+          "S29",
+          "S32",
+          "W16",
+          "W31"
+        ],
+        "Professor": [
+          "T11",
+          "T18",
+          "S29",
+          "T26",
+          "T28"
+        ],
+        "Student": [
+          "T02",
+          "T04",
+          "S26",
+          "T10",
+          "T09"
+        ]
+      }
+    },
+    {
+      "name": "Mathematics",
+      "group": "Science & mathematics",
+      "question": "When does a pattern in a sequence extend to every integer in its domain?",
+      "url": "index.html#pack-mathematics",
+      "routes": {
+        "Researcher": [
+          "S26",
+          "S40",
+          "S43",
+          "W01",
+          "W36"
+        ],
+        "Professor": [
+          "T11",
+          "T04",
+          "S43",
+          "T23",
+          "T28"
+        ],
+        "Student": [
+          "T02",
+          "T03",
+          "T07",
+          "S43",
+          "T09"
+        ]
+      }
+    },
+    {
+      "name": "Statistics",
+      "group": "Science & mathematics",
+      "question": "How sensitive is a reported group difference to missing scores?",
+      "url": "index.html#pack-statistics",
+      "routes": {
+        "Researcher": [
+          "S25",
+          "S29",
+          "S42",
+          "W25",
+          "W26"
+        ],
+        "Professor": [
+          "T11",
+          "T04",
+          "S42",
+          "T22",
+          "T28"
+        ],
+        "Student": [
+          "T02",
+          "T04",
+          "S42",
+          "T10",
+          "T09"
+        ]
+      }
+    },
+    {
+      "name": "Physics",
+      "group": "Science & mathematics",
+      "question": "Does a pendulum dataset support a small-angle approximation?",
+      "url": "index.html#pack-physics",
+      "routes": {
+        "Researcher": [
+          "S24",
+          "S29",
+          "S42",
+          "W40",
+          "W30"
+        ],
+        "Professor": [
+          "T11",
+          "T19",
+          "T43",
+          "T23",
+          "T28"
+        ],
+        "Student": [
+          "T02",
+          "T04",
+          "T43",
+          "S41",
+          "T09"
+        ]
+      }
+    },
+    {
+      "name": "Chemistry",
+      "group": "Science & mathematics",
+      "question": "Do archived spectra distinguish two reference materials?",
+      "url": "index.html#pack-chemistry",
+      "routes": {
+        "Researcher": [
+          "S23",
+          "S34",
+          "S29",
+          "W41",
+          "W31"
+        ],
+        "Professor": [
+          "T11",
+          "T43",
+          "T04",
+          "T26",
+          "T28"
+        ],
+        "Student": [
+          "T02",
+          "T01",
+          "S34",
+          "S41",
+          "T09"
+        ]
+      }
+    },
+    {
+      "name": "Earth & ocean sciences",
+      "group": "Science & mathematics",
+      "question": "How consistent are shoreline change estimates across decades?",
+      "url": "index.html#pack-earth-ocean-sciences",
+      "routes": {
+        "Researcher": [
+          "S29",
+          "S28",
+          "S42",
+          "W40",
+          "W31"
+        ],
+        "Professor": [
+          "T11",
+          "T19",
+          "T43",
+          "T24",
+          "T28"
+        ],
+        "Student": [
+          "T02",
+          "T43",
+          "S29",
+          "T10",
+          "T09"
+        ]
+      }
+    },
+    {
+      "name": "Astronomy",
+      "group": "Science & mathematics",
+      "question": "Is a brightness cycle stable across observing seasons?",
+      "url": "index.html#pack-astronomy",
+      "routes": {
+        "Researcher": [
+          "S03",
+          "S29",
+          "S41",
+          "W41",
+          "W30"
+        ],
+        "Professor": [
+          "T11",
+          "T43",
+          "S41",
+          "T23",
+          "T28"
+        ],
+        "Student": [
+          "T02",
+          "T04",
+          "S03",
+          "S41",
+          "T09"
+        ]
+      }
+    },
+    {
+      "name": "Computer science & AI",
+      "group": "Computing & engineering",
+      "question": "Does a classifier generalize to an unseen institution?",
+      "url": "index.html#pack-computer-science-ai",
+      "routes": {
+        "Researcher": [
+          "S38",
+          "S34",
+          "S42",
+          "W22",
+          "W31"
+        ],
+        "Professor": [
+          "T11",
+          "T19",
+          "S38",
+          "T26",
+          "T28"
+        ],
+        "Student": [
+          "T02",
+          "T04",
+          "S38",
+          "T43",
+          "T09"
+        ]
+      }
+    },
+    {
+      "name": "Data & information science",
+      "group": "Computing & engineering",
+      "question": "Does a search retrieve relevant records across languages?",
+      "url": "index.html#pack-data-information-science",
+      "routes": {
+        "Researcher": [
+          "S12",
+          "S13",
+          "S29",
+          "W25",
+          "W31"
+        ],
+        "Professor": [
+          "T11",
+          "T19",
+          "S13",
+          "T24",
+          "T28"
+        ],
+        "Student": [
+          "T02",
+          "T04",
+          "S12",
+          "T43",
+          "T09"
+        ]
+      }
+    },
+    {
+      "name": "Electrical engineering",
+      "group": "Computing & engineering",
+      "question": "Does a filter improve signal quality without masking short events?",
+      "url": "index.html#pack-electrical-engineering",
+      "routes": {
+        "Researcher": [
+          "S25",
+          "S34",
+          "S42",
+          "W41",
+          "W31"
+        ],
+        "Professor": [
+          "T11",
+          "T19",
+          "T43",
+          "T26",
+          "T28"
+        ],
+        "Student": [
+          "T02",
+          "T01",
+          "T43",
+          "S41",
+          "T09"
+        ]
+      }
+    },
+    {
+      "name": "Mechanical engineering",
+      "group": "Computing & engineering",
+      "question": "How well do simulated deflections match bench measurements?",
+      "url": "index.html#pack-mechanical-engineering",
+      "routes": {
+        "Researcher": [
+          "S29",
+          "S34",
+          "S42",
+          "W22",
+          "W31"
+        ],
+        "Professor": [
+          "T11",
+          "T19",
+          "S34",
+          "T24",
+          "T28"
+        ],
+        "Student": [
+          "T02",
+          "T04",
+          "T43",
+          "T10",
+          "T09"
+        ]
+      }
+    },
+    {
+      "name": "Civil engineering",
+      "group": "Computing & engineering",
+      "question": "Does a new bus lane coincide with more reliable trips?",
+      "url": "index.html#pack-civil-engineering",
+      "routes": {
+        "Researcher": [
+          "S25",
+          "S30",
+          "S34",
+          "W25",
+          "W32"
+        ],
+        "Professor": [
+          "T11",
+          "T18",
+          "T43",
+          "T26",
+          "T28"
+        ],
+        "Student": [
+          "T02",
+          "T43",
+          "S30",
+          "T10",
+          "T09"
+        ]
+      }
+    },
+    {
+      "name": "Architecture & urban planning",
+      "group": "Computing & engineering",
+      "question": "Which library spaces support quiet group work?",
+      "url": "index.html#pack-architecture-urban-planning",
+      "routes": {
+        "Researcher": [
+          "S04",
+          "S29",
+          "S32",
+          "W40",
+          "W32"
+        ],
+        "Professor": [
+          "T11",
+          "T19",
+          "S04",
+          "T24",
+          "T28"
+        ],
+        "Student": [
+          "T02",
+          "T03",
+          "T43",
+          "T10",
+          "T09"
+        ]
+      }
+    },
+    {
+      "name": "Psychology",
+      "group": "Society & education",
+      "question": "Does a belonging scale measure the same idea across student groups?",
+      "url": "index.html#pack-psychology",
+      "routes": {
+        "Researcher": [
+          "S26",
+          "S29",
+          "S42",
+          "W25",
+          "W31"
+        ],
+        "Professor": [
+          "T11",
+          "T18",
+          "S29",
+          "T22",
+          "T28"
+        ],
+        "Student": [
+          "T02",
+          "T01",
+          "S26",
+          "T10",
+          "T09"
+        ]
+      }
+    },
+    {
+      "name": "Education",
+      "group": "Society & education",
+      "question": "What do the tutoring scores show about progress, and what remains unknown about retention?",
+      "url": "index.html#pack-education",
+      "routes": {
+        "Researcher": [
+          "S25",
+          "S30",
+          "S41",
+          "W25",
+          "W32"
+        ],
+        "Professor": [
+          "T11",
+          "T18",
+          "S30",
+          "T26",
+          "T28"
+        ],
+        "Student": [
+          "T02",
+          "T43",
+          "S41",
+          "T10",
+          "T09"
+        ]
+      }
+    },
+    {
+      "name": "Sociology & social work",
+      "group": "Society & education",
+      "question": "How do residents describe barriers to library access?",
+      "url": "index.html#pack-sociology-social-work",
+      "routes": {
+        "Researcher": [
+          "S04",
+          "S31",
+          "S22",
+          "W28",
+          "W31"
+        ],
+        "Professor": [
+          "T11",
+          "T18",
+          "S31",
+          "T26",
+          "T28"
+        ],
+        "Student": [
+          "T02",
+          "T41",
+          "S22",
+          "T10",
+          "T09"
+        ]
+      }
+    },
+    {
+      "name": "Anthropology & archaeology",
+      "group": "Society & education",
+      "question": "What can an artifact collection tell us about everyday exchange?",
+      "url": "index.html#pack-anthropology-archaeology",
+      "routes": {
+        "Researcher": [
+          "S33",
+          "S31",
+          "S41",
+          "W28",
+          "W31"
+        ],
+        "Professor": [
+          "T11",
+          "T18",
+          "S33",
+          "T23",
+          "T28"
+        ],
+        "Student": [
+          "T02",
+          "T41",
+          "S33",
+          "S41",
+          "T09"
+        ]
+      }
+    },
+    {
+      "name": "Political science & policy",
+      "group": "Society & education",
+      "question": "Did a policy change precede a shift in public participation?",
+      "url": "index.html#pack-political-science-policy",
+      "routes": {
+        "Researcher": [
+          "S33",
+          "S30",
+          "S41",
+          "W16",
+          "W32"
+        ],
+        "Professor": [
+          "T11",
+          "T44",
+          "S30",
+          "T26",
+          "T28"
+        ],
+        "Student": [
+          "T02",
+          "T41",
+          "S33",
+          "S30",
+          "T09"
+        ]
+      }
+    },
+    {
+      "name": "Law",
+      "group": "Society & education",
+      "question": "How do two fictional courts interpret the same statutory phrase?",
+      "url": "index.html#pack-law",
+      "routes": {
+        "Researcher": [
+          "S33",
+          "S40",
+          "S45",
+          "W18",
+          "W31"
+        ],
+        "Professor": [
+          "T11",
+          "T18",
+          "T44",
+          "T23",
+          "T28"
+        ],
+        "Student": [
+          "T02",
+          "T41",
+          "S33",
+          "S40",
+          "T09"
+        ]
+      }
+    },
+    {
+      "name": "History",
+      "group": "Humanities & creative arts",
+      "question": "Was a proposed reform adopted or merely discussed?",
+      "url": "index.html#pack-history",
+      "routes": {
+        "Researcher": [
+          "S33",
+          "S41",
+          "S45",
+          "W01",
+          "W17"
+        ],
+        "Professor": [
+          "T11",
+          "T18",
+          "S45",
+          "T23",
+          "T28"
+        ],
+        "Student": [
+          "T02",
+          "T41",
+          "S33",
+          "T10",
+          "T09"
+        ]
+      }
+    },
+    {
+      "name": "Philosophy & religion",
+      "group": "Humanities & creative arts",
+      "question": "Does a conclusion about fairness follow from equal treatment?",
+      "url": "index.html#pack-philosophy-religion",
+      "routes": {
+        "Researcher": [
+          "S26",
+          "S40",
+          "S41",
+          "W01",
+          "W33"
+        ],
+        "Professor": [
+          "T11",
+          "T44",
+          "S40",
+          "T23",
+          "T28"
+        ],
+        "Student": [
+          "T02",
+          "T01",
+          "T07",
+          "S40",
+          "T09"
+        ]
+      }
+    },
+    {
+      "name": "Literature & languages",
+      "group": "Humanities & creative arts",
+      "question": "Whose judgments appear in the narrative, and how does the translation change them?",
+      "url": "index.html#pack-literature-languages",
+      "routes": {
+        "Researcher": [
+          "S23",
+          "S33",
+          "S45",
+          "W01",
+          "W17"
+        ],
+        "Professor": [
+          "T11",
+          "T18",
+          "W37",
+          "T23",
+          "T28"
+        ],
+        "Student": [
+          "T02",
+          "T41",
+          "W37",
+          "T10",
+          "T09"
+        ]
+      }
+    },
+    {
+      "name": "Linguistics",
+      "group": "Humanities & creative arts",
+      "question": "Does a phrase occur more often in informal speech than edited prose?",
+      "url": "index.html#pack-linguistics",
+      "routes": {
+        "Researcher": [
+          "S26",
+          "S28",
+          "S29",
+          "W25",
+          "W31"
+        ],
+        "Professor": [
+          "T11",
+          "T19",
+          "W25",
+          "T26",
+          "T28"
+        ],
+        "Student": [
+          "T02",
+          "T04",
+          "S29",
+          "S28",
+          "T09"
+        ]
+      }
+    },
+    {
+      "name": "Media & communication",
+      "group": "Humanities & creative arts",
+      "question": "How do headlines frame the same public event?",
+      "url": "index.html#pack-media-communication",
+      "routes": {
+        "Researcher": [
+          "S28",
+          "S31",
+          "S22",
+          "W28",
+          "W31"
+        ],
+        "Professor": [
+          "T11",
+          "T18",
+          "S33",
+          "T24",
+          "T28"
+        ],
+        "Student": [
+          "T02",
+          "T41",
+          "S45",
+          "T10",
+          "T09"
+        ]
+      }
+    },
+    {
+      "name": "Arts, music & design",
+      "group": "Humanities & creative arts",
+      "question": "How do visitors in different parts of the gallery describe the installation?",
+      "url": "index.html#pack-arts-music-design",
+      "routes": {
+        "Researcher": [
+          "S23",
+          "S31",
+          "S41",
+          "W28",
+          "W34"
+        ],
+        "Professor": [
+          "T11",
+          "T19",
+          "T29",
+          "T26",
+          "T28"
+        ],
+        "Student": [
+          "T02",
+          "T03",
+          "S41",
+          "T10",
+          "T09"
+        ]
+      }
+    },
+    {
+      "name": "Economics",
+      "group": "Business & interdisciplinary",
+      "question": "How does a fare change relate to travel demand?",
+      "url": "index.html#pack-economics",
+      "routes": {
+        "Researcher": [
+          "S25",
+          "S30",
+          "S42",
+          "W25",
+          "W31"
+        ],
+        "Professor": [
+          "T11",
+          "T43",
+          "S30",
+          "T23",
+          "T28"
+        ],
+        "Student": [
+          "T02",
+          "T04",
+          "S30",
+          "S41",
+          "T09"
+        ]
+      }
+    },
+    {
+      "name": "Business & management",
+      "group": "Business & interdisciplinary",
+      "question": "Does a new onboarding process coincide with improved staff retention?",
+      "url": "index.html#pack-business-management",
+      "routes": {
+        "Researcher": [
+          "S25",
+          "S29",
+          "S41",
+          "W25",
+          "W32"
+        ],
+        "Professor": [
+          "T11",
+          "T18",
+          "S29",
+          "T24",
+          "T28"
+        ],
+        "Student": [
+          "T02",
+          "T43",
+          "S25",
+          "S41",
+          "T09"
+        ]
+      }
+    },
+    {
+      "name": "Finance & accounting",
+      "group": "Business & interdisciplinary",
+      "question": "Can reported margins be compared across two fictional firms?",
+      "url": "index.html#pack-finance-accounting",
+      "routes": {
+        "Researcher": [
+          "S26",
+          "S29",
+          "S42",
+          "W42",
+          "W31"
+        ],
+        "Professor": [
+          "T11",
+          "T18",
+          "W42",
+          "T26",
+          "T28"
+        ],
+        "Student": [
+          "T02",
+          "T04",
+          "S29",
+          "T10",
+          "T09"
+        ]
+      }
+    },
+    {
+      "name": "Environment & climate",
+      "group": "Business & interdisciplinary",
+      "question": "How do canopy cover and summer surface temperature vary together?",
+      "url": "index.html#pack-environment-climate",
+      "routes": {
+        "Researcher": [
+          "S28",
+          "S29",
+          "S41",
+          "W40",
+          "W32"
+        ],
+        "Professor": [
+          "T11",
+          "T43",
+          "S41",
+          "T24",
+          "T28"
+        ],
+        "Student": [
+          "T02",
+          "T43",
+          "S34",
+          "T10",
+          "T09"
+        ]
+      }
+    },
+    {
+      "name": "Agriculture & veterinary science",
+      "group": "Business & interdisciplinary",
+      "question": "Do reported yields vary with rainfall across farms?",
+      "url": "index.html#pack-agriculture-veterinary-science",
+      "routes": {
+        "Researcher": [
+          "S28",
+          "S34",
+          "S42",
+          "W25",
+          "W31"
+        ],
+        "Professor": [
+          "T11",
+          "T19",
+          "S37",
+          "T26",
+          "T28"
+        ],
+        "Student": [
+          "T02",
+          "T04",
+          "S34",
+          "S41",
+          "T09"
+        ]
+      }
+    },
+    {
+      "name": "Interdisciplinary research",
+      "group": "Business & interdisciplinary",
+      "question": "How should a city combine commute data and residents’ accounts of access?",
+      "url": "index.html#pack-interdisciplinary-research",
+      "routes": {
+        "Researcher": [
+          "S04",
+          "S26",
+          "S32",
+          "W16",
+          "W32"
+        ],
+        "Professor": [
+          "T11",
+          "T18",
+          "T44",
+          "T24",
+          "T28"
+        ],
+        "Student": [
+          "T02",
+          "T41",
+          "S41",
+          "T10",
+          "T09"
+        ]
+      }
+    }
+  ],
+  "identifier": "https://doi.org/10.5281/zenodo.25668395",
+  "doiStatusAtFreeze": "reserved"
+}

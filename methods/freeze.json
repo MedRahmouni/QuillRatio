@@ -1,0 +1,21 @@
+{
+  "methods/stat.json": "fc498fc7936bec8851b06fc415ff6e3051c7ae42c58634637bfac52bc02ca4e4",
+  "methods/edit.json": "844e58c47a2f0b26a2739644b2b356b2a3fd259a851e8a5f564971ad7a1354a4",
+  "methods/PLAN.md": "07725d78058c9fb99d5c9c40a9deacf387ef9f09f86da92e8fd31338ba4fdaad",
+  "methods/score.py": "c0bfd1349390428438a9570ebd68d2a785bd3f51b055352d7123d793b1f0e7d9",
+  "methods/selected.js": "1a28498a8ed8d0550733a1c9ec8aa8392392ab7ec4824c5b2522152293370ce5",
+  "methods/validation.js": "c18c9c6374c09aacdb6c89e79e5ba682ac3a18b1eb0b3505759ec004a4592e3e",
+  "methods/check.js": "8f1d3b82c0739806b52c490ff11e750b8746ebfa34f15f11b098d3e95aa5e252",
+  "trials/blind/controls-test.json": "3113b1680dc7fea504933cfea26281d64309fff297ffc5e1c54da375fecd77b4",
+  "trials/blind/controls-validation.json": "c33ca73a5066169d990e1a2130ad26954073a378a1873d54edfdf6ea4d08a23b",
+  "trials/second/controls-test.json": "e6cae0a55d1b4b44b682ec0e067c10551d90dd1372e6ba7a6277ec8d3d3e4641",
+  "trials/third/inputs/controls-dev.json": "67d945af7475d263ee9895b7d2e801a498db20c759e09065bccb0a948d31a38c",
+  "trials/third/inputs/controls-test.json": "f5be140a36193d0cde4a771c96518022a5f4ff01b34b9da568dea05ec2493f18",
+  "trials/gate/controls.json": "7d26324fdec7bab40639803462fb2f64c7da86d40c45887e17e55e22724ae4e1",
+  "intl/confirmed.js": "970694d425dc91b518a2cc10e6bf375a753fe65eedd518cb7bc14cc0e53f0d0a",
+  "intl/revised.js": "ecc33ae153082e123e5d2673b2bd4156875a76a1755423fb7f4f2d523f835f8e",
+  "write/priority.js": "f92741163878c34656f16b7eccd9bfe1db13b561386d297ae9d272e995e440de",
+  "write/compare.js": "754100eaa132def5611c3bd3e6ebf5643ac9f23cd9ef46193fe4a3f5e51c2b13",
+  "skills/quillratio/scripts/verify.js": "a86172e6d06fcd1f364f9a1804e30635ee361f31446ef67725c3564656e02e7f",
+  "skills/quillratio/scripts/single.js": "c02e1ce81a62b5a2f1c4384d09a5e60862d494d6028a0d715cf60b5c47f43c09"
+}

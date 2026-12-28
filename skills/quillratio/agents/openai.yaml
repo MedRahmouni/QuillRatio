@@ -1,0 +1,4 @@
+interface:
+  display_name: "QuillRatio"
+  short_description: "Check research claims and edits against supplied evidence"
+  default_prompt: "Use $quillratio to compare my draft and revision with the supplied results."

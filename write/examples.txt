@@ -1,0 +1,60 @@
+Tutoring improved retention. The register records visits.|The register documents tutoring visits. These records alone cannot establish an effect on retention.
+The sample was representative. Only volunteers responded.|The sample comprised volunteers, so its representativeness remains uncertain.
+The intervention attenuated attrition.|Fewer participants left the intervention group than the comparison group.
+Our data establish the mechanism predicted by the model.|Our observations are consistent with the model. The proposed mechanism remains untested.
+Both texts mention exile. Therefore, one borrowed from the other.|Both texts mention exile. Whether either author knew the other text remains unclear.
+A Revolutionary Universal Predictor|Predicting course completion in one university cohort
+We studied 120 participants and observed a difference.|We enrolled 120 participants and analysed outcomes for 96. The estimated difference was 3 points (95% CI 1–5).
+This paper explains the lives of an entire generation.|I examine how three letters frame belonging through accounts of departure.
+Validated diagnostic system|Internal evaluation of an image classifier
+The problem is growing exponentially.|In the 2024 survey, 18 of 90 respondents reported the problem.
+No research has examined rural schools.|Our search of the two specified indexes identified no eligible studies of rural schools.
+The authors agree on resilience.|One account treats resilience as recovery time. The other treats it as adaptation.
+We are the first to make these data public.|We assembled the corpus and documented its coverage. Public release is pending.
+We hypothesized that older participants would benefit most.|After examining the outcomes, we explored variation by age.
+Study A used interviews. Study B used diaries.|The interview accounts in Study A and diary entries in Study B describe conflicting expectations about access.
+Only A found significance, so the populations differ.|The significance decisions differed. A difference between populations requires a direct comparison.
+The experiment established a lasting effect.|The review describes an effect at follow-up. We could not verify its duration from the primary report.
+Our model beats theirs by five points.|The reported scores differ by five points, but the models were evaluated on different datasets.
+Participants will be recruited from records.|We identified eligible records retrospectively.
+We applied standard preprocessing.|We imputed missing values before partitioning the data. This order may have exposed the training process to test information.
+We compared all visits using a standard test.|We treated visits as independent in the reported comparison. Repeated visits by the same participant complicate that assumption.
+We report the typical model performance.|We report the highest validation score among ten runs.
+Interviews continued until saturation.|Recruitment ended when the fieldwork period closed.
+Of 80 participants, 13 were excluded for either reason.|Eight participants met the first exclusion criterion and five met the second. Their overlap is unknown.
+The rate increased by 2%.|The rate increased from 80% to 82%, a difference of 2 percentage points.
+The intervention had no effect.|The estimated difference was 1 point (95% CI −4 to 6), leaving both benefit and harm plausible.
+The effect was stronger among women because only that estimate was significant.|Only one subgroup result crossed the significance threshold. That alone does not establish an interaction.
+Participants generally felt ignored.|One participant described feeling ignored during the meeting.
+Our program worked because attendance increased.|Attendance increased, but the primary outcome of course completion remained uncertain.
+The relationship confirms the proposed pathway.|The pattern is consistent with the proposed pathway, although shared exposure could also explain it.
+The single site inevitably inflated accuracy.|Performance at other sites is uncertain because evaluation was limited to one site.
+The model improves patient care.|The model’s effect on care requires evaluation in its intended workflow.
+We have demonstrated that the intervention works.|We met the recruitment target. A controlled study is needed to evaluate effectiveness.
+We analysed the samples that were collected at dawn.|We analysed the samples collected at dawn.
+It is important to note that we followed adults for six months.|We followed adults for six months.
+We included 840 participants.|We included 840 visits from 310 participants.
+The translation says “will improve” where the source says “may improve”.|Restore the target-language expression of possibility and ask a fluent reader to verify its strength.
+When the teachers met the students, they were concerned.|Ask whether the teachers, the students or both expressed concern before changing the sentence.
+The evidence proves there was no harm.|We did not detect harm during follow-up.
+Show a bar for the mean only.|Plot the observed distribution and mark the mean so both clusters remain visible.
+Shading indicates confidence intervals.|Ask which uncertainty measure the shading represents before labeling it.
+Percentages sum to more than 100%.|Respondents could select multiple options. Percentages use all respondents as the denominator.
+The green curve exceeds the red curve.|The intervention series lies above the comparison series at the last two observations.
+Performance doubled, as shown by the bars.|The plotted values rose from 90 to 92. The vertical axis begins at 88.
+This journal guarantees the fastest acceptance.|The supplied scope includes the topic. Acceptance and review time are unknown.
+The manuscript meets every instruction.|The supplied files meet the checked length requirement. Portal fields remain unverified.
+Our groundbreaking study will transform practice.|Our study examines how practitioners interpret uncertainty during case review.
+No authors have competing interests.|Hold the disclosure until all authors have confirmed their statements.
+Our dataset is available without restriction.|Access requires approval from the data custodian under the study agreement.
+R1 asks for two changes, so we marked the comment closed.|Track the new analysis and revised legend separately until each has a verified location.
+We completed the requested analysis.|Which analysis output and manuscript location confirm completion? If it is still pending, give the verified status without promising an unapproved timeline.
+The reviewer is wrong to ask for causality.|The observational design does not establish causation. We propose narrowing the wording to an association.
+All numerical corrections are complete.|Table 2 has been updated. The abstract still reports the prior estimate.
+The conclusions are unchanged.|The revised comparison reverses the estimated direction. We have narrowed the conclusion accordingly.
+This thesis is a collection of three studies.|The three studies examine access at the levels of policy, institutional practice and individual experience.
+Our proposed study demonstrates a benefit.|We will estimate the difference between groups and assess its uncertainty.
+Scholar A says one thing. Scholar B says another.|The disagreement concerns whether authorship is defined by attribution or by control over revision.
+Recruitment followed the original plan.|We added a second recruitment site after enrollment fell below the planned rate.
+Two independent studies confirmed the effect.|Two analyses of the same cohort produced similar estimates.
+Our result applies everywhere.|We tested one setting. A study at a second site would help assess transferability.

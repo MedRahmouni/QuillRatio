@@ -1,0 +1,164 @@
+S01|If the proposed problem already names a remedy, rewrite it as an observable failure and ask who experiences it.
+S02|Name one relationship that must survive transfer. If it reverses, restrict the analogy to description.
+S03|Check within-site or period estimates if available. A reversal in pooled data alone cannot establish a mechanism.
+S04|If priorities come only from service users, record the missing nonuser perspective before calling them community priorities.
+S05|If a dataset is contingent on permission, show the question that remains feasible without it.
+S06|If one plausible weighting reverses the ranking, report the deciding tradeoff and let the owner choose.
+S07|An empty cell in abstracts means unknown coverage. Name the databases, time span and full texts still needed.
+S08|If two papers use the same benchmark name, check release and partition before treating their scores as comparable.
+S09|When an earlier version already makes the claim, narrow novelty to the change between versions.
+S10|Define an acceptable discrepancy before seeing the rerun. A shared sign alone may hide a large magnitude error.
+S11|If the only difference is a new location, explain which prior assumption that location can actually challenge.
+S12|If a seed paper disappears, remove one query block at a time to find the term that excluded it.
+S13|Never report a proposed query as executed. Preserve literal syntax, platform, run date and result count when run.
+S14|Separate many citations of one dataset from independent corroboration. Link each citation to the precise claim it reuses.
+S15|If a report and a journal article share enrollment dates and sample counts, flag possible overlap before synthesis.
+S16|Record run dates and available indexing dates. Check delayed entries before closing the update window.
+S17|If eligibility changes after seeing results, preserve the original rule and show which decisions could change.
+S18|A silent abstract cannot prove ineligibility on an unreported detail. Mark the criterion pending full text.
+S19|For a derived count keep the original fraction, denominator definition, transformation and rounding precision.
+S20|If concealment goes unmentioned, distinguish unavailable reporting from proof of predictable allocation.
+S21|Keep repeated outcomes and shared controls linked. Justify the handling of dependence, such as combining eligible groups or selecting a prespecified contrast.
+S22|Check a proposed theme against a discordant passage. Keep separate interpretations when reconciliation erases its context.
+S23|If the record only describes completers, narrow the population or specify the missing evidence needed for a broader question.
+S24|If rival accounts predict the same result, identify a differentiating observation before claiming a decisive test.
+S25|When an outcome is undefined after an event, state the chosen strategy before treating that event as ordinary missingness.
+S26|Give one instance where the proxy changes but the intended construct could remain constant.
+S27|When exposure and outcome share one measurement occasion, make the temporal uncertainty visible in the design recommendation.
+S28|Record selection probabilities where known. With convenience recruitment, identify the population that cannot be represented.
+S29|If item meaning differs by language or group, investigate comparability before interpreting a difference in mean scores.
+S30|For a total effect, check the timing of every adjustment variable. Probe selection into the observed outcome group.
+S31|Distinguish an analyst interpretation from a participant claim. Keep a memo on how the interviewer may have shaped responses.
+S32|If interviewees and survey respondents cannot be linked, integrate at the justified aggregate level and preserve disagreement.
+S33|Date the source, event and transmission separately. Trace whether two apparent witnesses depend on one earlier account.
+S34|Check whether the comparator also changed in contact time, measurement or budget. Name the bundled contrast if it did.
+S35|List who knew the next assignment before enrollment separately from who knew it after assignment.
+S36|With few clusters, report clusters per arm. A design-effect correction alone cannot establish power for the intended test.
+S37|Write the interaction contrast explicitly and check whether the design distinguishes it from a block or batch effect.
+S38|Audit identifiers across folds and fit learned preprocessing inside each training fold. Record any test-informed selection.
+S39|Set thresholds for recruitment and retention before reading pilot effects. Keep efficacy decisions outside those thresholds.
+S40|Seek a case where the premises hold but the conclusion fails. If none is found, still justify each inference.
+S41|Identify a result the favored account predicts less well than a rival and specify how to observe it.
+S42|Separate plausible alternative specifications from analyses that silently change the population or target effect.
+S43|Test the boundary and quantifier before accepting a proof. Find the first unsupported implication and its repair obligation.
+S44|If the claim changes from possible to necessary, identify the extra premise that would exclude every alternative.
+S45|A matching title is insufficient to establish identity. Verify version and identifier, then inspect the precise supporting passage.
+S46|Keep contributor roles distinct from author eligibility. Refer disputes to the applicable policy and authorized decision makers.
+S47|Before promising a release, verify the consent scope, data controller and reidentification risk of linked fields.
+S48|Record deviations even when results are unchanged. Separate omissions in a report from omissions in conduct.
+S49|If the usage record is incomplete, leave dates or model versions unresolved. Do not reconstruct a plausible history.
+S50|Link every external approval to a latest feasible date and a fallback if that date passes.
+S51|Reconcile quantities times rates with the cap. Separate cash costs from contributions already available in kind.
+S52|Ask a second user to recreate one result from a clean environment. Record mismatches including software and input versions.
+S53|End each disputed decision with an owner and evidence needed before the next meeting. Preserve unresolved objections.
+S54|Require the recipient to locate and reproduce one artifact before recording a successful handover.
+W01|Remove the bridging sentence mentally. If the conclusion no longer follows, supply an evidenced warrant or narrow the conclusion.
+W02|If two sentences answer different questions, split the paragraph where the evidentiary burden changes.
+W03|After simplifying, ask which decision the reader could now make incorrectly because a qualifier was lost.
+W04|For each factual addition, attach a source locator in the notes. Leave unsupported details out of the proposed prose.
+W05|Test whether “therefore” asserts an inference or only sequence. Use a chronological transition when causation is unsupported.
+W06|If the title names a wider population than the evidence, restore the population or study setting that limits the result.
+W07|Reconcile every abstract denominator against the corresponding endpoint and time point before shortening the text.
+W08|When removing headings, retain an explicit distinction between what the authors did and what they infer.
+W09|Check that each keyword denotes a central construct. Remove adjacent fashionable terms unsupported by the study.
+W10|Trace the opening magnitude claim to its population and date. Drop urgency language if the cited estimate is local or outdated.
+W11|Replace an absolute absence claim with the scope of the documented search when coverage is incomplete.
+W12|If two frameworks use the same label differently, define both meanings before placing the study between them.
+W13|Test the contribution sentence against the closest competing study. Keep only distinctions supported by both records.
+W14|Separate a goal written after seeing the data from an objective documented before analysis.
+W15|Group sources by their answer to a common question. Preserve an exception that challenges the proposed synthesis.
+W16|Before writing “contradictory”, align the comparator, scale and observation window for both findings.
+W17|Recheck the paraphrase against the source for copied distinctive phrasing and lost conditions. Preserve original credit.
+W18|If test sets or tuning budgets differ, present the two results separately without a superiority claim.
+W19|If the protocol and final recruitment differ, name both and state which population entered the analysis.
+W20|Locate where imputation and scaling learned their parameters. Mark undocumented ordering as unknown.
+W21|State the reference category explicitly. Verify that the coefficient sign matches the direction used in prose.
+W22|Trace one headline value to its run ID and input revision. A repository URL alone cannot identify the run.
+W23|Report who interpreted the material and how prior relationships affected access. Never invent member checking.
+W24|Reconcile attrition per arm and stage. Overlapping exclusion reasons must not be summed as distinct people.
+W25|When a rate falls from 20% to 15%, distinguish five percentage points from a 25% relative decrease.
+W26|A nonsignificant result alone does not establish equivalence. Identify a justified margin and the relevant interval.
+W27|A difference between two significance labels cannot establish a subgroup difference. Request the direct contrast and uncertainty.
+W28|Keep quotations verbatim and distinguish translated wording. Protect identity before including rare combinations of details.
+W29|Lead with the prespecified question. If the main analysis is uncertain, retain that uncertainty before discussing secondary findings.
+W30|If the proposed mediator was measured after the outcome, label the mechanism speculative and identify the timing problem.
+W31|Explain which inference each limitation threatens. Avoid asserting bias toward zero without supporting assumptions.
+W32|Distinguish an improvement in a surrogate from an improvement in an outcome people actually experience.
+W33|Compare the final verb with the design and the endpoint. Remove a causal or implementation claim the study never tested.
+W34|Show the smallest edit alongside the original. Ask whether repetition is deliberate before removing a recurring phrase.
+W35|When the word limit conflicts with necessary uncertainty or attribution, preserve those details and state the remaining excess.
+W36|Verify that two similar labels refer to the same construct before standardizing them across the text and tables.
+W37|Back-check negation, decimal separators and modal verbs. Retain both readings for ambiguous source wording.
+W38|If a modifier can attach to either of two actors, show both readings and ask the author which was intended.
+W39|Compare who did what to whom. “Fell by six days” and “fell to six days” preserve numbers while changing the claim.
+W40|When groups differ in size, label their denominators and explain whether counts or rates answer the question.
+W41|Identify whether error bars show SD, SE or an interval. If the source is silent, leave the label unresolved.
+W42|If percentages sum above 100, check multiple selection and overlapping groups before calling it an error.
+W43|Describe the main comparison in words and supply a text table when exact values matter. Never estimate hidden values.
+W44|Check truncated axes, missing panels and unequal scales against the source before interpreting apparent separation.
+W45|Verify journal requirements directly and date the check. Mark current fees and indexing unknown if inaccessible.
+W46|Separate instructions for initial submission from those for revision and identify any fields visible only in the submission portal.
+W47|Include exclusivity or author approval statements only after explicit confirmation for this particular submission.
+W48|Missing conflict information is unresolved. Never translate silence into a declaration of no competing interests.
+W49|Test an access statement against permissions, embargo dates and who can actually approve requests.
+W50|Split comments containing multiple requests. Preserve each parent ID so a partial response cannot close the whole comment.
+W51|Require evidence for every past-tense action. Use future language for agreed but unperformed analyses and keep their results open.
+W52|If a reviewer suggests an invalid method, acknowledge the underlying concern and address it through a defensible alternative.
+W53|Check one changed number everywhere it appears, including captions, abstract and supplement, before marking the issue resolved.
+W54|Disclose whether the main conclusion changed. Do not equate extra discussion with completion of a requested analysis.
+W55|If chapters reuse a sample, label dependence before treating their results as convergent evidence.
+W56|Connect each proposed benefit to a beneficiary and observable indicator. Separate expected impact from achieved pilot results.
+W57|Identify an influential conflicting account and show which part of the thesis argument must survive it.
+W58|Explain how each methodological choice constrains the claims the thesis can make. Preserve departures from the plan.
+W59|Map shared sources across chapters. Repeated analysis of one dataset cannot provide independent replication.
+W60|For the hardest committee question, rehearse an honest limit and the evidence that could change your answer.
+T01|Ask for an example where the simplified explanation fails. Repair that boundary before introducing more terminology.
+T02|Probe one dependency with a short task. A vocabulary error alone cannot establish a conceptual deficit.
+T03|Ask where the analogy breaks and what wrong prediction would follow if the learner extended it too far.
+T04|Remove the method label in the next example. Check whether the learner can choose the method independently.
+T05|Record an unaided attempt before hints. Revisit missed concepts after a delay with different wording.
+T06|If two misconceptions explain the same answer, choose a question whose likely responses separate them.
+T07|If the learner asks for the last step, request their reasoning before increasing support. Honor any prohibition on assistance.
+T08|Ask the learner to explain why the old rule fails on the counterexample before accepting the new answer.
+T09|Ask for an explanation to a novice, then vary one assumption and listen for a change in reasoning.
+T10|Invite a confidence update after new evidence and ask which uncertainty survives the update.
+T11|Replace “understand” with a decision learners can demonstrate and state what evidence would count as success.
+T12|For each assessed demand, locate an earlier opportunity for practice under comparable conditions.
+T13|Check prerequisite timing against actual calendar breaks. Preserve time for learners to act on feedback.
+T14|Check that alternative formats require the same reasoning. Remove barriers unrelated to the learning goal.
+T15|Pair satisfaction feedback with independent work samples before inferring that a course change improved learning.
+T16|Define the response pattern that triggers a second explanation and budget time for that branch.
+T17|Test whether a listener can reconstruct the comparison from the narration without relying on color.
+T18|Delay the decisive fact until after the first commitment. Ask which earlier assumption the new fact changes.
+T19|If the intended tool is unavailable, preserve the critical decision with a paper simulation and mark untested skills.
+T20|Read the handout without its images. Include text alternatives for any evidence required to solve the task.
+T21|Check total marks and time against the authorized limits. Identify any outcome measured only through incidental writing speed.
+T22|Have a second reader defend the strongest distractor. Revise the stem if two answers remain defensible.
+T23|Test a correct solution using an unexpected method and state what reasoning deserves equivalent credit.
+T24|Require a brief individual justification after group work. Separate collaborative process from independent competence.
+T25|Verify the key without seeing the proposed solution first. Flag dependencies that reveal the answer to another item.
+T26|Test a strong explanation with rough prose against polished unsupported prose. Avoid counting one defect under two criteria.
+T27|Compare independent marks before discussion. Record criterion-level disagreements and try the revised rules on a fresh response.
+T28|Ask for one observable revision and a way to check it. Never quote imaginary learner work as actual feedback.
+T29|Remove identifying details before exchange and provide a private route for learners who cannot share their draft.
+T30|Compare equivalent reasoning across formats. Remove unsupported judgments about effort, motivation or ability.
+T31|Separate negotiable expectations from institutional requirements and record who can resolve disagreements.
+T32|Use a permitted practice file and ask the newcomer to reproduce one result before granting a broader task.
+T33|For each unresolved choice record who can decide, which evidence is missing and when the team will revisit it.
+T34|Preserve scientific validity when shrinking scope. If the remaining evidence cannot answer the question, redesign it.
+T35|Withdraw one prompt at a time and observe whether the learner can detect their own error on a new task.
+T36|If access fails, identify the smallest alternative study that still answers a defensible question within the deadline.
+T37|Ask which assumption carries the proposal’s feasibility and what the candidate would change if it fails.
+T38|Request an author-written revision and an explanation of the change before offering another round of edits.
+T39|Wait for the candidate’s answer before probing the weakest warrant. Keep feedback separate from the simulated examiner.
+T40|Check completion against the applicable submission rules and outstanding approvals. A draft marked final may still lack clearance.
+T41|If only an abstract is available, identify each reconstruction that requires the full text and leave it open.
+T42|Separate a procedure omitted from the article from a procedure known to be absent from the study.
+T43|If only text is available, construct a labeled table of supplied values first. Leave unreported axes and uncertainty unknown.
+T44|Before rebuttal ask each side to restate its opponent’s strongest evidence in terms the opponent accepts.
+T45|Decide which question needs a rerun and which requires independent observations before choosing a replication criterion.
+T46|If permission is unclear, pause assistance on the assessed task and ask for the course rule or an authorized alternative.
+T47|A resolving link may still lead to an irrelevant source. Locate the exact passage supporting the generated claim.
+T48|For translated or reprinted material, identify the edition and translator. Ask for the required style version before formatting.
+T49|Permit multiple forms of process evidence. Missing version history alone cannot establish improper assistance.
+T50|Distinguish suggestions the author rejected from changes actually adopted. Never infer a tool or version without a usage record.

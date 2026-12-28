@@ -1,0 +1,1813 @@
+[
+  {
+    "id": "S01",
+    "name": "Problem discovery",
+    "category": "Research ideation",
+    "skill": "library/skills/qr-problem-discovery/SKILL.md",
+    "prompts": [
+      "P001",
+      "P002",
+      "P003"
+    ]
+  },
+  {
+    "id": "S02",
+    "name": "Theory transfer",
+    "category": "Research ideation",
+    "skill": "library/skills/qr-theory-transfer/SKILL.md",
+    "prompts": [
+      "P004",
+      "P005"
+    ]
+  },
+  {
+    "id": "S03",
+    "name": "Anomaly investigation",
+    "category": "Research ideation",
+    "skill": "library/skills/qr-anomaly-investigation/SKILL.md",
+    "prompts": [
+      "P006",
+      "P007",
+      "P008"
+    ]
+  },
+  {
+    "id": "S04",
+    "name": "Community priorities",
+    "category": "Research ideation",
+    "skill": "library/skills/qr-community-priorities/SKILL.md",
+    "prompts": [
+      "P009",
+      "P010"
+    ]
+  },
+  {
+    "id": "S05",
+    "name": "Constraint driven ideas",
+    "category": "Research ideation",
+    "skill": "library/skills/qr-constraint-driven-ideas/SKILL.md",
+    "prompts": [
+      "P011",
+      "P012"
+    ]
+  },
+  {
+    "id": "S06",
+    "name": "Idea selection",
+    "category": "Research ideation",
+    "skill": "library/skills/qr-idea-selection/SKILL.md",
+    "prompts": [
+      "P013",
+      "P014",
+      "P015"
+    ]
+  },
+  {
+    "id": "S07",
+    "name": "Gap mapping",
+    "category": "Research gaps and novelty",
+    "skill": "library/skills/qr-gap-mapping/SKILL.md",
+    "prompts": [
+      "P016",
+      "P017",
+      "P018"
+    ]
+  },
+  {
+    "id": "S08",
+    "name": "Nearest work comparison",
+    "category": "Research gaps and novelty",
+    "skill": "library/skills/qr-nearest-work-comparison/SKILL.md",
+    "prompts": [
+      "P019",
+      "P020",
+      "P021"
+    ]
+  },
+  {
+    "id": "S09",
+    "name": "Novelty challenge",
+    "category": "Research gaps and novelty",
+    "skill": "library/skills/qr-novelty-challenge/SKILL.md",
+    "prompts": [
+      "P022",
+      "P023",
+      "P024"
+    ]
+  },
+  {
+    "id": "S10",
+    "name": "Replication rationale",
+    "category": "Research gaps and novelty",
+    "skill": "library/skills/qr-replication-rationale/SKILL.md",
+    "prompts": [
+      "P025",
+      "P026",
+      "P027"
+    ]
+  },
+  {
+    "id": "S11",
+    "name": "Contribution framing",
+    "category": "Research gaps and novelty",
+    "skill": "library/skills/qr-contribution-framing/SKILL.md",
+    "prompts": [
+      "P028",
+      "P029",
+      "P030"
+    ]
+  },
+  {
+    "id": "S12",
+    "name": "Search vocabulary",
+    "category": "Literature discovery",
+    "skill": "library/skills/qr-search-vocabulary/SKILL.md",
+    "prompts": [
+      "P031",
+      "P032",
+      "P033"
+    ]
+  },
+  {
+    "id": "S13",
+    "name": "Database queries",
+    "category": "Literature discovery",
+    "skill": "library/skills/qr-database-queries/SKILL.md",
+    "prompts": [
+      "P034",
+      "P035",
+      "P036"
+    ]
+  },
+  {
+    "id": "S14",
+    "name": "Citation chaining",
+    "category": "Literature discovery",
+    "skill": "library/skills/qr-citation-chaining/SKILL.md",
+    "prompts": [
+      "P037",
+      "P038",
+      "P039"
+    ]
+  },
+  {
+    "id": "S15",
+    "name": "Grey literature",
+    "category": "Literature discovery",
+    "skill": "library/skills/qr-grey-literature/SKILL.md",
+    "prompts": [
+      "P040",
+      "P041",
+      "P042"
+    ]
+  },
+  {
+    "id": "S16",
+    "name": "Search maintenance",
+    "category": "Literature discovery",
+    "skill": "library/skills/qr-search-maintenance/SKILL.md",
+    "prompts": [
+      "P043",
+      "P044",
+      "P045"
+    ]
+  },
+  {
+    "id": "S17",
+    "name": "Review protocol",
+    "category": "Literature review and synthesis",
+    "skill": "library/skills/qr-review-protocol/SKILL.md",
+    "prompts": [
+      "P046",
+      "P047",
+      "P048",
+      "P049"
+    ]
+  },
+  {
+    "id": "S18",
+    "name": "Eligibility screening",
+    "category": "Literature review and synthesis",
+    "skill": "library/skills/qr-eligibility-screening/SKILL.md",
+    "prompts": [
+      "P050",
+      "P051",
+      "P052"
+    ]
+  },
+  {
+    "id": "S19",
+    "name": "Evidence extraction",
+    "category": "Literature review and synthesis",
+    "skill": "library/skills/qr-evidence-extraction/SKILL.md",
+    "prompts": [
+      "P053",
+      "P054",
+      "P055",
+      "P056"
+    ]
+  },
+  {
+    "id": "S20",
+    "name": "Bias appraisal",
+    "category": "Literature review and synthesis",
+    "skill": "library/skills/qr-bias-appraisal/SKILL.md",
+    "prompts": [
+      "P057",
+      "P058",
+      "P059"
+    ]
+  },
+  {
+    "id": "S21",
+    "name": "Quantitative synthesis",
+    "category": "Literature review and synthesis",
+    "skill": "library/skills/qr-quantitative-synthesis/SKILL.md",
+    "prompts": [
+      "P060",
+      "P061",
+      "P062"
+    ]
+  },
+  {
+    "id": "S22",
+    "name": "Interpretive synthesis",
+    "category": "Literature review and synthesis",
+    "skill": "library/skills/qr-interpretive-synthesis/SKILL.md",
+    "prompts": [
+      "P063",
+      "P064",
+      "P065"
+    ]
+  },
+  {
+    "id": "S23",
+    "name": "Question refinement",
+    "category": "Research questions",
+    "skill": "library/skills/qr-question-refinement/SKILL.md",
+    "prompts": [
+      "P066",
+      "P067",
+      "P068"
+    ]
+  },
+  {
+    "id": "S24",
+    "name": "Hypothesis design",
+    "category": "Research questions",
+    "skill": "library/skills/qr-hypothesis-design/SKILL.md",
+    "prompts": [
+      "P069",
+      "P070"
+    ]
+  },
+  {
+    "id": "S25",
+    "name": "Estimand definition",
+    "category": "Research questions",
+    "skill": "library/skills/qr-estimand-definition/SKILL.md",
+    "prompts": [
+      "P071",
+      "P072",
+      "P073"
+    ]
+  },
+  {
+    "id": "S26",
+    "name": "Concept clarification",
+    "category": "Research questions",
+    "skill": "library/skills/qr-concept-clarification/SKILL.md",
+    "prompts": [
+      "P074",
+      "P075"
+    ]
+  },
+  {
+    "id": "S27",
+    "name": "Design selection",
+    "category": "Research methodology",
+    "skill": "library/skills/qr-design-selection/SKILL.md",
+    "prompts": [
+      "P076",
+      "P077",
+      "P078"
+    ]
+  },
+  {
+    "id": "S28",
+    "name": "Sampling strategy",
+    "category": "Research methodology",
+    "skill": "library/skills/qr-sampling-strategy/SKILL.md",
+    "prompts": [
+      "P079",
+      "P080",
+      "P081"
+    ]
+  },
+  {
+    "id": "S29",
+    "name": "Measurement validity",
+    "category": "Research methodology",
+    "skill": "library/skills/qr-measurement-validity/SKILL.md",
+    "prompts": [
+      "P082",
+      "P083",
+      "P084"
+    ]
+  },
+  {
+    "id": "S30",
+    "name": "Causal identification",
+    "category": "Research methodology",
+    "skill": "library/skills/qr-causal-identification/SKILL.md",
+    "prompts": [
+      "P085",
+      "P086",
+      "P087"
+    ]
+  },
+  {
+    "id": "S31",
+    "name": "Qualitative inquiry",
+    "category": "Research methodology",
+    "skill": "library/skills/qr-qualitative-inquiry/SKILL.md",
+    "prompts": [
+      "P088",
+      "P089",
+      "P090"
+    ]
+  },
+  {
+    "id": "S32",
+    "name": "Mixed methods",
+    "category": "Research methodology",
+    "skill": "library/skills/qr-mixed-methods/SKILL.md",
+    "prompts": [
+      "P091",
+      "P092",
+      "P093"
+    ]
+  },
+  {
+    "id": "S33",
+    "name": "Primary source criticism",
+    "category": "Research methodology",
+    "skill": "library/skills/qr-primary-source-criticism/SKILL.md",
+    "prompts": [
+      "P094",
+      "P095"
+    ]
+  },
+  {
+    "id": "S34",
+    "name": "Controls and comparators",
+    "category": "Experimental design",
+    "skill": "library/skills/qr-controls-and-comparators/SKILL.md",
+    "prompts": [
+      "P096",
+      "P097",
+      "P098"
+    ]
+  },
+  {
+    "id": "S35",
+    "name": "Allocation planning",
+    "category": "Experimental design",
+    "skill": "library/skills/qr-allocation-planning/SKILL.md",
+    "prompts": [
+      "P099",
+      "P100"
+    ]
+  },
+  {
+    "id": "S36",
+    "name": "Precision planning",
+    "category": "Experimental design",
+    "skill": "library/skills/qr-precision-planning/SKILL.md",
+    "prompts": [
+      "P101",
+      "P102",
+      "P103"
+    ]
+  },
+  {
+    "id": "S37",
+    "name": "Factorial design",
+    "category": "Experimental design",
+    "skill": "library/skills/qr-factorial-design/SKILL.md",
+    "prompts": [
+      "P104",
+      "P105"
+    ]
+  },
+  {
+    "id": "S38",
+    "name": "Evaluation splits",
+    "category": "Experimental design",
+    "skill": "library/skills/qr-evaluation-splits/SKILL.md",
+    "prompts": [
+      "P106",
+      "P107",
+      "P108"
+    ]
+  },
+  {
+    "id": "S39",
+    "name": "Pilot decisions",
+    "category": "Experimental design",
+    "skill": "library/skills/qr-pilot-decisions/SKILL.md",
+    "prompts": [
+      "P109",
+      "P110"
+    ]
+  },
+  {
+    "id": "S40",
+    "name": "Argument reconstruction",
+    "category": "Critical thinking and reasoning",
+    "skill": "library/skills/qr-argument-reconstruction/SKILL.md",
+    "prompts": [
+      "P111",
+      "P112",
+      "P113"
+    ]
+  },
+  {
+    "id": "S41",
+    "name": "Rival explanations",
+    "category": "Critical thinking and reasoning",
+    "skill": "library/skills/qr-rival-explanations/SKILL.md",
+    "prompts": [
+      "P114",
+      "P115",
+      "P116"
+    ]
+  },
+  {
+    "id": "S42",
+    "name": "Robustness audit",
+    "category": "Critical thinking and reasoning",
+    "skill": "library/skills/qr-robustness-audit/SKILL.md",
+    "prompts": [
+      "P117",
+      "P118",
+      "P119"
+    ]
+  },
+  {
+    "id": "S43",
+    "name": "Proof critique",
+    "category": "Critical thinking and reasoning",
+    "skill": "library/skills/qr-proof-critique/SKILL.md",
+    "prompts": [
+      "P120",
+      "P121",
+      "P122"
+    ]
+  },
+  {
+    "id": "S44",
+    "name": "Claim calibration",
+    "category": "Critical thinking and reasoning",
+    "skill": "library/skills/qr-claim-calibration/SKILL.md",
+    "prompts": [
+      "P123",
+      "P124",
+      "P125"
+    ]
+  },
+  {
+    "id": "S45",
+    "name": "Citation support",
+    "category": "Research integrity",
+    "skill": "library/skills/qr-citation-support/SKILL.md",
+    "prompts": [
+      "P126",
+      "P127",
+      "P128"
+    ]
+  },
+  {
+    "id": "S46",
+    "name": "Authorship decisions",
+    "category": "Research integrity",
+    "skill": "library/skills/qr-authorship-decisions/SKILL.md",
+    "prompts": [
+      "P129",
+      "P130",
+      "P131"
+    ]
+  },
+  {
+    "id": "S47",
+    "name": "Data stewardship",
+    "category": "Research integrity",
+    "skill": "library/skills/qr-data-stewardship/SKILL.md",
+    "prompts": [
+      "P132",
+      "P133",
+      "P134"
+    ]
+  },
+  {
+    "id": "S48",
+    "name": "Transparent reporting",
+    "category": "Research integrity",
+    "skill": "library/skills/qr-transparent-reporting/SKILL.md",
+    "prompts": [
+      "P135",
+      "P136",
+      "P137"
+    ]
+  },
+  {
+    "id": "S49",
+    "name": "Responsible AI use",
+    "category": "Research integrity",
+    "skill": "library/skills/qr-responsible-ai-use/SKILL.md",
+    "prompts": [
+      "P138",
+      "P139",
+      "P140"
+    ]
+  },
+  {
+    "id": "S50",
+    "name": "Milestone planning",
+    "category": "Research planning and productivity",
+    "skill": "library/skills/qr-milestone-planning/SKILL.md",
+    "prompts": [
+      "P141",
+      "P142",
+      "P143"
+    ]
+  },
+  {
+    "id": "S51",
+    "name": "Resource budgeting",
+    "category": "Research planning and productivity",
+    "skill": "library/skills/qr-resource-budgeting/SKILL.md",
+    "prompts": [
+      "P144",
+      "P145",
+      "P146"
+    ]
+  },
+  {
+    "id": "S52",
+    "name": "Reproducible workspace",
+    "category": "Research planning and productivity",
+    "skill": "library/skills/qr-reproducible-workspace/SKILL.md",
+    "prompts": [
+      "P147",
+      "P148",
+      "P149"
+    ]
+  },
+  {
+    "id": "S53",
+    "name": "Supervision meetings",
+    "category": "Research planning and productivity",
+    "skill": "library/skills/qr-supervision-meetings/SKILL.md",
+    "prompts": [
+      "P150",
+      "P151",
+      "P152"
+    ]
+  },
+  {
+    "id": "S54",
+    "name": "Research handover",
+    "category": "Research planning and productivity",
+    "skill": "library/skills/qr-research-handover/SKILL.md",
+    "prompts": [
+      "P153",
+      "P154",
+      "P155"
+    ]
+  },
+  {
+    "id": "W01",
+    "name": "Argument spine",
+    "category": "Academic writing fundamentals",
+    "skill": "write/skills/qr-write-argument-spine/SKILL.md",
+    "prompts": [
+      "WP001",
+      "WP002",
+      "WP003"
+    ]
+  },
+  {
+    "id": "W02",
+    "name": "Paragraph craft",
+    "category": "Academic writing fundamentals",
+    "skill": "write/skills/qr-write-paragraph-craft/SKILL.md",
+    "prompts": [
+      "WP004",
+      "WP005",
+      "WP006"
+    ]
+  },
+  {
+    "id": "W03",
+    "name": "Audience adaptation",
+    "category": "Academic writing fundamentals",
+    "skill": "write/skills/qr-write-audience-adaptation/SKILL.md",
+    "prompts": [
+      "WP007",
+      "WP008",
+      "WP009"
+    ]
+  },
+  {
+    "id": "W04",
+    "name": "Evidence led drafting",
+    "category": "Academic writing fundamentals",
+    "skill": "write/skills/qr-write-evidence-led-drafting/SKILL.md",
+    "prompts": [
+      "WP010",
+      "WP011",
+      "WP012"
+    ]
+  },
+  {
+    "id": "W05",
+    "name": "Transitions and cohesion",
+    "category": "Academic writing fundamentals",
+    "skill": "write/skills/qr-write-transitions-and-cohesion/SKILL.md",
+    "prompts": [
+      "WP013",
+      "WP014",
+      "WP015"
+    ]
+  },
+  {
+    "id": "W06",
+    "name": "Title design",
+    "category": "Titles and abstracts",
+    "skill": "write/skills/qr-write-title-design/SKILL.md",
+    "prompts": [
+      "WP016",
+      "WP017",
+      "WP018"
+    ]
+  },
+  {
+    "id": "W07",
+    "name": "Structured abstract",
+    "category": "Titles and abstracts",
+    "skill": "write/skills/qr-write-structured-abstract/SKILL.md",
+    "prompts": [
+      "WP019",
+      "WP020",
+      "WP021"
+    ]
+  },
+  {
+    "id": "W08",
+    "name": "Narrative abstract",
+    "category": "Titles and abstracts",
+    "skill": "write/skills/qr-write-narrative-abstract/SKILL.md",
+    "prompts": [
+      "WP022",
+      "WP023",
+      "WP024"
+    ]
+  },
+  {
+    "id": "W09",
+    "name": "Keywords and summaries",
+    "category": "Titles and abstracts",
+    "skill": "write/skills/qr-write-keywords-and-summaries/SKILL.md",
+    "prompts": [
+      "WP025",
+      "WP026",
+      "WP027"
+    ]
+  },
+  {
+    "id": "W10",
+    "name": "Opening rationale",
+    "category": "Introductions and positioning",
+    "skill": "write/skills/qr-write-opening-rationale/SKILL.md",
+    "prompts": [
+      "WP028",
+      "WP029",
+      "WP030"
+    ]
+  },
+  {
+    "id": "W11",
+    "name": "Gap articulation",
+    "category": "Introductions and positioning",
+    "skill": "write/skills/qr-write-gap-articulation/SKILL.md",
+    "prompts": [
+      "WP031",
+      "WP032",
+      "WP033"
+    ]
+  },
+  {
+    "id": "W12",
+    "name": "Conceptual positioning",
+    "category": "Introductions and positioning",
+    "skill": "write/skills/qr-write-conceptual-positioning/SKILL.md",
+    "prompts": [
+      "WP034",
+      "WP035",
+      "WP036"
+    ]
+  },
+  {
+    "id": "W13",
+    "name": "Contribution statement",
+    "category": "Introductions and positioning",
+    "skill": "write/skills/qr-write-contribution-statement/SKILL.md",
+    "prompts": [
+      "WP037",
+      "WP038",
+      "WP039"
+    ]
+  },
+  {
+    "id": "W14",
+    "name": "Objectives and hypotheses",
+    "category": "Introductions and positioning",
+    "skill": "write/skills/qr-write-objectives-and-hypotheses/SKILL.md",
+    "prompts": [
+      "WP040",
+      "WP041",
+      "WP042"
+    ]
+  },
+  {
+    "id": "W15",
+    "name": "Thematic related work",
+    "category": "Related work and synthesis",
+    "skill": "write/skills/qr-write-thematic-related-work/SKILL.md",
+    "prompts": [
+      "WP043",
+      "WP044",
+      "WP045"
+    ]
+  },
+  {
+    "id": "W16",
+    "name": "Conflicting findings",
+    "category": "Related work and synthesis",
+    "skill": "write/skills/qr-write-conflicting-findings/SKILL.md",
+    "prompts": [
+      "WP046",
+      "WP047",
+      "WP048"
+    ]
+  },
+  {
+    "id": "W17",
+    "name": "Attribution and paraphrase",
+    "category": "Related work and synthesis",
+    "skill": "write/skills/qr-write-attribution-and-paraphrase/SKILL.md",
+    "prompts": [
+      "WP049",
+      "WP050",
+      "WP051"
+    ]
+  },
+  {
+    "id": "W18",
+    "name": "Comparative prior work",
+    "category": "Related work and synthesis",
+    "skill": "write/skills/qr-write-comparative-prior-work/SKILL.md",
+    "prompts": [
+      "WP052",
+      "WP053",
+      "WP054"
+    ]
+  },
+  {
+    "id": "W19",
+    "name": "Study design reporting",
+    "category": "Methods and reproducibility",
+    "skill": "write/skills/qr-write-study-design-reporting/SKILL.md",
+    "prompts": [
+      "WP055",
+      "WP056",
+      "WP057"
+    ]
+  },
+  {
+    "id": "W20",
+    "name": "Data preparation reporting",
+    "category": "Methods and reproducibility",
+    "skill": "write/skills/qr-write-data-preparation-reporting/SKILL.md",
+    "prompts": [
+      "WP058",
+      "WP059",
+      "WP060"
+    ]
+  },
+  {
+    "id": "W21",
+    "name": "Analysis specification",
+    "category": "Methods and reproducibility",
+    "skill": "write/skills/qr-write-analysis-specification/SKILL.md",
+    "prompts": [
+      "WP061",
+      "WP062",
+      "WP063"
+    ]
+  },
+  {
+    "id": "W22",
+    "name": "Computational reproducibility",
+    "category": "Methods and reproducibility",
+    "skill": "write/skills/qr-write-computational-reproducibility/SKILL.md",
+    "prompts": [
+      "WP064",
+      "WP065",
+      "WP066"
+    ]
+  },
+  {
+    "id": "W23",
+    "name": "Qualitative methods writing",
+    "category": "Methods and reproducibility",
+    "skill": "write/skills/qr-write-qualitative-methods-writing/SKILL.md",
+    "prompts": [
+      "WP067",
+      "WP068",
+      "WP069"
+    ]
+  },
+  {
+    "id": "W24",
+    "name": "Participant flow",
+    "category": "Results and interpretation",
+    "skill": "write/skills/qr-write-participant-flow/SKILL.md",
+    "prompts": [
+      "WP070",
+      "WP071",
+      "WP072"
+    ]
+  },
+  {
+    "id": "W25",
+    "name": "Effect estimates",
+    "category": "Results and interpretation",
+    "skill": "write/skills/qr-write-effect-estimates/SKILL.md",
+    "prompts": [
+      "WP073",
+      "WP074",
+      "WP075"
+    ]
+  },
+  {
+    "id": "W26",
+    "name": "Null and uncertain results",
+    "category": "Results and interpretation",
+    "skill": "write/skills/qr-write-null-and-uncertain-results/SKILL.md",
+    "prompts": [
+      "WP076",
+      "WP077",
+      "WP078"
+    ]
+  },
+  {
+    "id": "W27",
+    "name": "Subgroups and sensitivity",
+    "category": "Results and interpretation",
+    "skill": "write/skills/qr-write-subgroups-and-sensitivity/SKILL.md",
+    "prompts": [
+      "WP079",
+      "WP080",
+      "WP081"
+    ]
+  },
+  {
+    "id": "W28",
+    "name": "Qualitative findings",
+    "category": "Results and interpretation",
+    "skill": "write/skills/qr-write-qualitative-findings/SKILL.md",
+    "prompts": [
+      "WP082",
+      "WP083",
+      "WP084"
+    ]
+  },
+  {
+    "id": "W29",
+    "name": "Discussion opening",
+    "category": "Discussion and conclusions",
+    "skill": "write/skills/qr-write-discussion-opening/SKILL.md",
+    "prompts": [
+      "WP085",
+      "WP086",
+      "WP087"
+    ]
+  },
+  {
+    "id": "W30",
+    "name": "Mechanistic interpretation",
+    "category": "Discussion and conclusions",
+    "skill": "write/skills/qr-write-mechanistic-interpretation/SKILL.md",
+    "prompts": [
+      "WP088",
+      "WP089",
+      "WP090"
+    ]
+  },
+  {
+    "id": "W31",
+    "name": "Limitations writing",
+    "category": "Discussion and conclusions",
+    "skill": "write/skills/qr-write-limitations-writing/SKILL.md",
+    "prompts": [
+      "WP091",
+      "WP092",
+      "WP093"
+    ]
+  },
+  {
+    "id": "W32",
+    "name": "Practical implications",
+    "category": "Discussion and conclusions",
+    "skill": "write/skills/qr-write-practical-implications/SKILL.md",
+    "prompts": [
+      "WP094",
+      "WP095",
+      "WP096"
+    ]
+  },
+  {
+    "id": "W33",
+    "name": "Closing conclusions",
+    "category": "Discussion and conclusions",
+    "skill": "write/skills/qr-write-closing-conclusions/SKILL.md",
+    "prompts": [
+      "WP097",
+      "WP098",
+      "WP099"
+    ]
+  },
+  {
+    "id": "W34",
+    "name": "Voice preservation",
+    "category": "Scientific language and editing",
+    "skill": "write/skills/qr-write-voice-preservation/SKILL.md",
+    "prompts": [
+      "WP100",
+      "WP101",
+      "WP102"
+    ]
+  },
+  {
+    "id": "W35",
+    "name": "Concise scientific prose",
+    "category": "Scientific language and editing",
+    "skill": "write/skills/qr-write-concise-scientific-prose/SKILL.md",
+    "prompts": [
+      "WP103",
+      "WP104",
+      "WP105"
+    ]
+  },
+  {
+    "id": "W36",
+    "name": "Terminology consistency",
+    "category": "Scientific language and editing",
+    "skill": "write/skills/qr-write-terminology-consistency/SKILL.md",
+    "prompts": [
+      "WP106",
+      "WP107",
+      "WP108"
+    ]
+  },
+  {
+    "id": "W37",
+    "name": "Translation fidelity",
+    "category": "Scientific language and editing",
+    "skill": "write/skills/qr-write-translation-fidelity/SKILL.md",
+    "prompts": [
+      "WP109",
+      "WP110",
+      "WP111"
+    ]
+  },
+  {
+    "id": "W38",
+    "name": "Grammar and precision",
+    "category": "Scientific language and editing",
+    "skill": "write/skills/qr-write-grammar-and-precision/SKILL.md",
+    "prompts": [
+      "WP112",
+      "WP113",
+      "WP114"
+    ]
+  },
+  {
+    "id": "W39",
+    "name": "Meaning drift audit",
+    "category": "Scientific language and editing",
+    "skill": "write/skills/qr-write-meaning-drift-audit/SKILL.md",
+    "prompts": [
+      "WP115",
+      "WP116",
+      "WP117"
+    ]
+  },
+  {
+    "id": "W40",
+    "name": "Display selection",
+    "category": "Figures tables and captions",
+    "skill": "write/skills/qr-write-display-selection/SKILL.md",
+    "prompts": [
+      "WP118",
+      "WP119",
+      "WP120"
+    ]
+  },
+  {
+    "id": "W41",
+    "name": "Figure legends",
+    "category": "Figures tables and captions",
+    "skill": "write/skills/qr-write-figure-legends/SKILL.md",
+    "prompts": [
+      "WP121",
+      "WP122",
+      "WP123"
+    ]
+  },
+  {
+    "id": "W42",
+    "name": "Table notes",
+    "category": "Figures tables and captions",
+    "skill": "write/skills/qr-write-table-notes/SKILL.md",
+    "prompts": [
+      "WP124",
+      "WP125",
+      "WP126"
+    ]
+  },
+  {
+    "id": "W43",
+    "name": "Accessible figure text",
+    "category": "Figures tables and captions",
+    "skill": "write/skills/qr-write-accessible-figure-text/SKILL.md",
+    "prompts": [
+      "WP127",
+      "WP128",
+      "WP129"
+    ]
+  },
+  {
+    "id": "W44",
+    "name": "Display integrity",
+    "category": "Figures tables and captions",
+    "skill": "write/skills/qr-write-display-integrity/SKILL.md",
+    "prompts": [
+      "WP130",
+      "WP131",
+      "WP132"
+    ]
+  },
+  {
+    "id": "W45",
+    "name": "Venue fit",
+    "category": "Journal selection and submission",
+    "skill": "write/skills/qr-write-venue-fit/SKILL.md",
+    "prompts": [
+      "WP133",
+      "WP134",
+      "WP135"
+    ]
+  },
+  {
+    "id": "W46",
+    "name": "Submission checklist",
+    "category": "Journal selection and submission",
+    "skill": "write/skills/qr-write-submission-checklist/SKILL.md",
+    "prompts": [
+      "WP136",
+      "WP137",
+      "WP138"
+    ]
+  },
+  {
+    "id": "W47",
+    "name": "Cover letter",
+    "category": "Journal selection and submission",
+    "skill": "write/skills/qr-write-cover-letter/SKILL.md",
+    "prompts": [
+      "WP139",
+      "WP140",
+      "WP141"
+    ]
+  },
+  {
+    "id": "W48",
+    "name": "Research declarations",
+    "category": "Journal selection and submission",
+    "skill": "write/skills/qr-write-research-declarations/SKILL.md",
+    "prompts": [
+      "WP142",
+      "WP143",
+      "WP144"
+    ]
+  },
+  {
+    "id": "W49",
+    "name": "Availability statements",
+    "category": "Journal selection and submission",
+    "skill": "write/skills/qr-write-availability-statements/SKILL.md",
+    "prompts": [
+      "WP145",
+      "WP146",
+      "WP147"
+    ]
+  },
+  {
+    "id": "W50",
+    "name": "Comment triage",
+    "category": "Reviewer responses and revision",
+    "skill": "write/skills/qr-write-comment-triage/SKILL.md",
+    "prompts": [
+      "WP148",
+      "WP149",
+      "WP150"
+    ]
+  },
+  {
+    "id": "W51",
+    "name": "Point by point replies",
+    "category": "Reviewer responses and revision",
+    "skill": "write/skills/qr-write-point-by-point-replies/SKILL.md",
+    "prompts": [
+      "WP151",
+      "WP152",
+      "WP153"
+    ]
+  },
+  {
+    "id": "W52",
+    "name": "Reasoned disagreement",
+    "category": "Reviewer responses and revision",
+    "skill": "write/skills/qr-write-reasoned-disagreement/SKILL.md",
+    "prompts": [
+      "WP154",
+      "WP155",
+      "WP156"
+    ]
+  },
+  {
+    "id": "W53",
+    "name": "Revision verification",
+    "category": "Reviewer responses and revision",
+    "skill": "write/skills/qr-write-revision-verification/SKILL.md",
+    "prompts": [
+      "WP157",
+      "WP158",
+      "WP159"
+    ]
+  },
+  {
+    "id": "W54",
+    "name": "Resubmission narrative",
+    "category": "Reviewer responses and revision",
+    "skill": "write/skills/qr-write-resubmission-narrative/SKILL.md",
+    "prompts": [
+      "WP160",
+      "WP161",
+      "WP162"
+    ]
+  },
+  {
+    "id": "W55",
+    "name": "Thesis architecture",
+    "category": "Thesis and dissertation writing",
+    "skill": "write/skills/qr-write-thesis-architecture/SKILL.md",
+    "prompts": [
+      "WP163",
+      "WP164",
+      "WP165"
+    ]
+  },
+  {
+    "id": "W56",
+    "name": "Proposal development",
+    "category": "Thesis and dissertation writing",
+    "skill": "write/skills/qr-write-proposal-development/SKILL.md",
+    "prompts": [
+      "WP166",
+      "WP167",
+      "WP168"
+    ]
+  },
+  {
+    "id": "W57",
+    "name": "Literature chapter",
+    "category": "Thesis and dissertation writing",
+    "skill": "write/skills/qr-write-literature-chapter/SKILL.md",
+    "prompts": [
+      "WP169",
+      "WP170",
+      "WP171"
+    ]
+  },
+  {
+    "id": "W58",
+    "name": "Thesis methods chapter",
+    "category": "Thesis and dissertation writing",
+    "skill": "write/skills/qr-write-thesis-methods-chapter/SKILL.md",
+    "prompts": [
+      "WP172",
+      "WP173",
+      "WP174"
+    ]
+  },
+  {
+    "id": "W59",
+    "name": "Integrative discussion",
+    "category": "Thesis and dissertation writing",
+    "skill": "write/skills/qr-write-integrative-discussion/SKILL.md",
+    "prompts": [
+      "WP175",
+      "WP176",
+      "WP177"
+    ]
+  },
+  {
+    "id": "W60",
+    "name": "Defense preparation",
+    "category": "Thesis and dissertation writing",
+    "skill": "write/skills/qr-write-defense-preparation/SKILL.md",
+    "prompts": [
+      "WP178",
+      "WP179",
+      "WP180"
+    ]
+  },
+  {
+    "id": "quillratio",
+    "name": "Verify",
+    "category": "Evidence",
+    "skill": "skills/quillratio/SKILL.md",
+    "prompts": []
+  },
+  {
+    "id": "quillratio-review",
+    "name": "Review",
+    "category": "Evidence",
+    "skill": "skills/quillratio-review/SKILL.md",
+    "prompts": []
+  },
+  {
+    "id": "T01",
+    "name": "Concept ladder",
+    "category": "Concept explanation and learning",
+    "skill": "teach/skills/qr-teach-concept-ladder/SKILL.md",
+    "prompts": [
+      "TP001",
+      "TP002",
+      "TP003"
+    ]
+  },
+  {
+    "id": "T02",
+    "name": "Prerequisite diagnosis",
+    "category": "Concept explanation and learning",
+    "skill": "teach/skills/qr-teach-prerequisite-diagnosis/SKILL.md",
+    "prompts": [
+      "TP004",
+      "TP005",
+      "TP006"
+    ]
+  },
+  {
+    "id": "T03",
+    "name": "Analogies and limits",
+    "category": "Concept explanation and learning",
+    "skill": "teach/skills/qr-teach-analogies-and-limits/SKILL.md",
+    "prompts": [
+      "TP007",
+      "TP008",
+      "TP009"
+    ]
+  },
+  {
+    "id": "T04",
+    "name": "Worked examples",
+    "category": "Concept explanation and learning",
+    "skill": "teach/skills/qr-teach-worked-examples/SKILL.md",
+    "prompts": [
+      "TP010",
+      "TP011",
+      "TP012"
+    ]
+  },
+  {
+    "id": "T05",
+    "name": "Retrieval practice",
+    "category": "Concept explanation and learning",
+    "skill": "teach/skills/qr-teach-retrieval-practice/SKILL.md",
+    "prompts": [
+      "TP013",
+      "TP014",
+      "TP015"
+    ]
+  },
+  {
+    "id": "T06",
+    "name": "Diagnostic dialogue",
+    "category": "Socratic tutoring",
+    "skill": "teach/skills/qr-teach-diagnostic-dialogue/SKILL.md",
+    "prompts": [
+      "TP016",
+      "TP017",
+      "TP018"
+    ]
+  },
+  {
+    "id": "T07",
+    "name": "Graduated hints",
+    "category": "Socratic tutoring",
+    "skill": "teach/skills/qr-teach-graduated-hints/SKILL.md",
+    "prompts": [
+      "TP019",
+      "TP020",
+      "TP021"
+    ]
+  },
+  {
+    "id": "T08",
+    "name": "Misconception repair",
+    "category": "Socratic tutoring",
+    "skill": "teach/skills/qr-teach-misconception-repair/SKILL.md",
+    "prompts": [
+      "TP022",
+      "TP023",
+      "TP024"
+    ]
+  },
+  {
+    "id": "T09",
+    "name": "Learning by teaching",
+    "category": "Socratic tutoring",
+    "skill": "teach/skills/qr-teach-learning-by-teaching/SKILL.md",
+    "prompts": [
+      "TP025",
+      "TP026",
+      "TP027"
+    ]
+  },
+  {
+    "id": "T10",
+    "name": "Reasoning under uncertainty",
+    "category": "Socratic tutoring",
+    "skill": "teach/skills/qr-teach-reasoning-under-uncertainty/SKILL.md",
+    "prompts": [
+      "TP028",
+      "TP029",
+      "TP030"
+    ]
+  },
+  {
+    "id": "T11",
+    "name": "Outcome design",
+    "category": "Course and curriculum development",
+    "skill": "teach/skills/qr-teach-outcome-design/SKILL.md",
+    "prompts": [
+      "TP031",
+      "TP032",
+      "TP033"
+    ]
+  },
+  {
+    "id": "T12",
+    "name": "Constructive alignment",
+    "category": "Course and curriculum development",
+    "skill": "teach/skills/qr-teach-constructive-alignment/SKILL.md",
+    "prompts": [
+      "TP034",
+      "TP035",
+      "TP036"
+    ]
+  },
+  {
+    "id": "T13",
+    "name": "Syllabus sequencing",
+    "category": "Course and curriculum development",
+    "skill": "teach/skills/qr-teach-syllabus-sequencing/SKILL.md",
+    "prompts": [
+      "TP037",
+      "TP038",
+      "TP039"
+    ]
+  },
+  {
+    "id": "T14",
+    "name": "Inclusive course pathways",
+    "category": "Course and curriculum development",
+    "skill": "teach/skills/qr-teach-inclusive-course-pathways/SKILL.md",
+    "prompts": [
+      "TP040",
+      "TP041",
+      "TP042"
+    ]
+  },
+  {
+    "id": "T15",
+    "name": "Course improvement",
+    "category": "Course and curriculum development",
+    "skill": "teach/skills/qr-teach-course-improvement/SKILL.md",
+    "prompts": [
+      "TP043",
+      "TP044",
+      "TP045"
+    ]
+  },
+  {
+    "id": "T16",
+    "name": "Interactive lecture",
+    "category": "Lectures and teaching materials",
+    "skill": "teach/skills/qr-teach-interactive-lecture/SKILL.md",
+    "prompts": [
+      "TP046",
+      "TP047",
+      "TP048"
+    ]
+  },
+  {
+    "id": "T17",
+    "name": "Slide storyboard",
+    "category": "Lectures and teaching materials",
+    "skill": "teach/skills/qr-teach-slide-storyboard/SKILL.md",
+    "prompts": [
+      "TP049",
+      "TP050",
+      "TP051"
+    ]
+  },
+  {
+    "id": "T18",
+    "name": "Case based seminar",
+    "category": "Lectures and teaching materials",
+    "skill": "teach/skills/qr-teach-case-based-seminar/SKILL.md",
+    "prompts": [
+      "TP052",
+      "TP053",
+      "TP054"
+    ]
+  },
+  {
+    "id": "T19",
+    "name": "Practical workshop",
+    "category": "Lectures and teaching materials",
+    "skill": "teach/skills/qr-teach-practical-workshop/SKILL.md",
+    "prompts": [
+      "TP055",
+      "TP056",
+      "TP057"
+    ]
+  },
+  {
+    "id": "T20",
+    "name": "Accessible handouts",
+    "category": "Lectures and teaching materials",
+    "skill": "teach/skills/qr-teach-accessible-handouts/SKILL.md",
+    "prompts": [
+      "TP058",
+      "TP059",
+      "TP060"
+    ]
+  },
+  {
+    "id": "T21",
+    "name": "Assessment blueprint",
+    "category": "Assessments and examinations",
+    "skill": "teach/skills/qr-teach-assessment-blueprint/SKILL.md",
+    "prompts": [
+      "TP061",
+      "TP062",
+      "TP063"
+    ]
+  },
+  {
+    "id": "T22",
+    "name": "Multiple choice design",
+    "category": "Assessments and examinations",
+    "skill": "teach/skills/qr-teach-multiple-choice-design/SKILL.md",
+    "prompts": [
+      "TP064",
+      "TP065",
+      "TP066"
+    ]
+  },
+  {
+    "id": "T23",
+    "name": "Open response assessment",
+    "category": "Assessments and examinations",
+    "skill": "teach/skills/qr-teach-open-response-assessment/SKILL.md",
+    "prompts": [
+      "TP067",
+      "TP068",
+      "TP069"
+    ]
+  },
+  {
+    "id": "T24",
+    "name": "Authentic assessment",
+    "category": "Assessments and examinations",
+    "skill": "teach/skills/qr-teach-authentic-assessment/SKILL.md",
+    "prompts": [
+      "TP070",
+      "TP071",
+      "TP072"
+    ]
+  },
+  {
+    "id": "T25",
+    "name": "Exam quality audit",
+    "category": "Assessments and examinations",
+    "skill": "teach/skills/qr-teach-exam-quality-audit/SKILL.md",
+    "prompts": [
+      "TP073",
+      "TP074",
+      "TP075"
+    ]
+  },
+  {
+    "id": "T26",
+    "name": "Analytic rubric",
+    "category": "Rubrics and constructive feedback",
+    "skill": "teach/skills/qr-teach-analytic-rubric/SKILL.md",
+    "prompts": [
+      "TP076",
+      "TP077",
+      "TP078"
+    ]
+  },
+  {
+    "id": "T27",
+    "name": "Marker calibration",
+    "category": "Rubrics and constructive feedback",
+    "skill": "teach/skills/qr-teach-marker-calibration/SKILL.md",
+    "prompts": [
+      "TP079",
+      "TP080",
+      "TP081"
+    ]
+  },
+  {
+    "id": "T28",
+    "name": "Formative feedback",
+    "category": "Rubrics and constructive feedback",
+    "skill": "teach/skills/qr-teach-formative-feedback/SKILL.md",
+    "prompts": [
+      "TP082",
+      "TP083",
+      "TP084"
+    ]
+  },
+  {
+    "id": "T29",
+    "name": "Peer review workshop",
+    "category": "Rubrics and constructive feedback",
+    "skill": "teach/skills/qr-teach-peer-review-workshop/SKILL.md",
+    "prompts": [
+      "TP085",
+      "TP086",
+      "TP087"
+    ]
+  },
+  {
+    "id": "T30",
+    "name": "Fair feedback audit",
+    "category": "Rubrics and constructive feedback",
+    "skill": "teach/skills/qr-teach-fair-feedback-audit/SKILL.md",
+    "prompts": [
+      "TP088",
+      "TP089",
+      "TP090"
+    ]
+  },
+  {
+    "id": "T31",
+    "name": "Supervision agreement",
+    "category": "Research supervision",
+    "skill": "teach/skills/qr-teach-supervision-agreement/SKILL.md",
+    "prompts": [
+      "TP091",
+      "TP092",
+      "TP093"
+    ]
+  },
+  {
+    "id": "T32",
+    "name": "Research onboarding",
+    "category": "Research supervision",
+    "skill": "teach/skills/qr-teach-research-onboarding/SKILL.md",
+    "prompts": [
+      "TP094",
+      "TP095",
+      "TP096"
+    ]
+  },
+  {
+    "id": "T33",
+    "name": "Research meeting facilitation",
+    "category": "Research supervision",
+    "skill": "teach/skills/qr-teach-research-meeting-facilitation/SKILL.md",
+    "prompts": [
+      "TP097",
+      "TP098",
+      "TP099"
+    ]
+  },
+  {
+    "id": "T34",
+    "name": "Project rescue",
+    "category": "Research supervision",
+    "skill": "teach/skills/qr-teach-project-rescue/SKILL.md",
+    "prompts": [
+      "TP100",
+      "TP101",
+      "TP102"
+    ]
+  },
+  {
+    "id": "T35",
+    "name": "Research independence",
+    "category": "Research supervision",
+    "skill": "teach/skills/qr-teach-research-independence/SKILL.md",
+    "prompts": [
+      "TP103",
+      "TP104",
+      "TP105"
+    ]
+  },
+  {
+    "id": "T36",
+    "name": "Thesis scope clinic",
+    "category": "Thesis and dissertation mentoring",
+    "skill": "teach/skills/qr-teach-thesis-scope-clinic/SKILL.md",
+    "prompts": [
+      "TP106",
+      "TP107",
+      "TP108"
+    ]
+  },
+  {
+    "id": "T37",
+    "name": "Proposal rehearsal",
+    "category": "Thesis and dissertation mentoring",
+    "skill": "teach/skills/qr-teach-proposal-rehearsal/SKILL.md",
+    "prompts": [
+      "TP109",
+      "TP110",
+      "TP111"
+    ]
+  },
+  {
+    "id": "T38",
+    "name": "Chapter coaching",
+    "category": "Thesis and dissertation mentoring",
+    "skill": "teach/skills/qr-teach-chapter-coaching/SKILL.md",
+    "prompts": [
+      "TP112",
+      "TP113",
+      "TP114"
+    ]
+  },
+  {
+    "id": "T39",
+    "name": "Defense simulation",
+    "category": "Thesis and dissertation mentoring",
+    "skill": "teach/skills/qr-teach-defense-simulation/SKILL.md",
+    "prompts": [
+      "TP115",
+      "TP116",
+      "TP117"
+    ]
+  },
+  {
+    "id": "T40",
+    "name": "Thesis completion",
+    "category": "Thesis and dissertation mentoring",
+    "skill": "teach/skills/qr-teach-thesis-completion/SKILL.md",
+    "prompts": [
+      "TP118",
+      "TP119",
+      "TP120"
+    ]
+  },
+  {
+    "id": "T41",
+    "name": "Paper reconstruction",
+    "category": "Journal clubs and critical reading",
+    "skill": "teach/skills/qr-teach-paper-reconstruction/SKILL.md",
+    "prompts": [
+      "TP121",
+      "TP122",
+      "TP123"
+    ]
+  },
+  {
+    "id": "T42",
+    "name": "Methods interrogation",
+    "category": "Journal clubs and critical reading",
+    "skill": "teach/skills/qr-teach-methods-interrogation/SKILL.md",
+    "prompts": [
+      "TP124",
+      "TP125",
+      "TP126"
+    ]
+  },
+  {
+    "id": "T43",
+    "name": "Reading figures",
+    "category": "Journal clubs and critical reading",
+    "skill": "teach/skills/qr-teach-reading-figures/SKILL.md",
+    "prompts": [
+      "TP127",
+      "TP128",
+      "TP129"
+    ]
+  },
+  {
+    "id": "T44",
+    "name": "Evidence debate",
+    "category": "Journal clubs and critical reading",
+    "skill": "teach/skills/qr-teach-evidence-debate/SKILL.md",
+    "prompts": [
+      "TP130",
+      "TP131",
+      "TP132"
+    ]
+  },
+  {
+    "id": "T45",
+    "name": "Replication journal club",
+    "category": "Journal clubs and critical reading",
+    "skill": "teach/skills/qr-teach-replication-journal-club/SKILL.md",
+    "prompts": [
+      "TP133",
+      "TP134",
+      "TP135"
+    ]
+  },
+  {
+    "id": "T46",
+    "name": "AI use boundaries",
+    "category": "Responsible AI and academic integrity",
+    "skill": "teach/skills/qr-teach-ai-use-boundaries/SKILL.md",
+    "prompts": [
+      "TP136",
+      "TP137",
+      "TP138"
+    ]
+  },
+  {
+    "id": "T47",
+    "name": "AI output verification",
+    "category": "Responsible AI and academic integrity",
+    "skill": "teach/skills/qr-teach-ai-output-verification/SKILL.md",
+    "prompts": [
+      "TP139",
+      "TP140",
+      "TP141"
+    ]
+  },
+  {
+    "id": "T48",
+    "name": "Attribution practice",
+    "category": "Responsible AI and academic integrity",
+    "skill": "teach/skills/qr-teach-attribution-practice/SKILL.md",
+    "prompts": [
+      "TP142",
+      "TP143",
+      "TP144"
+    ]
+  },
+  {
+    "id": "T49",
+    "name": "Process based assessment",
+    "category": "Responsible AI and academic integrity",
+    "skill": "teach/skills/qr-teach-process-based-assessment/SKILL.md",
+    "prompts": [
+      "TP145",
+      "TP146",
+      "TP147"
+    ]
+  },
+  {
+    "id": "T50",
+    "name": "AI reflection and disclosure",
+    "category": "Responsible AI and academic integrity",
+    "skill": "teach/skills/qr-teach-ai-reflection-and-disclosure/SKILL.md",
+    "prompts": [
+      "TP148",
+      "TP149",
+      "TP150"
+    ]
+  }
+]

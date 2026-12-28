@@ -1,0 +1,1 @@
+Internal validation in 240 test patients achieved AUROC 0.84.

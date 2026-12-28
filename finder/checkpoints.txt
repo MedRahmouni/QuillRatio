@@ -1,0 +1,36 @@
+medicine|Missed appointments fell from 12% to 8%, a four percentage point decrease. The reminders changed at the same time. Without identifiers we cannot count distinct patients or restrict to first visits.
+nursing-allied-health|Day staff documented 90% and night staff 60% under the original count. Determine whether unsigned notes count and whether they overlap the nine documented cases before revising that rate.
+public-health|North has 80% within reach and South 60%, although South has the higher raw count. Recompute travel times with the footbridge before ranking districts definitively.
+biology-ecology|The lists contain 12 and nine observed species. Effort and time of day differ. An equal-effort sample could change the ranking, and pooled lists do not give visit-level detection rates.
+neuroscience|The reported correlation of 0.32 comes from a search involving 20 regions. Check all regions and the missing motion flags before interpreting it as region-specific evidence.
+nutrition-food-science|52 of 80 respondents is 65%. Fruit sales amount to 0.35 portions per transaction. Neither number establishes the proportion of people who ate fruit.
+mathematics|At n = 41 the polynomial equals 41 × 43. This disproves the universal claim. Removing 41 alone cannot rescue the claim. At 40 the value is 41 × 41.
+statistics|With a missing score x, the mean of A is (18 + x)/4, from 4.5 to 7. B averages 6. The possible mean difference spans −1.5 to 1, so the direction can reverse. The groups tie at x = 6.
+physics|The 60° period exceeds the 5° reading by 0.15 seconds. The 0.01-second separation at the smaller angles is below the stated resolution. Check why the records show hundredths and obtain replicates.
+chemistry|Both references include 510. The measurement range ends before either distinguishing peak. A choice between materials requires evidence beyond the shared region.
+earth-ocean-sciences|An eight-metre shift is smaller than the older map’s quoted uncertainty. The tide and uncertainty conventions are missing. Avoid adding error bounds as though they were independent standard deviations.
+astronomy|The apparent period is close to the observing cadence. Compare observations at other local times before interpreting an astronomical cycle. The third site alone cannot disprove one.
+computer-science-ai|The holdout gives 38 correct predictions out of 50. The 17 percentage point gap cannot be attributed solely to overlap. Institution and split design changed together.
+data-information-science|Known-record recall is 90% for English and 50% for Spanish. These are conditional on the known lists. Differential tuning and different relevance sets limit comparisons. Precision requires false positive counts.
+electrical-engineering|The filter preserves 90% of long events and 40% of short events. Less noise alone cannot justify the filter. Specify tolerable short-event loss and measure delay.
+mechanical-engineering|The model underpredicts displacement by 0.5 mm at 30 N. The first two values informed calibration. Only the third could provide a separate check, subject to its selection history.
+civil-engineering|The changes are 15 and 13 percentage points. Their difference is two points. Check earlier trends and the roadworks before treating that contrast as a bus-lane effect.
+architecture-urban-planning|Occupancy was 90% and 50% at different times. Neither occupancy nor the single access comment measures quietness. Compare equal times and seek acoustic and access evidence.
+psychology|The observed gap is 0.6 scale points. Being welcomed and knowing classmates may measure different constructs. Review translated items before comparing belonging.
+education|Attendees gained 12 points and nonattendees nine among completers. Optional attendance and attrition limit causal claims. The scores do not measure persistence in enrollment.
+sociology-social-work|One account identifies transport and another computer access. Recruiting inside the library excludes people unable to enter. Keep both themes without estimating population prevalence.
+anthropology-archaeology|Exchange and later household use can coexist. The records do not establish original use. Leave restricted testimony out unless its holders authorize use.
+political-science-policy|The increase of 23 occurred after announcement and before implementation. Online meetings began during the same period. An implementation effect cannot explain this earlier change without a separate anticipatory mechanism.
+law|The higher court applied the earlier text to a town hall. Commentary on websites and a lower decision under amended language require separate authority and date checks.
+history|The minutes support postponement on June 3 only. The second paper repeats the first, which cites one undated account. Seek a dated record of the vote before reporting later approval.
+philosophy-religion|The conclusion needs a premise connecting equal public rules to fair opportunity. Unequal starting resources could challenge that premise even if the stated facts hold.
+literature-languages|“They” identifies the source of a reported judgment, without identifying the author’s own view. “I” describes waiting. The translation changes the evaluative force and needs separate attribution.
+linguistics|The rates are 30 and 12 per 10,000 tokens. Removing the frequent speaker leaves ten spoken occurrences, but the revised rate needs that speaker’s token count.
+media-communication|The headlines frame the action through preservation and lost housing. The five copies add distribution, not five independent editorial judgments. Audience effects remain unknown.
+arts-music-design|The comments locate different experiences within the same space. Neither invalidates the artist’s stated intent. Two responses cannot establish typical reception.
+economics|Both fare and price index rose 5%. At base prices the fare is unchanged. The service reduction and missing comparison prevent an estimate of price responsiveness.
+business-management|90% at three months and 80% at six months use different windows and transfer rules. Seek the same follow-up and departure definition for both cohorts.
+finance-accounting|Reported operating margins are 30% and 25%. Removing A’s stated one-time cost alone raises its margin to 40%, but the excluded restructuring expense in B still requires reconciliation.
+environment-climate|The observed difference is 8°C across different months and land uses. Retrieve matched dates and masks before attributing a temperature contrast to tree cover.
+agriculture-veterinary-science|The records describe two farms and six plots. Crop and rainfall differ together. Weighting farms equally gives 3.5 tonnes per hectare. Weighting plots equally gives 23/6, about 3.83. Neither estimates an isolated rainfall effect.
+interdisciplinary-research|Median travel time fell seven minutes among app users. A faster median can coexist with a new access barrier. Seek evidence about trips missing from the app before a citywide recommendation.

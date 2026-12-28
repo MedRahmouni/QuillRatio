@@ -1,0 +1,3158 @@
+{
+  "scope": "Internal synthetic two-sided t reports. Unsupported inputs count as no alert.",
+  "positive": 60,
+  "negative": 60,
+  "families": 20,
+  "totals": [
+    {
+      "name": "Verify 0.6",
+      "detected": 16,
+      "falseAlarms": 0
+    },
+    {
+      "name": "Verify 0.7",
+      "detected": 60,
+      "falseAlarms": 0
+    },
+    {
+      "name": "Manuscript Guard 0.2.568",
+      "detected": 48,
+      "falseAlarms": 0
+    },
+    {
+      "name": "Python statcheck 0.0.7 (Error)",
+      "detected": 44,
+      "falseAlarms": 11
+    }
+  ],
+  "editing": {
+    "scope": "Fresh synthetic pairs, retained rules",
+    "positive": 12,
+    "negative": 12,
+    "detected": 8,
+    "falseAlarms": 11
+  },
+  "source": "holdout.csv",
+  "cases": [
+    {
+      "split": "development",
+      "family": 0,
+      "op": "=",
+      "bad": 0,
+      "text": "The primary comparison gave t(14) = 0.81, p = 0.431.",
+      "flags": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "split": "development",
+      "family": 0,
+      "op": "=",
+      "bad": 1,
+      "text": "The primary comparison gave t(14) = 0.81, p = 0.734.",
+      "flags": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "split": "development",
+      "family": 0,
+      "op": "<",
+      "bad": 0,
+      "text": "The primary comparison gave t(14) = 0.81, p < 0.604.",
+      "flags": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "split": "development",
+      "family": 0,
+      "op": "<",
+      "bad": 1,
+      "text": "The primary comparison gave t(14) = 0.81, p < 0.151.",
+      "flags": [
+        0,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "split": "development",
+      "family": 0,
+      "op": ">",
+      "bad": 0,
+      "text": "The primary comparison gave t(14) = 0.81, p > 0.259.",
+      "flags": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "split": "development",
+      "family": 0,
+      "op": ">",
+      "bad": 1,
+      "text": "The primary comparison gave t(14) = 0.81, p > 0.734.",
+      "flags": [
+        0,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "split": "development",
+      "family": 1,
+      "op": "=",
+      "bad": 0,
+      "text": "The primary comparison gave t (15) = 1.25, p = 0.230.",
+      "flags": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "split": "development",
+      "family": 1,
+      "op": "=",
+      "bad": 1,
+      "text": "The primary comparison gave t (15) = 1.25, p = 0.392.",
+      "flags": [
+        0,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "split": "development",
+      "family": 1,
+      "op": "<",
+      "bad": 0,
+      "text": "The primary comparison gave t (15) = 1.25, p < 0.323.",
+      "flags": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "split": "development",
+      "family": 1,
+      "op": "<",
+      "bad": 1,
+      "text": "The primary comparison gave t (15) = 1.25, p < 0.081.",
+      "flags": [
+        0,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "split": "development",
+      "family": 1,
+      "op": ">",
+      "bad": 0,
+      "text": "The primary comparison gave t (15) = 1.25, p > 0.138.",
+      "flags": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "split": "development",
+      "family": 1,
+      "op": ">",
+      "bad": 1,
+      "text": "The primary comparison gave t (15) = 1.25, p > 0.392.",
+      "flags": [
+        0,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "split": "development",
+      "family": 2,
+      "op": "=",
+      "bad": 0,
+      "text": "The primary comparison gave T(16) = -2.38, p = 0.030.",
+      "flags": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "split": "development",
+      "family": 2,
+      "op": "=",
+      "bad": 1,
+      "text": "The primary comparison gave T(16) = -2.38, p = 0.051.",
+      "flags": [
+        1,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "split": "development",
+      "family": 2,
+      "op": "<",
+      "bad": 0,
+      "text": "The primary comparison gave T(16) = -2.38, p < 0.042.",
+      "flags": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "split": "development",
+      "family": 2,
+      "op": "<",
+      "bad": 1,
+      "text": "The primary comparison gave T(16) = -2.38, p < 0.011.",
+      "flags": [
+        0,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "split": "development",
+      "family": 2,
+      "op": ">",
+      "bad": 0,
+      "text": "The primary comparison gave T(16) = -2.38, p > 0.018.",
+      "flags": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "split": "development",
+      "family": 2,
+      "op": ">",
+      "bad": 1,
+      "text": "The primary comparison gave T(16) = -2.38, p > 0.051.",
+      "flags": [
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "split": "development",
+      "family": 3,
+      "op": "=",
+      "bad": 0,
+      "text": "The primary comparison gave t(17) = 2.69; p = 0.015.",
+      "flags": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "split": "development",
+      "family": 3,
+      "op": "=",
+      "bad": 1,
+      "text": "The primary comparison gave t(17) = 2.69; p = 0.026.",
+      "flags": [
+        1,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "split": "development",
+      "family": 3,
+      "op": "<",
+      "bad": 0,
+      "text": "The primary comparison gave t(17) = 2.69; p < 0.022.",
+      "flags": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "split": "development",
+      "family": 3,
+      "op": "<",
+      "bad": 1,
+      "text": "The primary comparison gave t(17) = 2.69; p < 0.005.",
+      "flags": [
+        0,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "split": "development",
+      "family": 3,
+      "op": ">",
+      "bad": 0,
+      "text": "The primary comparison gave t(17) = 2.69; p > 0.009.",
+      "flags": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "split": "development",
+      "family": 3,
+      "op": ">",
+      "bad": 1,
+      "text": "The primary comparison gave t(17) = 2.69; p > 0.026.",
+      "flags": [
+        0,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "split": "development",
+      "family": 4,
+      "op": "=",
+      "bad": 0,
+      "text": "The primary comparison gave t(18) = 1.60, p = 0.127.",
+      "flags": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "split": "development",
+      "family": 4,
+      "op": "=",
+      "bad": 1,
+      "text": "The primary comparison gave t(18) = 1.60, p = 0.216.",
+      "flags": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "split": "development",
+      "family": 4,
+      "op": "<",
+      "bad": 0,
+      "text": "The primary comparison gave t(18) = 1.60, p < 0.178.",
+      "flags": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "split": "development",
+      "family": 4,
+      "op": "<",
+      "bad": 1,
+      "text": "The primary comparison gave t(18) = 1.60, p < 0.044.",
+      "flags": [
+        0,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "split": "development",
+      "family": 4,
+      "op": ">",
+      "bad": 0,
+      "text": "The primary comparison gave t(18) = 1.60, p > 0.076.",
+      "flags": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "split": "development",
+      "family": 4,
+      "op": ">",
+      "bad": 1,
+      "text": "The primary comparison gave t(18) = 1.60, p > 0.216.",
+      "flags": [
+        0,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "split": "development",
+      "family": 5,
+      "op": "=",
+      "bad": 0,
+      "text": "The primary comparison gave t(19) = 0.83, p = 0.417.",
+      "flags": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "split": "development",
+      "family": 5,
+      "op": "=",
+      "bad": 1,
+      "text": "The primary comparison gave t(19) = 0.83, p = 0.709.",
+      "flags": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "split": "development",
+      "family": 5,
+      "op": "<",
+      "bad": 0,
+      "text": "The primary comparison gave t(19) = 0.83, p < 0.584.",
+      "flags": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "split": "development",
+      "family": 5,
+      "op": "<",
+      "bad": 1,
+      "text": "The primary comparison gave t(19) = 0.83, p < 0.146.",
+      "flags": [
+        0,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "split": "development",
+      "family": 5,
+      "op": ">",
+      "bad": 0,
+      "text": "The primary comparison gave t(19) = 0.83, p > 0.250.",
+      "flags": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "split": "development",
+      "family": 5,
+      "op": ">",
+      "bad": 1,
+      "text": "The primary comparison gave t(19) = 0.83, p > 0.709.",
+      "flags": [
+        0,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "split": "development",
+      "family": 6,
+      "op": "=",
+      "bad": 0,
+      "text": "The primary comparison gave t (20) = -1.27, p = 0.219.",
+      "flags": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "split": "development",
+      "family": 6,
+      "op": "=",
+      "bad": 1,
+      "text": "The primary comparison gave t (20) = -1.27, p = 0.372.",
+      "flags": [
+        0,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "split": "development",
+      "family": 6,
+      "op": "<",
+      "bad": 0,
+      "text": "The primary comparison gave t (20) = -1.27, p < 0.306.",
+      "flags": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "split": "development",
+      "family": 6,
+      "op": "<",
+      "bad": 1,
+      "text": "The primary comparison gave t (20) = -1.27, p < 0.077.",
+      "flags": [
+        0,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "split": "development",
+      "family": 6,
+      "op": ">",
+      "bad": 0,
+      "text": "The primary comparison gave t (20) = -1.27, p > 0.131.",
+      "flags": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "split": "development",
+      "family": 6,
+      "op": ">",
+      "bad": 1,
+      "text": "The primary comparison gave t (20) = -1.27, p > 0.372.",
+      "flags": [
+        0,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "split": "development",
+      "family": 7,
+      "op": "=",
+      "bad": 0,
+      "text": "The primary comparison gave T(21) = 2.39, p = 0.026.",
+      "flags": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "split": "development",
+      "family": 7,
+      "op": "=",
+      "bad": 1,
+      "text": "The primary comparison gave T(21) = 2.39, p = 0.045.",
+      "flags": [
+        1,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "split": "development",
+      "family": 7,
+      "op": "<",
+      "bad": 0,
+      "text": "The primary comparison gave T(21) = 2.39, p < 0.037.",
+      "flags": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "split": "development",
+      "family": 7,
+      "op": "<",
+      "bad": 1,
+      "text": "The primary comparison gave T(21) = 2.39, p < 0.009.",
+      "flags": [
+        0,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "split": "development",
+      "family": 7,
+      "op": ">",
+      "bad": 0,
+      "text": "The primary comparison gave T(21) = 2.39, p > 0.016.",
+      "flags": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "split": "development",
+      "family": 7,
+      "op": ">",
+      "bad": 1,
+      "text": "The primary comparison gave T(21) = 2.39, p > 0.045.",
+      "flags": [
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "split": "development",
+      "family": 8,
+      "op": "=",
+      "bad": 0,
+      "text": "The primary comparison gave t(22) = 2.70; p = 0.013.",
+      "flags": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "split": "development",
+      "family": 8,
+      "op": "=",
+      "bad": 1,
+      "text": "The primary comparison gave t(22) = 2.70; p = 0.022.",
+      "flags": [
+        1,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "split": "development",
+      "family": 8,
+      "op": "<",
+      "bad": 0,
+      "text": "The primary comparison gave t(22) = 2.70; p < 0.018.",
+      "flags": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "split": "development",
+      "family": 8,
+      "op": "<",
+      "bad": 1,
+      "text": "The primary comparison gave t(22) = 2.70; p < 0.005.",
+      "flags": [
+        0,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "split": "development",
+      "family": 8,
+      "op": ">",
+      "bad": 0,
+      "text": "The primary comparison gave t(22) = 2.70; p > 0.008.",
+      "flags": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "split": "development",
+      "family": 8,
+      "op": ">",
+      "bad": 1,
+      "text": "The primary comparison gave t(22) = 2.70; p > 0.022.",
+      "flags": [
+        0,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "split": "development",
+      "family": 9,
+      "op": "=",
+      "bad": 0,
+      "text": "The primary comparison gave t(23) = 1.62, p = 0.119.",
+      "flags": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "split": "development",
+      "family": 9,
+      "op": "=",
+      "bad": 1,
+      "text": "The primary comparison gave t(23) = 1.62, p = 0.202.",
+      "flags": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "split": "development",
+      "family": 9,
+      "op": "<",
+      "bad": 0,
+      "text": "The primary comparison gave t(23) = 1.62, p < 0.166.",
+      "flags": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "split": "development",
+      "family": 9,
+      "op": "<",
+      "bad": 1,
+      "text": "The primary comparison gave t(23) = 1.62, p < 0.042.",
+      "flags": [
+        0,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "split": "development",
+      "family": 9,
+      "op": ">",
+      "bad": 0,
+      "text": "The primary comparison gave t(23) = 1.62, p > 0.071.",
+      "flags": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "split": "development",
+      "family": 9,
+      "op": ">",
+      "bad": 1,
+      "text": "The primary comparison gave t(23) = 1.62, p > 0.202.",
+      "flags": [
+        0,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "split": "development",
+      "family": 10,
+      "op": "=",
+      "bad": 0,
+      "text": "The primary comparison gave t(24) = -0.84, p = 0.409.",
+      "flags": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "split": "development",
+      "family": 10,
+      "op": "=",
+      "bad": 1,
+      "text": "The primary comparison gave t(24) = -0.84, p = 0.696.",
+      "flags": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "split": "development",
+      "family": 10,
+      "op": "<",
+      "bad": 0,
+      "text": "The primary comparison gave t(24) = -0.84, p < 0.573.",
+      "flags": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "split": "development",
+      "family": 10,
+      "op": "<",
+      "bad": 1,
+      "text": "The primary comparison gave t(24) = -0.84, p < 0.143.",
+      "flags": [
+        0,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "split": "development",
+      "family": 10,
+      "op": ">",
+      "bad": 0,
+      "text": "The primary comparison gave t(24) = -0.84, p > 0.246.",
+      "flags": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "split": "development",
+      "family": 10,
+      "op": ">",
+      "bad": 1,
+      "text": "The primary comparison gave t(24) = -0.84, p > 0.696.",
+      "flags": [
+        0,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "split": "development",
+      "family": 11,
+      "op": "=",
+      "bad": 0,
+      "text": "The primary comparison gave t (25) = 1.28, p = 0.212.",
+      "flags": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "split": "development",
+      "family": 11,
+      "op": "=",
+      "bad": 1,
+      "text": "The primary comparison gave t (25) = 1.28, p = 0.361.",
+      "flags": [
+        0,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "split": "development",
+      "family": 11,
+      "op": "<",
+      "bad": 0,
+      "text": "The primary comparison gave t (25) = 1.28, p < 0.297.",
+      "flags": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "split": "development",
+      "family": 11,
+      "op": "<",
+      "bad": 1,
+      "text": "The primary comparison gave t (25) = 1.28, p < 0.074.",
+      "flags": [
+        0,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "split": "development",
+      "family": 11,
+      "op": ">",
+      "bad": 0,
+      "text": "The primary comparison gave t (25) = 1.28, p > 0.127.",
+      "flags": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "split": "development",
+      "family": 11,
+      "op": ">",
+      "bad": 1,
+      "text": "The primary comparison gave t (25) = 1.28, p > 0.361.",
+      "flags": [
+        0,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "split": "development",
+      "family": 12,
+      "op": "=",
+      "bad": 0,
+      "text": "The primary comparison gave T(26) = 2.41, p = 0.023.",
+      "flags": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "split": "development",
+      "family": 12,
+      "op": "=",
+      "bad": 1,
+      "text": "The primary comparison gave T(26) = 2.41, p = 0.040.",
+      "flags": [
+        1,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "split": "development",
+      "family": 12,
+      "op": "<",
+      "bad": 0,
+      "text": "The primary comparison gave T(26) = 2.41, p < 0.033.",
+      "flags": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "split": "development",
+      "family": 12,
+      "op": "<",
+      "bad": 1,
+      "text": "The primary comparison gave T(26) = 2.41, p < 0.008.",
+      "flags": [
+        0,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "split": "development",
+      "family": 12,
+      "op": ">",
+      "bad": 0,
+      "text": "The primary comparison gave T(26) = 2.41, p > 0.014.",
+      "flags": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "split": "development",
+      "family": 12,
+      "op": ">",
+      "bad": 1,
+      "text": "The primary comparison gave T(26) = 2.41, p > 0.040.",
+      "flags": [
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "split": "development",
+      "family": 13,
+      "op": "=",
+      "bad": 0,
+      "text": "The primary comparison gave t(27) = 2.72; p = 0.011.",
+      "flags": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "split": "development",
+      "family": 13,
+      "op": "=",
+      "bad": 1,
+      "text": "The primary comparison gave t(27) = 2.72; p = 0.019.",
+      "flags": [
+        1,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "split": "development",
+      "family": 13,
+      "op": "<",
+      "bad": 0,
+      "text": "The primary comparison gave t(27) = 2.72; p < 0.016.",
+      "flags": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "split": "development",
+      "family": 13,
+      "op": "<",
+      "bad": 1,
+      "text": "The primary comparison gave t(27) = 2.72; p < 0.004.",
+      "flags": [
+        0,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "split": "development",
+      "family": 13,
+      "op": ">",
+      "bad": 0,
+      "text": "The primary comparison gave t(27) = 2.72; p > 0.007.",
+      "flags": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "split": "development",
+      "family": 13,
+      "op": ">",
+      "bad": 1,
+      "text": "The primary comparison gave t(27) = 2.72; p > 0.019.",
+      "flags": [
+        0,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "split": "development",
+      "family": 14,
+      "op": "=",
+      "bad": 0,
+      "text": "The primary comparison gave t(28) = -1.63, p = 0.114.",
+      "flags": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "split": "development",
+      "family": 14,
+      "op": "=",
+      "bad": 1,
+      "text": "The primary comparison gave t(28) = -1.63, p = 0.194.",
+      "flags": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "split": "development",
+      "family": 14,
+      "op": "<",
+      "bad": 0,
+      "text": "The primary comparison gave t(28) = -1.63, p < 0.160.",
+      "flags": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "split": "development",
+      "family": 14,
+      "op": "<",
+      "bad": 1,
+      "text": "The primary comparison gave t(28) = -1.63, p < 0.040.",
+      "flags": [
+        0,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "split": "development",
+      "family": 14,
+      "op": ">",
+      "bad": 0,
+      "text": "The primary comparison gave t(28) = -1.63, p > 0.069.",
+      "flags": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "split": "development",
+      "family": 14,
+      "op": ">",
+      "bad": 1,
+      "text": "The primary comparison gave t(28) = -1.63, p > 0.194.",
+      "flags": [
+        0,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "split": "development",
+      "family": 15,
+      "op": "=",
+      "bad": 0,
+      "text": "The primary comparison gave t(29) = 0.86, p = 0.397.",
+      "flags": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "split": "development",
+      "family": 15,
+      "op": "=",
+      "bad": 1,
+      "text": "The primary comparison gave t(29) = 0.86, p = 0.675.",
+      "flags": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "split": "development",
+      "family": 15,
+      "op": "<",
+      "bad": 0,
+      "text": "The primary comparison gave t(29) = 0.86, p < 0.556.",
+      "flags": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "split": "development",
+      "family": 15,
+      "op": "<",
+      "bad": 1,
+      "text": "The primary comparison gave t(29) = 0.86, p < 0.139.",
+      "flags": [
+        0,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "split": "development",
+      "family": 15,
+      "op": ">",
+      "bad": 0,
+      "text": "The primary comparison gave t(29) = 0.86, p > 0.238.",
+      "flags": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "split": "development",
+      "family": 15,
+      "op": ">",
+      "bad": 1,
+      "text": "The primary comparison gave t(29) = 0.86, p > 0.675.",
+      "flags": [
+        0,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "split": "development",
+      "family": 16,
+      "op": "=",
+      "bad": 0,
+      "text": "The primary comparison gave t (30) = 1.30, p = 0.204.",
+      "flags": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "split": "development",
+      "family": 16,
+      "op": "=",
+      "bad": 1,
+      "text": "The primary comparison gave t (30) = 1.30, p = 0.346.",
+      "flags": [
+        0,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "split": "development",
+      "family": 16,
+      "op": "<",
+      "bad": 0,
+      "text": "The primary comparison gave t (30) = 1.30, p < 0.285.",
+      "flags": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "split": "development",
+      "family": 16,
+      "op": "<",
+      "bad": 1,
+      "text": "The primary comparison gave t (30) = 1.30, p < 0.071.",
+      "flags": [
+        0,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "split": "development",
+      "family": 16,
+      "op": ">",
+      "bad": 0,
+      "text": "The primary comparison gave t (30) = 1.30, p > 0.122.",
+      "flags": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "split": "development",
+      "family": 16,
+      "op": ">",
+      "bad": 1,
+      "text": "The primary comparison gave t (30) = 1.30, p > 0.346.",
+      "flags": [
+        0,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "split": "development",
+      "family": 17,
+      "op": "=",
+      "bad": 0,
+      "text": "The primary comparison gave T(31) = 2.42, p = 0.022.",
+      "flags": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "split": "development",
+      "family": 17,
+      "op": "=",
+      "bad": 1,
+      "text": "The primary comparison gave T(31) = 2.42, p = 0.037.",
+      "flags": [
+        1,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "split": "development",
+      "family": 17,
+      "op": "<",
+      "bad": 0,
+      "text": "The primary comparison gave T(31) = 2.42, p < 0.030.",
+      "flags": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "split": "development",
+      "family": 17,
+      "op": "<",
+      "bad": 1,
+      "text": "The primary comparison gave T(31) = 2.42, p < 0.008.",
+      "flags": [
+        0,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "split": "development",
+      "family": 17,
+      "op": ">",
+      "bad": 0,
+      "text": "The primary comparison gave T(31) = 2.42, p > 0.013.",
+      "flags": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "split": "development",
+      "family": 17,
+      "op": ">",
+      "bad": 1,
+      "text": "The primary comparison gave T(31) = 2.42, p > 0.037.",
+      "flags": [
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "split": "development",
+      "family": 18,
+      "op": "=",
+      "bad": 0,
+      "text": "The primary comparison gave t(32) = -2.73; p = 0.010.",
+      "flags": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "split": "development",
+      "family": 18,
+      "op": "=",
+      "bad": 1,
+      "text": "The primary comparison gave t(32) = -2.73; p = 0.017.",
+      "flags": [
+        1,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "split": "development",
+      "family": 18,
+      "op": "<",
+      "bad": 0,
+      "text": "The primary comparison gave t(32) = -2.73; p < 0.014.",
+      "flags": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "split": "development",
+      "family": 18,
+      "op": "<",
+      "bad": 1,
+      "text": "The primary comparison gave t(32) = -2.73; p < 0.004.",
+      "flags": [
+        0,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "split": "development",
+      "family": 18,
+      "op": ">",
+      "bad": 0,
+      "text": "The primary comparison gave t(32) = -2.73; p > 0.006.",
+      "flags": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "split": "development",
+      "family": 18,
+      "op": ">",
+      "bad": 1,
+      "text": "The primary comparison gave t(32) = -2.73; p > 0.017.",
+      "flags": [
+        0,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "split": "development",
+      "family": 19,
+      "op": "=",
+      "bad": 0,
+      "text": "The primary comparison gave t(33) = 1.65, p = 0.108.",
+      "flags": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "split": "development",
+      "family": 19,
+      "op": "=",
+      "bad": 1,
+      "text": "The primary comparison gave t(33) = 1.65, p = 0.184.",
+      "flags": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "split": "development",
+      "family": 19,
+      "op": "<",
+      "bad": 0,
+      "text": "The primary comparison gave t(33) = 1.65, p < 0.152.",
+      "flags": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "split": "development",
+      "family": 19,
+      "op": "<",
+      "bad": 1,
+      "text": "The primary comparison gave t(33) = 1.65, p < 0.038.",
+      "flags": [
+        0,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "split": "development",
+      "family": 19,
+      "op": ">",
+      "bad": 0,
+      "text": "The primary comparison gave t(33) = 1.65, p > 0.065.",
+      "flags": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "split": "development",
+      "family": 19,
+      "op": ">",
+      "bad": 1,
+      "text": "The primary comparison gave t(33) = 1.65, p > 0.184.",
+      "flags": [
+        0,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "split": "holdout",
+      "family": 20,
+      "op": "=",
+      "bad": 0,
+      "text": "The primary comparison gave t(34) = 0.87, p = 0.390.",
+      "flags": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "split": "holdout",
+      "family": 20,
+      "op": "=",
+      "bad": 1,
+      "text": "The primary comparison gave t(34) = 0.87, p = 0.664.",
+      "flags": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "split": "holdout",
+      "family": 20,
+      "op": "<",
+      "bad": 0,
+      "text": "The primary comparison gave t(34) = 0.87, p < 0.547.",
+      "flags": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "split": "holdout",
+      "family": 20,
+      "op": "<",
+      "bad": 1,
+      "text": "The primary comparison gave t(34) = 0.87, p < 0.137.",
+      "flags": [
+        0,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "split": "holdout",
+      "family": 20,
+      "op": ">",
+      "bad": 0,
+      "text": "The primary comparison gave t(34) = 0.87, p > 0.234.",
+      "flags": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "split": "holdout",
+      "family": 20,
+      "op": ">",
+      "bad": 1,
+      "text": "The primary comparison gave t(34) = 0.87, p > 0.664.",
+      "flags": [
+        0,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "split": "holdout",
+      "family": 21,
+      "op": "=",
+      "bad": 0,
+      "text": "The primary comparison gave t (35) = 1.31, p = 0.199.",
+      "flags": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "split": "holdout",
+      "family": 21,
+      "op": "=",
+      "bad": 1,
+      "text": "The primary comparison gave t (35) = 1.31, p = 0.338.",
+      "flags": [
+        0,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "split": "holdout",
+      "family": 21,
+      "op": "<",
+      "bad": 0,
+      "text": "The primary comparison gave t (35) = 1.31, p < 0.278.",
+      "flags": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "split": "holdout",
+      "family": 21,
+      "op": "<",
+      "bad": 1,
+      "text": "The primary comparison gave t (35) = 1.31, p < 0.070.",
+      "flags": [
+        0,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "split": "holdout",
+      "family": 21,
+      "op": ">",
+      "bad": 0,
+      "text": "The primary comparison gave t (35) = 1.31, p > 0.119.",
+      "flags": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "split": "holdout",
+      "family": 21,
+      "op": ">",
+      "bad": 1,
+      "text": "The primary comparison gave t (35) = 1.31, p > 0.338.",
+      "flags": [
+        0,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "split": "holdout",
+      "family": 22,
+      "op": "=",
+      "bad": 0,
+      "text": "The primary comparison gave T(36) = -2.44, p = 0.020.",
+      "flags": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "split": "holdout",
+      "family": 22,
+      "op": "=",
+      "bad": 1,
+      "text": "The primary comparison gave T(36) = -2.44, p = 0.034.",
+      "flags": [
+        1,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "split": "holdout",
+      "family": 22,
+      "op": "<",
+      "bad": 0,
+      "text": "The primary comparison gave T(36) = -2.44, p < 0.028.",
+      "flags": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "split": "holdout",
+      "family": 22,
+      "op": "<",
+      "bad": 1,
+      "text": "The primary comparison gave T(36) = -2.44, p < 0.007.",
+      "flags": [
+        0,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "split": "holdout",
+      "family": 22,
+      "op": ">",
+      "bad": 0,
+      "text": "The primary comparison gave T(36) = -2.44, p > 0.012.",
+      "flags": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "split": "holdout",
+      "family": 22,
+      "op": ">",
+      "bad": 1,
+      "text": "The primary comparison gave T(36) = -2.44, p > 0.034.",
+      "flags": [
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "split": "holdout",
+      "family": 23,
+      "op": "=",
+      "bad": 0,
+      "text": "The primary comparison gave t(37) = 2.75; p = 0.009.",
+      "flags": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "split": "holdout",
+      "family": 23,
+      "op": "=",
+      "bad": 1,
+      "text": "The primary comparison gave t(37) = 2.75; p = 0.016.",
+      "flags": [
+        1,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "split": "holdout",
+      "family": 23,
+      "op": "<",
+      "bad": 0,
+      "text": "The primary comparison gave t(37) = 2.75; p < 0.013.",
+      "flags": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "split": "holdout",
+      "family": 23,
+      "op": "<",
+      "bad": 1,
+      "text": "The primary comparison gave t(37) = 2.75; p < 0.003.",
+      "flags": [
+        0,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "split": "holdout",
+      "family": 23,
+      "op": ">",
+      "bad": 0,
+      "text": "The primary comparison gave t(37) = 2.75; p > 0.005.",
+      "flags": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "split": "holdout",
+      "family": 23,
+      "op": ">",
+      "bad": 1,
+      "text": "The primary comparison gave t(37) = 2.75; p > 0.016.",
+      "flags": [
+        0,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "split": "holdout",
+      "family": 24,
+      "op": "=",
+      "bad": 0,
+      "text": "The primary comparison gave t(38) = 1.66, p = 0.105.",
+      "flags": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "split": "holdout",
+      "family": 24,
+      "op": "=",
+      "bad": 1,
+      "text": "The primary comparison gave t(38) = 1.66, p = 0.179.",
+      "flags": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "split": "holdout",
+      "family": 24,
+      "op": "<",
+      "bad": 0,
+      "text": "The primary comparison gave t(38) = 1.66, p < 0.147.",
+      "flags": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "split": "holdout",
+      "family": 24,
+      "op": "<",
+      "bad": 1,
+      "text": "The primary comparison gave t(38) = 1.66, p < 0.037.",
+      "flags": [
+        0,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "split": "holdout",
+      "family": 24,
+      "op": ">",
+      "bad": 0,
+      "text": "The primary comparison gave t(38) = 1.66, p > 0.063.",
+      "flags": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "split": "holdout",
+      "family": 24,
+      "op": ">",
+      "bad": 1,
+      "text": "The primary comparison gave t(38) = 1.66, p > 0.179.",
+      "flags": [
+        0,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "split": "holdout",
+      "family": 25,
+      "op": "=",
+      "bad": 0,
+      "text": "The primary comparison gave t(39) = 0.89, p = 0.379.",
+      "flags": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "split": "holdout",
+      "family": 25,
+      "op": "=",
+      "bad": 1,
+      "text": "The primary comparison gave t(39) = 0.89, p = 0.644.",
+      "flags": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "split": "holdout",
+      "family": 25,
+      "op": "<",
+      "bad": 0,
+      "text": "The primary comparison gave t(39) = 0.89, p < 0.530.",
+      "flags": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "split": "holdout",
+      "family": 25,
+      "op": "<",
+      "bad": 1,
+      "text": "The primary comparison gave t(39) = 0.89, p < 0.133.",
+      "flags": [
+        0,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "split": "holdout",
+      "family": 25,
+      "op": ">",
+      "bad": 0,
+      "text": "The primary comparison gave t(39) = 0.89, p > 0.227.",
+      "flags": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "split": "holdout",
+      "family": 25,
+      "op": ">",
+      "bad": 1,
+      "text": "The primary comparison gave t(39) = 0.89, p > 0.644.",
+      "flags": [
+        0,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "split": "holdout",
+      "family": 26,
+      "op": "=",
+      "bad": 0,
+      "text": "The primary comparison gave t (40) = -1.33, p = 0.191.",
+      "flags": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "split": "holdout",
+      "family": 26,
+      "op": "=",
+      "bad": 1,
+      "text": "The primary comparison gave t (40) = -1.33, p = 0.325.",
+      "flags": [
+        0,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "split": "holdout",
+      "family": 26,
+      "op": "<",
+      "bad": 0,
+      "text": "The primary comparison gave t (40) = -1.33, p < 0.267.",
+      "flags": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "split": "holdout",
+      "family": 26,
+      "op": "<",
+      "bad": 1,
+      "text": "The primary comparison gave t (40) = -1.33, p < 0.067.",
+      "flags": [
+        0,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "split": "holdout",
+      "family": 26,
+      "op": ">",
+      "bad": 0,
+      "text": "The primary comparison gave t (40) = -1.33, p > 0.115.",
+      "flags": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "split": "holdout",
+      "family": 26,
+      "op": ">",
+      "bad": 1,
+      "text": "The primary comparison gave t (40) = -1.33, p > 0.325.",
+      "flags": [
+        0,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "split": "holdout",
+      "family": 27,
+      "op": "=",
+      "bad": 0,
+      "text": "The primary comparison gave T(41) = 2.45, p = 0.019.",
+      "flags": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "split": "holdout",
+      "family": 27,
+      "op": "=",
+      "bad": 1,
+      "text": "The primary comparison gave T(41) = 2.45, p = 0.032.",
+      "flags": [
+        1,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "split": "holdout",
+      "family": 27,
+      "op": "<",
+      "bad": 0,
+      "text": "The primary comparison gave T(41) = 2.45, p < 0.026.",
+      "flags": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "split": "holdout",
+      "family": 27,
+      "op": "<",
+      "bad": 1,
+      "text": "The primary comparison gave T(41) = 2.45, p < 0.007.",
+      "flags": [
+        0,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "split": "holdout",
+      "family": 27,
+      "op": ">",
+      "bad": 0,
+      "text": "The primary comparison gave T(41) = 2.45, p > 0.011.",
+      "flags": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "split": "holdout",
+      "family": 27,
+      "op": ">",
+      "bad": 1,
+      "text": "The primary comparison gave T(41) = 2.45, p > 0.032.",
+      "flags": [
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "split": "holdout",
+      "family": 28,
+      "op": "=",
+      "bad": 0,
+      "text": "The primary comparison gave t(42) = 2.76; p = 0.009.",
+      "flags": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "split": "holdout",
+      "family": 28,
+      "op": "=",
+      "bad": 1,
+      "text": "The primary comparison gave t(42) = 2.76; p = 0.015.",
+      "flags": [
+        1,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "split": "holdout",
+      "family": 28,
+      "op": "<",
+      "bad": 0,
+      "text": "The primary comparison gave t(42) = 2.76; p < 0.012.",
+      "flags": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "split": "holdout",
+      "family": 28,
+      "op": "<",
+      "bad": 1,
+      "text": "The primary comparison gave t(42) = 2.76; p < 0.003.",
+      "flags": [
+        0,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "split": "holdout",
+      "family": 28,
+      "op": ">",
+      "bad": 0,
+      "text": "The primary comparison gave t(42) = 2.76; p > 0.005.",
+      "flags": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "split": "holdout",
+      "family": 28,
+      "op": ">",
+      "bad": 1,
+      "text": "The primary comparison gave t(42) = 2.76; p > 0.015.",
+      "flags": [
+        0,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "split": "holdout",
+      "family": 29,
+      "op": "=",
+      "bad": 0,
+      "text": "The primary comparison gave t(43) = 1.68, p = 0.100.",
+      "flags": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "split": "holdout",
+      "family": 29,
+      "op": "=",
+      "bad": 1,
+      "text": "The primary comparison gave t(43) = 1.68, p = 0.170.",
+      "flags": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "split": "holdout",
+      "family": 29,
+      "op": "<",
+      "bad": 0,
+      "text": "The primary comparison gave t(43) = 1.68, p < 0.140.",
+      "flags": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "split": "holdout",
+      "family": 29,
+      "op": "<",
+      "bad": 1,
+      "text": "The primary comparison gave t(43) = 1.68, p < 0.035.",
+      "flags": [
+        0,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "split": "holdout",
+      "family": 29,
+      "op": ">",
+      "bad": 0,
+      "text": "The primary comparison gave t(43) = 1.68, p > 0.060.",
+      "flags": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "split": "holdout",
+      "family": 29,
+      "op": ">",
+      "bad": 1,
+      "text": "The primary comparison gave t(43) = 1.68, p > 0.170.",
+      "flags": [
+        0,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "split": "holdout",
+      "family": 30,
+      "op": "=",
+      "bad": 0,
+      "text": "The primary comparison gave t(44) = -0.90, p = 0.373.",
+      "flags": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "split": "holdout",
+      "family": 30,
+      "op": "=",
+      "bad": 1,
+      "text": "The primary comparison gave t(44) = -0.90, p = 0.634.",
+      "flags": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "split": "holdout",
+      "family": 30,
+      "op": "<",
+      "bad": 0,
+      "text": "The primary comparison gave t(44) = -0.90, p < 0.522.",
+      "flags": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "split": "holdout",
+      "family": 30,
+      "op": "<",
+      "bad": 1,
+      "text": "The primary comparison gave t(44) = -0.90, p < 0.131.",
+      "flags": [
+        0,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "split": "holdout",
+      "family": 30,
+      "op": ">",
+      "bad": 0,
+      "text": "The primary comparison gave t(44) = -0.90, p > 0.224.",
+      "flags": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "split": "holdout",
+      "family": 30,
+      "op": ">",
+      "bad": 1,
+      "text": "The primary comparison gave t(44) = -0.90, p > 0.634.",
+      "flags": [
+        0,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "split": "holdout",
+      "family": 31,
+      "op": "=",
+      "bad": 0,
+      "text": "The primary comparison gave t (45) = 1.34, p = 0.187.",
+      "flags": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "split": "holdout",
+      "family": 31,
+      "op": "=",
+      "bad": 1,
+      "text": "The primary comparison gave t (45) = 1.34, p = 0.318.",
+      "flags": [
+        0,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "split": "holdout",
+      "family": 31,
+      "op": "<",
+      "bad": 0,
+      "text": "The primary comparison gave t (45) = 1.34, p < 0.262.",
+      "flags": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "split": "holdout",
+      "family": 31,
+      "op": "<",
+      "bad": 1,
+      "text": "The primary comparison gave t (45) = 1.34, p < 0.065.",
+      "flags": [
+        0,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "split": "holdout",
+      "family": 31,
+      "op": ">",
+      "bad": 0,
+      "text": "The primary comparison gave t (45) = 1.34, p > 0.112.",
+      "flags": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "split": "holdout",
+      "family": 31,
+      "op": ">",
+      "bad": 1,
+      "text": "The primary comparison gave t (45) = 1.34, p > 0.318.",
+      "flags": [
+        0,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "split": "holdout",
+      "family": 32,
+      "op": "=",
+      "bad": 0,
+      "text": "The primary comparison gave T(46) = 2.47, p = 0.017.",
+      "flags": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "split": "holdout",
+      "family": 32,
+      "op": "=",
+      "bad": 1,
+      "text": "The primary comparison gave T(46) = 2.47, p = 0.029.",
+      "flags": [
+        1,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "split": "holdout",
+      "family": 32,
+      "op": "<",
+      "bad": 0,
+      "text": "The primary comparison gave T(46) = 2.47, p < 0.024.",
+      "flags": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "split": "holdout",
+      "family": 32,
+      "op": "<",
+      "bad": 1,
+      "text": "The primary comparison gave T(46) = 2.47, p < 0.006.",
+      "flags": [
+        0,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "split": "holdout",
+      "family": 32,
+      "op": ">",
+      "bad": 0,
+      "text": "The primary comparison gave T(46) = 2.47, p > 0.010.",
+      "flags": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "split": "holdout",
+      "family": 32,
+      "op": ">",
+      "bad": 1,
+      "text": "The primary comparison gave T(46) = 2.47, p > 0.029.",
+      "flags": [
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "split": "holdout",
+      "family": 33,
+      "op": "=",
+      "bad": 0,
+      "text": "The primary comparison gave t(47) = 2.78; p = 0.008.",
+      "flags": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "split": "holdout",
+      "family": 33,
+      "op": "=",
+      "bad": 1,
+      "text": "The primary comparison gave t(47) = 2.78; p = 0.013.",
+      "flags": [
+        1,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "split": "holdout",
+      "family": 33,
+      "op": "<",
+      "bad": 0,
+      "text": "The primary comparison gave t(47) = 2.78; p < 0.011.",
+      "flags": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "split": "holdout",
+      "family": 33,
+      "op": "<",
+      "bad": 1,
+      "text": "The primary comparison gave t(47) = 2.78; p < 0.003.",
+      "flags": [
+        0,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "split": "holdout",
+      "family": 33,
+      "op": ">",
+      "bad": 0,
+      "text": "The primary comparison gave t(47) = 2.78; p > 0.005.",
+      "flags": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "split": "holdout",
+      "family": 33,
+      "op": ">",
+      "bad": 1,
+      "text": "The primary comparison gave t(47) = 2.78; p > 0.013.",
+      "flags": [
+        0,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "split": "holdout",
+      "family": 34,
+      "op": "=",
+      "bad": 0,
+      "text": "The primary comparison gave t(48) = -1.69, p = 0.098.",
+      "flags": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "split": "holdout",
+      "family": 34,
+      "op": "=",
+      "bad": 1,
+      "text": "The primary comparison gave t(48) = -1.69, p = 0.166.",
+      "flags": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "split": "holdout",
+      "family": 34,
+      "op": "<",
+      "bad": 0,
+      "text": "The primary comparison gave t(48) = -1.69, p < 0.137.",
+      "flags": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "split": "holdout",
+      "family": 34,
+      "op": "<",
+      "bad": 1,
+      "text": "The primary comparison gave t(48) = -1.69, p < 0.034.",
+      "flags": [
+        0,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "split": "holdout",
+      "family": 34,
+      "op": ">",
+      "bad": 0,
+      "text": "The primary comparison gave t(48) = -1.69, p > 0.059.",
+      "flags": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "split": "holdout",
+      "family": 34,
+      "op": ">",
+      "bad": 1,
+      "text": "The primary comparison gave t(48) = -1.69, p > 0.166.",
+      "flags": [
+        0,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "split": "holdout",
+      "family": 35,
+      "op": "=",
+      "bad": 0,
+      "text": "The primary comparison gave t(49) = 0.92, p = 0.362.",
+      "flags": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "split": "holdout",
+      "family": 35,
+      "op": "=",
+      "bad": 1,
+      "text": "The primary comparison gave t(49) = 0.92, p = 0.616.",
+      "flags": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "split": "holdout",
+      "family": 35,
+      "op": "<",
+      "bad": 0,
+      "text": "The primary comparison gave t(49) = 0.92, p < 0.507.",
+      "flags": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "split": "holdout",
+      "family": 35,
+      "op": "<",
+      "bad": 1,
+      "text": "The primary comparison gave t(49) = 0.92, p < 0.127.",
+      "flags": [
+        0,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "split": "holdout",
+      "family": 35,
+      "op": ">",
+      "bad": 0,
+      "text": "The primary comparison gave t(49) = 0.92, p > 0.217.",
+      "flags": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "split": "holdout",
+      "family": 35,
+      "op": ">",
+      "bad": 1,
+      "text": "The primary comparison gave t(49) = 0.92, p > 0.616.",
+      "flags": [
+        0,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "split": "holdout",
+      "family": 36,
+      "op": "=",
+      "bad": 0,
+      "text": "The primary comparison gave t (50) = 1.36, p = 0.180.",
+      "flags": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "split": "holdout",
+      "family": 36,
+      "op": "=",
+      "bad": 1,
+      "text": "The primary comparison gave t (50) = 1.36, p = 0.306.",
+      "flags": [
+        0,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "split": "holdout",
+      "family": 36,
+      "op": "<",
+      "bad": 0,
+      "text": "The primary comparison gave t (50) = 1.36, p < 0.252.",
+      "flags": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "split": "holdout",
+      "family": 36,
+      "op": "<",
+      "bad": 1,
+      "text": "The primary comparison gave t (50) = 1.36, p < 0.063.",
+      "flags": [
+        0,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "split": "holdout",
+      "family": 36,
+      "op": ">",
+      "bad": 0,
+      "text": "The primary comparison gave t (50) = 1.36, p > 0.108.",
+      "flags": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "split": "holdout",
+      "family": 36,
+      "op": ">",
+      "bad": 1,
+      "text": "The primary comparison gave t (50) = 1.36, p > 0.306.",
+      "flags": [
+        0,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "split": "holdout",
+      "family": 37,
+      "op": "=",
+      "bad": 0,
+      "text": "The primary comparison gave T(51) = 2.48, p = 0.016.",
+      "flags": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "split": "holdout",
+      "family": 37,
+      "op": "=",
+      "bad": 1,
+      "text": "The primary comparison gave T(51) = 2.48, p = 0.028.",
+      "flags": [
+        1,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "split": "holdout",
+      "family": 37,
+      "op": "<",
+      "bad": 0,
+      "text": "The primary comparison gave T(51) = 2.48, p < 0.023.",
+      "flags": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "split": "holdout",
+      "family": 37,
+      "op": "<",
+      "bad": 1,
+      "text": "The primary comparison gave T(51) = 2.48, p < 0.006.",
+      "flags": [
+        0,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "split": "holdout",
+      "family": 37,
+      "op": ">",
+      "bad": 0,
+      "text": "The primary comparison gave T(51) = 2.48, p > 0.010.",
+      "flags": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "split": "holdout",
+      "family": 37,
+      "op": ">",
+      "bad": 1,
+      "text": "The primary comparison gave T(51) = 2.48, p > 0.028.",
+      "flags": [
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "split": "holdout",
+      "family": 38,
+      "op": "=",
+      "bad": 0,
+      "text": "The primary comparison gave t(52) = -2.79; p = 0.007.",
+      "flags": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "split": "holdout",
+      "family": 38,
+      "op": "=",
+      "bad": 1,
+      "text": "The primary comparison gave t(52) = -2.79; p = 0.012.",
+      "flags": [
+        1,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "split": "holdout",
+      "family": 38,
+      "op": "<",
+      "bad": 0,
+      "text": "The primary comparison gave t(52) = -2.79; p < 0.010.",
+      "flags": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "split": "holdout",
+      "family": 38,
+      "op": "<",
+      "bad": 1,
+      "text": "The primary comparison gave t(52) = -2.79; p < 0.003.",
+      "flags": [
+        0,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "split": "holdout",
+      "family": 38,
+      "op": ">",
+      "bad": 0,
+      "text": "The primary comparison gave t(52) = -2.79; p > 0.004.",
+      "flags": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "split": "holdout",
+      "family": 38,
+      "op": ">",
+      "bad": 1,
+      "text": "The primary comparison gave t(52) = -2.79; p > 0.012.",
+      "flags": [
+        0,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "split": "holdout",
+      "family": 39,
+      "op": "=",
+      "bad": 0,
+      "text": "The primary comparison gave t(53) = 1.71, p = 0.093.",
+      "flags": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "split": "holdout",
+      "family": 39,
+      "op": "=",
+      "bad": 1,
+      "text": "The primary comparison gave t(53) = 1.71, p = 0.158.",
+      "flags": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "split": "holdout",
+      "family": 39,
+      "op": "<",
+      "bad": 0,
+      "text": "The primary comparison gave t(53) = 1.71, p < 0.130.",
+      "flags": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "split": "holdout",
+      "family": 39,
+      "op": "<",
+      "bad": 1,
+      "text": "The primary comparison gave t(53) = 1.71, p < 0.033.",
+      "flags": [
+        0,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "split": "holdout",
+      "family": 39,
+      "op": ">",
+      "bad": 0,
+      "text": "The primary comparison gave t(53) = 1.71, p > 0.056.",
+      "flags": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "split": "holdout",
+      "family": 39,
+      "op": ">",
+      "bad": 1,
+      "text": "The primary comparison gave t(53) = 1.71, p > 0.158.",
+      "flags": [
+        0,
+        1,
+        1,
+        1
+      ]
+    }
+  ]
+}

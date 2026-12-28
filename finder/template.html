@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Find research, writing, teaching and evidence-checking skills and prompts for researchers, professors and students."><title>QuillRatio · Skill finder</title><style>@@styles@@</style></head>
+<body>
+<a class="skip" href="#query" id="skip">Skip to search</a>
+<button id="shade" aria-label="Close menu" hidden></button>
+<aside id="rail">
+<a class="brand" href="index.html"><svg viewBox="0 0 42 42" width="38" fill="currentColor" aria-hidden="true"><path d="M6 34Q1 2 39 1L33 13L24 17L31 16Q23 31 10 32L29 9Q16 20 6 34Z"/><path d="M2 40Q10 24 29 9Q9 30 8 36L31 36L28 39Z"/></svg>QuillRatio</a>
+<nav><div class="label">Workspace</div>
+<button data-view="finder"><i data-icon="compass"></i>Skill finder</button>
+<a href="learn.html" id="learn"><i data-icon="spark"></i>Learning studio</a>
+<button id="showPacks" ><i data-icon="Teach"></i>Starter packs <small>36</small></button>
+<button data-view="saved"><i data-icon="bookmark"></i>Saved <small id="nSaved"></small></button>
+<button data-view="recent"><i data-icon="clock"></i>Recent</button>
+<hr><div class="label">Tools</div>
+<button data-open="quillratio"><i data-icon="shield"></i>Verify results</button>
+<button data-open="quillratio-review"><i data-icon="file"></i>Review manuscript</button>
+<a href="write/Compare.html" target="_blank" rel="noopener"><i data-icon="compare"></i>Compare drafts</a>
+<a href="teach/Teach.html#lesson" target="_blank" rel="noopener"><i data-icon="board"></i>Lesson builder</a>
+<a href="guide.html"><i data-icon="file"></i>Field guide</a>
+<a href="results.html"><i data-icon="board"></i>Benchmarks</a>
+</nav>
+<div class="bottom"><button id="help"><i data-icon="help"></i>How to use</button><hr><div class="local"><b></b>Works offline <small>v0.13</small></div></div>
+</aside>
+<main>
+<noscript><p>QuillRatio’s interactive skill finder needs JavaScript. Browse the <a href="guide.html">static guide</a> or <a href="classroom/activities.html">classroom worksheets</a>.</p></noscript>
+<header><button id="menu" aria-label="Toggle navigation" aria-controls="rail" aria-expanded="false"><i data-icon="menu"></i></button>
+<div class="crumb">Workspace <i data-icon="next"></i></div><strong id="page">Skill finder</strong>
+<button id="tune" aria-haspopup="dialog" aria-controls="profile">Personalize</button><label class="role"><i data-icon="user"></i><select id="role" aria-label="Your role"><option>Researcher</option><option>Professor</option><option>Student</option></select><i data-icon="down"></i></label></header>
+<div class="wrap" id="packView" hidden></div>
+<div class="wrap" id="finderView">
+<section class="hero">@@art@@
+<div class="heroText"><div class="eyebrow"><i data-icon="spark"></i> QuillRatio library</div>
+<h1>What are you working on?</h1>
+<p>Explore 166 skills and 485 prompts for research, writing and teaching.</p>
+<form role="search" id="form"><i data-icon="search"></i><input id="query" type="text" maxlength="200" placeholder="Describe your task or search skills…" aria-label="Describe your task or search skills" autocomplete="off"><button type="button" id="clear" aria-label="Clear search" hidden><i data-icon="close"></i></button><button class="primary" aria-label="Find skills"><i data-icon="arrow"></i></button></form>
+<div class="examples" id="examples"></div></div></section>
+<a href="learn.html" id="first" class="outline" style="margin:14px 15px 0 0">Start a guided demo</a><button id="packBanner">Explore 36 discipline starter packs <i data-icon="arrow"></i></button>
+<div class="titleRow"><h2 id="heading"></h2><span id="total" aria-live="polite"></span><button id="forget" hidden>Clear history</button><label class="sort"><i data-icon="sort"></i><select id="sort" aria-label="Sort skills"><option value="best">Recommended</option><option value="az">Name A–Z</option><option value="za">Name Z–A</option></select><i data-icon="down"></i></label></div>
+<div id="tabs" aria-label="Filter by suite" role="group"></div>
+<div id="suggest" hidden></div><p id="browseHint" class="desc" hidden>Unsure which result fits? <a href="guide.html" style="color:#5139a6;text-decoration:underline">Browse methods by subject</a> or try a shorter task.</p><div id="cards"></div><button id="more">Show more skills</button>
+</div></main>
+<dialog id="detail" aria-labelledby="skillName"><div id="inside"></div></dialog>
+<dialog id="guide" aria-labelledby="guideName"><button class="close" aria-label="Close" autofocus><i data-icon="close"></i></button><h2 id="guideName">Using QuillRatio</h2>
+<p><strong>1. Choose a role.</strong> Researcher focuses on deliverables. Professor adds teaching guidance. Student asks for a first attempt and offers hints. Your role changes the suggested order and prompt, even when you explore another suite.</p>
+<p><strong>2. Describe a task in English.</strong> Try “interpret a chart” or enter a skill or prompt ID. Press / to focus search. Local matching uses catalog terms, synonyms and approximate spelling. The first result may be wrong. Compare several matches or browse the Field guide by topic. Check the example and inputs before choosing.</p>
+<p><strong>3. Pick a prompt.</strong> Copy or download the instructions, replace the brackets and use them in your preferred assistant. Respect course rules. Share only authorized material and verify the output. The finder does not run an AI model.</p>
+<p><strong>Privacy.</strong> No account or network connection required. Only workflow checkmarks, role, saved skill IDs and recent IDs persist in this browser where storage is available. Clear recent items from Recent. Extract the full package to open companion tools in new tabs.</p><button id="resetData">Reset local preferences and history</button></dialog>
+<dialog id="profile" aria-labelledby="profileTitle"><div class="dialogTop"><strong>Optional · This tab only</strong><button class="close" aria-label="Close preferences">×</button></div>
+<h2 id="profileTitle">Tailor your workspace</h2>
+<p>Adjust suggestions and the text you copy or download. Settings stay in memory until reload. Your usual role, bookmarks and progress are separate. Leave sensitive details out.</p>
+<div id="choices"></div><p id="preview" dir="auto" aria-live="polite"></p>
+<div class="actions"><button id="apply" class="primary">Apply preferences</button><button id="pause" class="outline">Turn off</button><button id="wipe" class="outline">Reset</button></div></dialog>
+<div id="status" role="status"></div>
+<script>const data=@@data@@;
+@@concepts@@
+@@search@@
+@@profile@@
+@@app@@
+@@packs@@</script></body></html>

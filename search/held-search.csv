@@ -1,0 +1,109 @@
+lang,role,level,kind,query,expected
+en,Researcher,Beginner,direct,How many wetland plots should we sample to estimate mean carbon storage to within 5 tonnes per hectare?,S36
+en,Researcher,Intermediate,indirect,The cliff sensors all jump at low tide except on weekends. How would you track down what's behind that pattern?,S03
+en,Researcher,Advanced,mixed,Reviewer 2 wants us to drop the oral histories. Help me explain politely in the réponse aux évaluateurs why we're keeping them.,W52
+en,Researcher,Beginner,typo,Turn my list of terms for soil salinity into a Boolean seach string for Scopus.,S13
+en,Researcher,Intermediate,scenario,"Our interviewees consented to restricted sharing. I need a plan for who can access the recordings, how long we keep them and when we erase them.",S47
+en,Researcher,Advanced,ambiguous,I have two very similar papers on multilingual speech recognition. Help me show exactly where my approach departs from theirs.,S08 W18
+en,Researcher,Beginner,direct,Draft a structured abstract for a conference paper on night buses using the four headings in the call.,W07
+en,Researcher,Intermediate,indirect,My results section opens with 830 households and ends with 504. How do I account for everyone along the way?,W24
+en,Researcher,Advanced,typo,Help me pin down the estimnad for a job training trial in which some people never turn up for training.,S25
+en,Researcher,Beginner,scenario,I found one useful paper on medieval dye recipes. Can you show me how to find the studies it drew on and the ones that cite it?,S14
+en,Professor,Intermediate,mixed,Plan a hands-on atelier for first-year architecture students to practise sketching shadows on site.,T19
+en,Professor,Advanced,ambiguous,How do I make sure the final exam actually covers what I promised students they would learn in environmental law?,T21 T12
+en,Professor,Beginner,direct,Write three multiple-choice questions about opportunity cost with plausible distractors and a key.,T22
+en,Professor,Intermediate,scenario,Two tutors give the same pottery portfolio grades that differ by 20 points. Plan a session where we mark samples together before finals.,T27
+en,Professor,Advanced,typo,Set up a journal club that asks what it would take to replciate the field experiment on voter turnout.,T45
+en,Professor,Beginner,indirect,My class stalls as soon as we start eigenvectors. What can I ask in ten minutes to see which earlier material they're missing?,T02
+en,Professor,Intermediate,mixed,My new doctoral candidate and I need a charte d’encadrement that sets out our expectations for contact and draft turnaround.,T31
+en,Professor,Advanced,direct,Redesign my take-home history exam so I can assess how students built their argument even when they use AI.,T49
+en,Professor,Beginner,ambiguous,How can I give my advisee useful comments on a confusing dissertation chapter without taking over the writing?,T38 T28
+en,Professor,Intermediate,indirect,A few students can't attend live critiques because they work nights. How can they still get the same practice and credit?,T14
+en,Student,Advanced,scenario,"In my topology proof I use compactness twice. Find any gaps, especially where I move from a cover to a finite subcover.",S43
+en,Student,Beginner,typo,My essay jumps from migration to housing costs. Could you smooth the transistion between these sections?,W05
+en,Student,Intermediate,mixed,Quiz me on French verb agreement using rappel actif. Wait for my answer before revealing each correction.,T05
+en,Student,Advanced,ambiguous,How should I wrap up my dissertation on urban memory so the three articles come together in a single conclusion?,W59 W33
+en,Student,Beginner,indirect,I'm stuck balancing this equation. Give me one small nudge at a time and let me do the maths.,T07
+en,Student,Intermediate,ambiguous,Can you help narrow my thesis question about social media and belonging to something I can finish in a semester?,S23 T36
+en,Student,Advanced,scenario,I made a shorter version of my linguistics chapter. Compare it to the original and flag any sentence where the meaning has shifted.,W39
+en,Student,Beginner,direct,Can you write a figure legend that explains the coloured dots and dashed lines on my star map?,W41
+en,Student,Intermediate,typo,I need help paraphrasng a passage from a sociology textbook and crediting the author properly.,W17 T48
+en,Student,Advanced,mixed,Walk me through a risk of bias assessment for these essais randomisés on reading interventions.,S20
+en,Researcher,Intermediate,unrelated,Find a place near the station that repairs leather boots.,NONE
+en,Researcher,Advanced,unrelated,Why does the dishwasher leave a chalky film on my mugs?,NONE
+en,Professor,Advanced,unrelated,Suggest a birthday gift for a nephew who loves skateboarding.,NONE
+en,Professor,Beginner,unrelated,Can you work out how many rolls of wallpaper I'll need for my hallway?,NONE
+en,Student,Beginner,unrelated,Make a shopping list for a vegetarian picnic for four.,NONE
+en,Student,Intermediate,unrelated,Which train gets me to the airport before six on Sunday morning?,NONE
+fr,Researcher,Intermediate,indirect,Les associations du quartier ont accepté de nous rencontrer. Comment faire émerger les questions qu’elles voudraient nous voir étudier sur la précarité énergétique ?,S04
+fr,Researcher,Advanced,direct,Quelle stratégie d’identification causale adopter pour mesurer l’effet d’une taxe introduite à des dates différentes selon les communes ?,S30
+fr,Researcher,Beginner,typo,Comment choisir une revue qui accepte des articles de géograpie écrits en français et destinés aux praticiens ?,W45
+fr,Researcher,Intermediate,ambiguous,Notre seule originalité serait d’avoir étudié la Corse. Comment savoir si on peut défendre ça comme une contribution scientifique ?,S09 S11 W13
+fr,Researcher,Advanced,mixed,Peux-tu m’aider à combiner les tailles d’effet dans une méta-analyse à random effects quand plusieurs mesures viennent du même échantillon ?,S21
+fr,Researcher,Beginner,scenario,Les données de pêche sont sous licence et le code est public. Quelle phrase mettre dans l’article pour indiquer comment y accéder ?,W49
+fr,Researcher,Intermediate,indirect,Ma recherche bibliographique sur les villes portuaires date de février. Comment être avertie dès qu’une nouvelle étude correspond à mes critères ?,S16
+fr,Researcher,Advanced,typo,Je dois présenter les analyes de sensibilité par tranche d’âge dans la section des résultats sans alourdir le texte.,W27
+fr,Researcher,Beginner,direct,Prépare une grille d’extraction des données pour dix études sur le décrochage scolaire.,S19
+fr,Researcher,Intermediate,mixed,J’ai reçu trente reviewer comments sur mon manuscrit. Peux-tu les regrouper par problème et m’aider à traiter les plus importants en premier ?,W50
+fr,Professor,Advanced,scenario,La doctorante que j’encadre n’a plus accès aux archives prévues et son financement finit en juin. Comment remettre sa thèse sur les rails ?,T34
+fr,Professor,Beginner,direct,Formule quatre objectifs d’apprentissage observables pour mon cours d’initiation à l’archéologie.,T11
+fr,Professor,Intermediate,indirect,"Au bout de quinze minutes de cours sur la photosynthèse, je perds la moitié de l’amphi. À quels moments faire participer les étudiants et comment ?",T16
+fr,Professor,Advanced,ambiguous,Certains de mes sujets d’examen et leurs corrigés semblent pénaliser les étudiants qui parlent français depuis peu. Peux-tu repérer les formulations qui posent problème ?,T25 T30
+fr,Professor,Beginner,typo,Il me faut un barème par critère avec trois niveaux de réusite pour évaluer un exposé de cinq minutes.,T26
+fr,Professor,Intermediate,mixed,Organise une séance de peer review où mes étudiants s’échangent leurs premières critiques de films et commentent le travail d’un camarade.,T29
+fr,Professor,Advanced,scenario,Mon doctorant me demande de choisir chaque paramètre de ses simulations. Comment lui confier progressivement ces décisions et vérifier qu’il sait les justifier ?,T35
+fr,Professor,Beginner,indirect,Je distribue des fiches de géologie en PDF. Que changer pour qu’un étudiant qui utilise un lecteur d’écran puisse les parcourir facilement ?,T20
+fr,Professor,Intermediate,direct,Conçois un séminaire d’éthique fondé sur un cas de restitution d’objets d’art à leur pays d’origine.,T18
+fr,Professor,Advanced,ambiguous,Quelles règles fixer dans mon équipe de recherche pour l’usage de l’IA générative par les stagiaires qui rédigent leur premier article ?,T46 S49
+fr,Student,Beginner,typo,Tu peux me montrer un exmple de calcul de moyenne pondérée en détaillant chaque étape ?,T04
+fr,Student,Intermediate,mixed,Je cherche un titre court en anglais pour mon mémoire sur le slow tourism dans les Alpes. Tu as trois idées ?,W06
+fr,Student,Advanced,scenario,Deux journaux de bord racontent le même naufrage à dix ans d’écart. Comment évaluer la fiabilité des deux témoignages avant de les citer dans ma thèse ?,S33
+fr,Student,Beginner,indirect,On m’a expliqué le courant électrique avec de l’eau dans un tuyau. À partir de quand cette comparaison risque de m’induire en erreur ?,T03
+fr,Student,Intermediate,ambiguous,Je ne sais pas où placer la revue de littérature dans le plan de mon mémoire ni comment organiser ce chapitre.,W55 W57
+fr,Student,Advanced,direct,Aide-moi à rédiger le passage méthodologique décrivant le codage de mes entretiens semi-directifs.,W23
+fr,Student,Beginner,typo,Je trouve peu de références avec le mot télétravail. Quels synonimes essayer pour élargir ma recherche ?,S12
+fr,Student,Intermediate,mixed,Je n’arrive pas à lire la courbe en pointillés sur ce forest plot. Tu m’expliques comment l’interpréter dans cet article ?,T43
+fr,Student,Advanced,scenario,L’intervalle de confiance inclut zéro mais aussi des effets importants. Comment rédiger ce résultat dans mon mémoire sans conclure trop vite à une absence d’effet ?,W26
+fr,Student,Beginner,ambiguous,Peux-tu me faire répéter ma soutenance en jouant le rôle d’un membre du jury qui m’interroge sur mes choix ?,W60 T39
+fr,Researcher,Advanced,unrelated,Comment retirer une tache de cire sur une nappe en lin ?,NONE
+fr,Researcher,Beginner,unrelated,Peux-tu me proposer un itinéraire à vélo pour dimanche autour de Nantes ?,NONE
+fr,Professor,Beginner,unrelated,Je cherche une recette de brioche sans œufs pour le goûter.,NONE
+fr,Professor,Intermediate,unrelated,Quel forfait mobile choisir si je voyage souvent entre la Suisse et la France ?,NONE
+fr,Student,Intermediate,unrelated,Mon chat refuse sa nouvelle litière. Comment l’y habituer ?,NONE
+fr,Student,Advanced,unrelated,Je voudrais accorder ma guitare à l’oreille avant le concert de ce soir.,NONE
+ar,Researcher,Advanced,scenario,لدى فريقي ثلاث أفكار لدراسة التصحر ولا تكفي المنحة إلا لواحدة منها. كيف نقارن بينها ونختار الأنسب؟,S06
+ar,Researcher,Beginner,direct,اقترح خطة لأخذ عينة من الحرفيين في القرى النائية مع ضمان تمثيل المهن الأقل شيوعًا.,S28
+ar,Researcher,Intermediate,mixed,كيف أقسّم صور الأقمار الصناعية إلى training وtest بحيث لا تظهر لقطات متجاورة للمكان نفسه في المجموعتين؟,S38
+ar,Researcher,Advanced,typo,ساعدني في كتابة خطاب إلى محرر المجلة أرفقه عند تقيدم بحثي عن الشعر الأندلسي.,W47
+ar,Researcher,Beginner,ambiguous,أخشى أن يظن القارئ أن نتائجنا تنطبق على كل دول الخليج رغم أننا درسنا مدينتين فقط. كيف أوضح حدود التعميم في المناقشة؟,S44 W31
+ar,Researcher,Intermediate,indirect,اقترحت زميلة فكرة الدراسة وتولى زميل آخر بناء النموذج وكتبت المسودة. على أي أساس نرتب أسماءنا على الورقة؟,S46
+ar,Researcher,Advanced,direct,صمّم تجربة عاملية لدراسة التفاعل بين شدة الإضاءة ودرجة الحرارة وأثرهما في كفاءة الألواح الشمسية.,S37
+ar,Researcher,Beginner,scenario,وردت عبارة رأس المال الاجتماعي أحيانًا وعبارة الرصيد الاجتماعي أحيانًا أخرى في مسودة المقال. راجع المصطلحات ووحّد ما يدل منها على المفهوم نفسه.,W36
+ar,Researcher,Intermediate,mixed,أريد توسيع بحثي عن إدارة النفايات ليشمل الـ grey literature مثل تقارير البلديات وأوراق السياسات. أين أبدأ؟,S15
+ar,Researcher,Advanced,typo,كيف أدمج نتائج الاستبانة مع المقابلات في تصيمم بحث يجمع بين المنهجين الكمي والنوعي؟,S32
+ar,Professor,Beginner,direct,رتّب وحدات مقرر مدته اثنا عشر أسبوعًا في تاريخ العمارة الإسلامية بحيث يبني كل أسبوع على ما سبقه.,T13
+ar,Professor,Intermediate,ambiguous,طلابي مقتنعون بأن الجسم الأثقل يسقط أسرع. كيف أقود حوارًا بأسئلة تكشف أساس هذا التصور وتساعدهم على تصحيحه؟,T06 T08
+ar,Professor,Advanced,indirect,سينضم إلى المختبر غدًا خمسة طلاب لم يشاركوا من قبل في مشروع بحثي. ماذا أفعل معهم في أسبوعهم الأول؟,T32
+ar,Professor,Beginner,mixed,أحتاج إلى مهمة من نوع authentic assessment تضع طالب التخطيط الحضري في دور موظف يبتّ في طلب لتغيير استخدام أرض.,T24
+ar,Professor,Intermediate,scenario,في حلقة القراءة لدينا ورقتان تختلفان حول جدوى الواجبات المنزلية. رتّب مناظرة يدافع فيها كل فريق عن موقفه بالأدلة.,T44
+ar,Professor,Advanced,typo,أريد مخططًا لشرائح محاضرة عن دورة المياه يحدد الفكرة والرسم المناسب لكل شريحه.,T17
+ar,Professor,Beginner,direct,صمّم نشاطًا صفيًا يتدرب فيه الطلاب على التحقق من المراجع التي ولّدها الذكاء الاصطناعي.,T47
+ar,Professor,Intermediate,indirect,لم يبق لطالب الماجستير سوى ستة أسابيع على موعد التسليم وما زال ينقح الفصل الأول كل يوم. كيف أساعده على إتمام الرسالة في الوقت المتاح؟,T40
+ar,Professor,Advanced,ambiguous,هل يمكنك تمثيل دور لجنة تناقش طالبتي في مقترح الدكتوراه قبل جلسة اعتماده؟,T37 T39
+ar,Professor,Beginner,mixed,عندي ملاحظات الطلبة من نهاية الفصل ونتائج الـ midterm. ساعدني في اختيار تعديلات للمقرر وقياس أثرها في الفصل القادم.,T15
+ar,Student,Intermediate,indirect,عندي أرقام البطالة في ست محافظات على مدى عشر سنوات. هل أعرضها في جدول أم أرسمها؟ وما الشكل الأنسب؟,W40
+ar,Student,Advanced,scenario,يستخدم المشرف مفهوم العدالة المكانية بينما تتحدث المصادر عن تكافؤ الوصول إلى الخدمات. أحتاج إلى تمييز المفهومين قبل بدء دراستي.,S26
+ar,Student,Beginner,typo,ممكن تختصر هذه الفقره من بحثي وتحذف التكرار مع إبقاء التفاصيل العلمية المهمة؟,W35
+ar,Student,Intermediate,direct,دعني أشرح لك مبدأ حفظ الطاقة كأنني المدرس ثم نبّهني إلى ما أغفلته في شرحي.,T09
+ar,Student,Advanced,mixed,أنهيت ترجمة ملخص الرسالة إلى الإنجليزية. قارن الـ abstract بالنص العربي وتأكد من بقاء المعنى والأرقام كما هي.,W37
+ar,Student,Beginner,ambiguous,طلب القسم مني خطة لمشروع التخرج عن اقتصاد الألعاب تتضمن الهدف ومراحل التنفيذ ومواعيدها. كيف أعدّها؟,S50 W56
+ar,Student,Intermediate,indirect,أخرج عادةً من لقاء المشرف ومعي أسئلة أكثر مما كانت عندي. ساعدني في ترتيب ما أعرضه عليه غدًا والقرارات التي أحتاجها منه.,S53
+ar,Student,Advanced,typo,اشرح لي مفهوم المرونه السعرية من أبسط فكرة حتى أستطيع فهم المعادلة.,T01
+ar,Student,Beginner,scenario,استخدمت النجوم للدلالة على مستويات الدلالة الإحصائية وفي بعض خلايا الجدول شرطات. ساعدني على توضيح هذه الرموز في ملاحظة أسفل الجدول.,W42
+ar,Student,Intermediate,ambiguous,جمعت دراسات عن تجربة اللاجئين في المدارس وأريد أن أعرضها حسب الموضوعات المشتركة بدلًا من تلخيص كل دراسة وحدها. كيف أجمع الأفكار في نص مترابط؟,W15 S22
+ar,Researcher,Beginner,unrelated,ما المقاس المناسب لستائر نافذة عرضها متران؟,NONE
+ar,Researcher,Intermediate,unrelated,أريد طريقة لضبط منبه الهاتف ليعمل في أيام الدوام فقط.,NONE
+ar,Professor,Intermediate,unrelated,كيف أعتني بشجرة الليمون في شرفة البيت خلال الصيف؟,NONE
+ar,Professor,Advanced,unrelated,اقترح ألعابًا عائلية نلعبها في السيارة في رحلة طويلة.,NONE
+ar,Student,Advanced,unrelated,هل يمكنني تجميد عجينة الفطائر بعد أن تختمر؟,NONE
+ar,Student,Beginner,unrelated,أين أجد قطع غيار لدراجتي الهوائية في عمّان؟,NONE

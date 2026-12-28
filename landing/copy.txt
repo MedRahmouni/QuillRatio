@@ -1,0 +1,62 @@
+skip|Skip to content|Aller au contenu|تجاوز إلى المحتوى
+theme|Switch light and dark mode|Changer de thème clair ou sombre|التبديل بين الوضعين الفاتح والداكن
+menu|Main navigation|Navigation principale|التنقل الرئيسي
+languages|Language|Langue|اللغة
+title|Academic research, writing and teaching tools|Outils de recherche, de rédaction et d’enseignement|أدوات البحث والكتابة والتدريس
+sub|Find research methods, compare drafts and teach with worked examples. Explore 166 skills and 485 prompts with local tools and three interface languages.|Choisissez une méthode, comparez deux textes et enseignez sur des cas concrets. Explorez 166 compétences et 485 consignes avec des outils locaux en trois langues.|اختر منهجًا وقارن بين مسودتين ودرّس بأمثلة تطبيقية. استكشف 166 مهارة و485 تعليمة بأدوات محلية وواجهة بثلاث لغات.
+kicker|Research · Writing · Teaching|Recherche · Rédaction · Enseignement|البحث · الكتابة · التدريس
+headline|From a question|De la question|من سؤال البحث
+accent|to a defensible claim.|à l’argument solide.|إلى استنتاج مُبرّر.
+intro|Choose a research method, check what your evidence supports or teach a class to spot a misleading result.|Choisissez une méthode, vérifiez ce que vos données permettent de conclure ou apprenez à une classe à repérer un résultat trompeur.|اختر منهج البحث، وتحقّق مما تدعمه أدلتك، أو درّب طلابك على اكتشاف نتيجة مضللة.
+start|Find a skill|Trouver une compétence|البحث عن مهارة
+try|Try a worked project|Essayer un cas pratique|جرّب مشروعًا تطبيقيًا
+tag|No sign-in · No installation · Works offline after download|Sans compte ni installation · Utilisable hors ligne après téléchargement|بلا حساب أو تثبيت · يعمل دون اتصال بعد التنزيل
+explore|Tools|Outils|الأدوات
+support|How it works|Mode d’emploi|طريقة الاستخدام
+cite|Cite|Citer|الاستشهاد
+fiction|Fictional case|Cas fictif|حالة افتراضية
+question|Did the archive service get faster?|Le service des archives est-il plus rapide ?|هل أصبحت خدمة الأرشيف أسرع؟
+legend|Requests answered within 48 hours|Demandes traitées en 48 h maximum|الطلبات المُجاب عنها خلال 48 ساعة
+group|Compare by branch|Comparer par antenne|المقارنة حسب الفرع
+all|Both|Ensemble|الفرعان
+north|Branch N|Antenne N|الفرع N
+south|Branch S|Antenne S|الفرع S
+month|Month|Mois|الشهر
+combined|The total rose 46 percentage points. Check each branch before drawing a conclusion.|Le total gagne 46 points de pourcentage. Examinez chaque antenne avant de conclure.|ارتفع المعدل الإجمالي 46 نقطة مئوية. افحص كل فرع قبل الاستنتاج.
+nDetail|Down 10 percentage points. The faster branch received 90 of 100 requests in month 2, up from 10.|Baisse de 10 points. L’antenne la plus rapide a reçu 90 demandes sur 100 au mois 2, contre 10 auparavant.|انخفاض بمقدار 10 نقاط مئوية. تلقى الفرع الأسرع 90 طلبًا من أصل 100 في الشهر الثاني، مقابل 10 في الأول.
+sDetail|Down 10 percentage points here too. The shift in workload explains the rise in the overall rate.|Baisse de 10 points ici aussi. La redistribution des demandes explique la hausse globale.|انخفاض بمقدار 10 نقاط مئوية هنا أيضًا. تغيّر توزيع الطلبات يفسّر ارتفاع المعدل الإجمالي.
+caseLink|See the evidence|Examiner les données|اطّلع على الأدلة
+actions|What are you working on?|Quel est votre objectif ?|ما الذي تعمل عليه؟
+tool1|Plan a study|Préparer une étude|تخطيط دراسة
+use1|Choose a discipline and follow five steps, from the question to a handoff.|Choisissez une discipline et suivez cinq étapes jusqu’à la transmission du travail.|اختر تخصّصًا واتبع خمس خطوات من السؤال إلى تسليم العمل.
+tool2|Revise a draft|Réviser un texte|مراجعة مسودة
+use2|Compare two versions side by side with cues for possible changes in meaning.|Comparez deux versions et repérez les éventuels changements de sens.|قارن نسختين وانتبه إلى التغيّرات المحتملة في المعنى.
+tool3|Review a manuscript|Relire un manuscrit|تحكيم مخطوطة
+use3|Prepare a structured critique and distinguish missing information from a flaw.|Préparez une critique structurée et distinguez une lacune du texte d’une erreur.|أعدّ تقييمًا منظّمًا وميّز بين نقص المعلومات والخلل في المنهج.
+tool4|Teach a class|Animer un cours|تدريس حصة
+use4|Choose from six fictional projects with worksheets and separate teacher keys.|Choisissez parmi six cas fictifs avec fiches et corrigés séparés.|اختر من ستة مشاريع افتراضية مع أوراق عمل ومفاتيح إجابة منفصلة.
+tool5|Check a statistic|Vérifier un calcul|التحقق من إحصائية
+use5|Check a two-sided Student’s t result against its source. English input only.|Vérifiez un résultat de test t de Student bilatéral à partir de sa source. Saisie en anglais.|تحقّق من نتيجة اختبار t لستودنت ثنائي الطرف بالرجوع إلى المصدر. الإدخال بالإنجليزية فقط.
+tool6|Practice with feedback|S’entraîner avec un retour|تدريب مع ملاحظات
+use6|Work through a guided example in your chosen language without an AI account.|Suivez un exemple guidé dans votre langue sans compte d’IA.|اتبع مثالًا موجّهًا بلغتك دون حساب ذكاء اصطناعي.
+count1|skills|compétences|مهارة
+count2|prompts|consignes|تعليمة
+count3|discipline packs|dossiers disciplinaires|حزمة تخصصية
+count4|workflows|parcours|مسار عمل
+workspace|Open workspace|Ouvrir l’espace de travail|افتح مساحة العمل
+guide|Read the guide|Lire le guide|اقرأ الدليل
+local|What runs in my browser?|Que fait le navigateur ?|ما الذي يعمل في متصفحي؟
+localBody|Search, exercises, comparisons and exports run locally. For AI feedback, copy a prompt into a separate approved assistant only when permitted. Never paste confidential work or identifying details. Original prompts are in English. French and Arabic practice versions are drafts.|La recherche, les exercices, les comparaisons et les exports s’exécutent localement. Pour un retour par IA, copiez la consigne dans un assistant autorisé si les règles le permettent. Excluez tout contenu confidentiel ou identifiant. Les consignes sources sont en anglais. Les exercices en français et en arabe sont provisoires.|يعمل البحث والتدريب والمقارنة والتصدير محليًا. إذا سمحت القواعد، انسخ التعليمة إلى مساعد خارجي معتمد للحصول على ملاحظات. تجنّب المحتوى السري وبيانات الهوية. التعليمات الأصلية بالإنجليزية وتمارين الفرنسية والعربية مسودات.
+limits|How reliable are the checks?|Quelle est la fiabilité des contrôles ?|ما مدى موثوقية الفحوص؟
+limitsBody|Software tests and synthetic cases cover specific behaviors. Search can misdirect you, the calculator supports limited formats and edit cues can miss changes. Check original sources and the full text yourself. Independent classroom validation is pending. For assessments, hand out only learner sheets. Keys are accessible in the full site.|Les essais logiciels et les cas simulés couvrent des comportements précis. La recherche peut se tromper, le calcul est limité à certains formats et des modifications peuvent passer inaperçues. Vérifiez les sources et les textes entiers. La validation indépendante en classe reste à faire. Pour une évaluation, distribuez uniquement les fiches élèves. Le site contient les corrigés.|تغطي اختبارات البرمجيات والحالات المصطنعة وظائف محددة. قد يخطئ البحث، وتدعم الحاسبة صيغًا محدودة، وقد تفوت بعض التعديلات. راجع المصادر الأصلية والنصوص الكاملة بنفسك. لم يكتمل التقييم الصفي المستقل. وزّع أوراق الطلاب فقط في الاختبارات لأن الموقع يتيح مفاتيح الإجابة.
+offline|Can I use it offline?|Puis-je travailler hors ligne ?|هل يعمل دون اتصال؟
+offlineBody|Extract the entire ZIP and open home.html. Keep the folders together. The downloadable tools require no installation.|Décompressez toute l’archive ZIP, puis ouvrez home.html. Gardez les dossiers ensemble. Aucune installation n’est nécessaire.|فكّ ضغط ملف ZIP كاملًا وافتح home.html مع إبقاء المجلدات معًا. لا حاجة إلى التثبيت.
+contribute|How can I contribute?|Comment contribuer ?|كيف أساهم؟
+contributeBody|Suggest a correction with the skill ID, language, expected result and a fictional example. Remove personal data and manuscript text.|Indiquez le code de la compétence, la langue, le résultat attendu et un exemple fictif. Retirez les données personnelles et les textes de manuscrits.|اقترح تصحيحًا مع رمز المهارة واللغة والنتيجة المتوقعة ومثال افتراضي. احذف البيانات الشخصية ونصوص المخطوطات.
+code|View on GitHub|Voir sur GitHub|المصدر على GitHub
+zip|Download ZIP|Télécharger le ZIP|تنزيل ZIP
+citation|Cite QuillRatio|Citer QuillRatio|الاستشهاد بـ QuillRatio
+pending|Private preview. Public release and DOI registration are pending.|Aperçu privé. Publication et enregistrement du DOI en attente.|معاينة خاصة بانتظار النشر وتسجيل المعرّف الرقمي.
+contact|Contact|Contact|تواصل
+license|Software · Apache 2.0 · Eligible original materials · CC BY 4.0|Logiciel · Apache 2.0 · Contenus originaux admissibles · CC BY 4.0|البرنامج · Apache 2.0 · المواد الأصلية المؤهلة · CC BY 4.0
+worksheets|18 printable learner worksheets|18 fiches imprimables pour les élèves|18 ورقة عمل قابلة للطباعة للطلاب

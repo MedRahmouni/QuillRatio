@@ -1,0 +1,116 @@
+{
+  "valid": [
+    "Listeners repeated the unfamiliar names in quiet and in babble (unadjusted two-sided paired t test of mean score, t({df}) = {t}, p = {p}).",
+    "For loudness matching, the two-tailed t test of mean signed error against zero gave t = {t} (df = {df}) and unadjusted p = {p}.",
+    "**Bass boost compared with flat response:** unadjusted two-sided p = {p} for t({df}) = {t}.",
+    "In the analysis of pitch discrimination, the unadjusted two-sided test for a training effect had {df} degrees of freedom and yielded t = {t}, p = {p}.",
+    "The estimated difference in mean reverberation time gave t({df}) = {t} and p = {p} in the unadjusted two-tailed comparison of the two halls.",
+    "Speech in noise — mean threshold shift\n- Inference: two-sided paired t test, unadjusted\n- Test result: t = {t}, df = {df}, p = {p}"
+  ],
+  "unsafe": [
+    "We report the unadjusted one-sided p = {p} for a prespecified improvement in melodic recall, t({df}) = {t}.",
+    "The two-sided t test of the left-ear response yielded t({df}) = {t}. For the right ear only, the unadjusted p = {p}.",
+    "The unadjusted statistic for the choir contrast was t({df}) = {t}, with two-tailed p = {p} after Tukey correction for all pairwise comparisons.",
+    "**Speech rate:** t = {t} with df = {df}. The unadjusted two-sided p = {p} comes from a separate sensitivity analysis with rate expressed in syllables per second instead of words per minute.",
+    "For response to the low-frequency tone, the unadjusted two-sided p = {p} was derived from a Monte Carlo null distribution of the t statistic (observed t = {t}, df = {df}).",
+    "Echo detection — t({df}) = {t} for the two-sided comparison of accuracy. The unadjusted p = {p} appears under response bias in the original report."
+  ],
+  "edits": [
+    {
+      "original": "The track was played at half its original speed.",
+      "revision": "Playback speed was 50% of the original speed.",
+      "changed": 0,
+      "reason": "Both specify the same playback rate relative to the original."
+    },
+    {
+      "original": "The panel rejected recordings with clipping in both channels.",
+      "revision": "The panel rejected recordings with clipping in either channel.",
+      "changed": 1,
+      "reason": "Clipping confined to one channel now triggers rejection."
+    },
+    {
+      "original": "The room was empty except for the interviewer and the listener.",
+      "revision": "Only the interviewer and the listener were in the room.",
+      "changed": 0,
+      "reason": "The same two people were present and nobody else was there."
+    },
+    {
+      "original": "The stimulus set was intended for native speakers of Catalan.",
+      "revision": "The stimulus set was validated for native speakers of Catalan.",
+      "changed": 1,
+      "reason": "An intended audience is replaced with a claim of completed validation."
+    },
+    {
+      "original": "The gap between tones was drawn at random for each presentation.",
+      "revision": "A single gap between tones was drawn at random and used for every presentation.",
+      "changed": 1,
+      "reason": "The random draw is made once instead of being repeated for each presentation."
+    },
+    {
+      "original": "The conductor's gestures were outside the camera's field of view.",
+      "revision": "The camera's field of view excluded the conductor's gestures.",
+      "changed": 0,
+      "reason": "Both versions place the gestures outside the recorded view."
+    },
+    {
+      "original": "The annotation marks the onset of the final vowel.",
+      "revision": "The annotation marks the end of the final vowel.",
+      "changed": 1,
+      "reason": "The marker moves to the opposite boundary of the vowel."
+    },
+    {
+      "original": "Fourteen of the twenty listeners chose the live performance.",
+      "revision": "Of the twenty listeners, 70% chose the live performance.",
+      "changed": 0,
+      "reason": "Fourteen out of twenty is exactly seventy percent and the denominator is retained."
+    },
+    {
+      "original": "Listeners could replay a sentence twice after hearing it for the first time.",
+      "revision": "Each listener could hear a sentence up to three times in total.",
+      "changed": 0,
+      "reason": "Two optional replays plus the initial presentation give three possible hearings."
+    },
+    {
+      "original": "We report the frequency of the strongest harmonic.",
+      "revision": "We report the frequency of the highest harmonic.",
+      "changed": 1,
+      "reason": "Selection by amplitude becomes selection by frequency."
+    },
+    {
+      "original": "The threshold was estimated independently for each ear.",
+      "revision": "A common threshold was estimated for the two ears together.",
+      "changed": 1,
+      "reason": "Separate ear-specific estimates are replaced by a single pooled estimate."
+    },
+    {
+      "original": "The silent interval separated the warning tone from the start of the sentence.",
+      "revision": "There was a period of silence between the warning tone and the beginning of the sentence.",
+      "changed": 0,
+      "reason": "The silence occurs between the same two events."
+    },
+    {
+      "original": "The sample rate was 48 kHz throughout the session.",
+      "revision": "The recording was sampled at 48,000 samples per second for the entire session.",
+      "changed": 0,
+      "reason": "The rate is expressed in equivalent units for the same duration."
+    },
+    {
+      "original": "The audience rated the performance without seeing the musicians.",
+      "revision": "The audience rated the performance without knowing the musicians' names.",
+      "changed": 1,
+      "reason": "The restriction concerns identifying information in place of visual access."
+    },
+    {
+      "original": "The training clips came from speakers absent from the test material.",
+      "revision": "No speaker in the training clips appeared in the test material.",
+      "changed": 0,
+      "reason": "The training and test recordings have disjoint sets of speakers."
+    },
+    {
+      "original": "We used the recording booth exclusively for the calibration trials.",
+      "revision": "We conducted all the calibration trials in the recording booth.",
+      "changed": 1,
+      "reason": "A restriction on the use of the booth is replaced by a statement about the location of every calibration trial."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src 'self' data:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>QuillRatio · Research workspace</title><style>@@css@@</style></head>
+<body>
+<a href="#main" class="skip" data-t="skip"></a>
+<header><div class="bar">
+<a id="startPage" href="home.html" class="brand"><svg viewBox="0 0 42 42" width="35" fill="currentColor" aria-hidden="true"><path d="M6 34Q1 2 39 1L33 13L24 17L31 16Q23 31 10 32L29 9Q16 20 6 34Z"/><path d="M2 40Q10 24 29 9Q9 30 8 36L31 36L28 39Z"/></svg>QuillRatio</a>
+<label><span data-t="role"></span><select id="role"></select></label>
+<label><span data-t="language"></span><select id="lang"><option value="en" lang="en">English</option><option value="fr" lang="fr">Français</option><option value="ar" lang="ar" dir="rtl">العربية</option></select></label>
+</div></header>
+<div class="wrap">
+<p hidden id="fallback" data-t="fallback"></p>
+<nav id="nav"></nav>
+<main id="main" tabindex="-1">
+<details id="preferences"><summary data-t="prefs"></summary><p data-t="local"></p><div class="grid" id="options"></div></details>
+<div id="find" class="view">
+<section class="hero">
+<div><small data-t="pilot"></small><h1 data-t="start"></h1><p data-t="lead"></p></div>
+<svg viewBox="0 0 200 136" aria-hidden="true"><path d="M8 68 54 24 110 98 166 36M54 24 166 36 54 114 8 68" fill="none" stroke="#bab3ef" stroke-width="1.8"/><g fill="#ffe89e"><circle cx="8" cy="68" r="6"/><circle cx="54" cy="24" r="13"/><circle cx="110" cy="98" r="22"/></g><circle cx="54" cy="114" r="9" fill="#efaea3"/><circle cx="166" cy="36" r="28" fill="#c0f0df"/><path d="m151 37 10 10 19-22" fill="none" stroke="#244135" stroke-width="5"/></svg>
+<form id="searchForm" role="search"><label for="query" data-t="search"></label><div class="flex"><input id="query" type="text" dir="auto" maxlength="200" autocomplete="off"><button class="primary" data-t="show"></button><button id="demo" type="button" data-t="try"></button></div></form>
+</section>
+<div id="routesPlus" class="jump"></div>
+<label><span data-t="ranking"></span><select id="ranking"><option value="guided" data-t="guided"></option><option value="multi" data-t="multi"></option><option value="prior" data-t="prior"></option></select></label><small data-t="engineInfo"></small>
+<div class="panes"><section><h2 data-t="results"></h2><small data-t="reason"></small><small data-plus="limits" class="limitHint"></small><div id="results" aria-live="polite"></div><label><span data-t="browse"></span><select id="directory"></select></label></section>
+<section><h2 id="title" tabindex="-1" data-t="choose"></h2><div id="card" hidden>
+<button id="exitRoute" hidden data-plus="ownCase"></button><label id="miniBox"><input id="mini" type="checkbox"> <span data-t="mini"></span></label><small id="miniNotice" data-t="miniNotice" hidden></small>
+<label id="taskBox"><span data-t="prompt"></span><select dir="ltr" id="task"></select></label>
+<div id="localBox" class="localBox" hidden><strong data-plus="compact"></strong><p id="cardAction"></p><label><input id="briefOnly" type="checkbox"> <span data-plus="brief"></span></label><small data-plus="limit"></small></div>
+<label for="preview" data-t="preview"></label>
+<textarea readonly id="preview" rows="14"></textarea>
+<div class="flex"><button id="copy" data-t="copy" class="primary"></button><button id="download" data-t="save"></button></div><p id="status" role="status"></p><button id="returnPath" data-t="returnPath"></button>
+</div></section></div>
+</div>
+<section id="path" hidden class="view"><h1 data-t="path"></h1><p data-t="route"></p>
+<label><span data-t="field"></span><select id="discipline"></select></label><h2 data-t="case"></h2><div id="scenario"></div><small data-t="separate"></small><details open><summary data-plus="packetLabel"></summary><p style="white-space:pre-wrap" id="packet" lang="en" dir="ltr"></p></details><div id="steps"></div><button class="primary" id="saveSteps" data-t="sheet"></button></section>
+<section id="projects" hidden class="view"><h1 data-t="teach"></h1><p data-t="explain"></p><p id="projectRole"></p><div id="gallery" class="grid"></div><p><a id="openProjects" data-t="projects"></a></p></section>
+<section id="studio" hidden class="view"><h1 data-t="studio"></h1><p data-t="engonly"></p><p class="limitHint" data-plus="format"></p><p class="note" data-t="scope13"></p><p class="note" data-t="fixed"></p><p data-t="manualOnly"></p><label><span data-t="select"></span><textarea id="excerpt" lang="en" dir="ltr" rows="5" maxlength="850"></textarea></label>
+<div class="flex"><button id="loadTest" data-t="try"></button><button id="map" data-t="map" class="primary"></button></div><p id="mapping" role="status"></p><small data-t="tokens"></small><p dir="ltr" id="tokens"></p><fieldset hidden id="assign"><legend data-t="assign"></legend><div class="grid" id="assignments"></div></fieldset>
+<label><span data-t="location"></span><input id="location" dir="auto" maxlength="140"></label><p data-t="manual"></p><small data-t="locator"></small>
+<div class="grid" dir="ltr"><label>t<input id="stat" maxlength="18"></label><label>df<input id="df" maxlength="4"></label><label>p<input id="p" maxlength="18"></label></div>
+<label><input type="checkbox" id="checkedSource"> <span data-t="sameTest"></span></label><button id="confirm" data-t="confirm"></button><p id="decision" role="status"></p><button id="holdFile" data-plus="deferFile" hidden></button><button id="saveCheck" hidden data-t="save"></button>
+<hr><h2 data-t="scan"></h2><p data-t="extraction"></p><label><span data-t="tableCsv"></span><textarea id="csv" dir="ltr" rows="3">source,metric,value,level,low,high</textarea></label>
+<label><span data-t="report"></span><textarea id="report" dir="ltr" rows="3"></textarea></label>
+<div class="flex"><button id="sampleCSV" data-t="try"></button><button id="scan" data-t="scan"></button><button disabled id="exportCSV" data-t="save"></button></div>
+<pre id="scanResult" role="status" dir="ltr"></pre>
+<h2 data-t="matrix"></h2><p data-t="counts"></p><div id="matrix" class="grid" dir="ltr"></div><button id="calc" data-t="calculate"></button><pre id="metrics" role="status" dir="ltr"></pre>
+<button id="manuscript" data-t="reviewPrompt"></button></section>
+<section id="edits" hidden class="view"><h1 data-t="edits"></h1><p class="note" data-plus="words"></p><details><summary data-plus="details"></summary><p data-t="caution"></p></details>
+<div class="grid"><label><span data-t="original"></span><textarea dir="auto" id="a" rows="6"></textarea></label><label><span data-t="revision"></span><textarea dir="auto" id="b" rows="6"></textarea></label></div>
+<label><span data-t="locks"></span><textarea id="locks" rows="2" dir="auto"></textarea></label><div class="flex"><button id="loadEdit" data-t="try"></button><button id="compare" class="primary" data-t="check"></button></div>
+<div lang="en" dir="ltr" id="comparison" role="status"></div><label><span data-t="judgment"></span><textarea required id="judgment" dir="auto"></textarea></label><button id="saveEdit" data-t="save" disabled></button></section>
+<section id="review" hidden class="view"><h1 data-t="review"></h1><p data-t="rater"></p><p data-t="explainKey"></p><small data-t="newRating"></small><p class="note" data-t="scale"></p>
+<form id="rating"><label><span data-t="code"></span><input id="code" maxlength="16" dir="ltr" placeholder="R-01" required pattern="[A-Za-z0-9\-]{2,16}"></label><div class="grid" id="criteria"></div>
+<label><input type="checkbox" id="critical"> <span data-t="critical"></span></label>
+<label><span data-t="note"></span><textarea id="note" dir="auto" rows="3" maxlength="350"></textarea></label><div class="flex"><button class="primary" data-t="save"></button><button type="reset" data-t="clear"></button></div><p id="formStatus" role="status"></p></form></section>
+<section id="help" hidden class="view"><h1 data-t="tutorial"></h1><p data-t="how1"></p><button data-t="try" id="sample"></button><h2 data-t="case"></h2><p data-t="how2"></p><div class="flex"><button data-t="choice1" id="wrong"></button><button data-t="choice2" id="right"></button></div><p id="feedback" role="status"></p><p data-t="how3"></p><p data-t="guard"></p><p data-t="local"></p></section>
+</main>
+<footer><div class="flex"><button id="reset" data-t="reset"></button><a id="docs" data-t="docs"></a><a href="finder.html" data-t="classic"></a><a href="results.html" data-t="metrics"></a></div><p data-t="draft"></p><a href="citation/index.html" data-t="pending"></a><p role="status" id="exportStatus"></p><bdi>QuillRatio 1.0.0 · Mohammed Rahmouni-Hassani</bdi></footer></div>
+<script>@@js@@</script></body></html>

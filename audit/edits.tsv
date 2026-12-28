@@ -1,0 +1,40 @@
+1	Sediment cores yielded no evidence of a fire before 1600.	Sediment cores showed that no fire occurred before 1600.	An absence of evidence became evidence of absence.
+0	The median wait fell from 12 days to 9 days.	The median wait decreased by 3 days from a baseline of 12 days.	The statistic, baseline and absolute reduction are identical.
+0	Two independent readers classified each image.	Each image was classified independently by two readers.	The passive construction preserves the readers' number and independence.
+1	Cities with more tree cover had lower summer temperatures.	Greater tree cover reduced summer temperatures in cities.	An observed association became a causal effect.
+0	Fewer than 5% of respondents skipped both questions.	The proportion of respondents who left both questions unanswered was below 5%.	Both versions describe the same strict upper bound and joint event.
+1	The detector flagged particles with diameters above 10 micrometres.	The detector flagged particles at least 10 micrometres in diameter.	The revision includes the boundary value.
+1	Only participants who completed training received a certificate.	All participants who completed training received a certificate.	A necessary condition became a sufficient condition.
+0	We excluded samples that had thawed more than once.	Samples that had thawed at least twice were excluded.	Thaw counts are whole numbers, so the exclusion criteria coincide.
+1	Across plots, the mean yield was 4 tonnes per hectare.	The median yield across plots was 4 tonnes per hectare.	The median replaced the arithmetic mean.
+0	The nest survey ran from April through June, inclusive.	The nest survey covered April, May and June.	The same three full months are specified.
+1	The intervention reduced the dropout rate by 8 percentage points.	The dropout rate fell by 8% under the intervention.	An absolute difference became a relative reduction.
+0	The instrument sampled the signal at 2 kHz.	The instrument collected 2,000 signal samples per second.	The sampling frequencies are numerically equivalent.
+0	The model underestimated rainfall in coastal regions but overestimated it inland.	Inland rainfall was overpredicted, whereas coastal rainfall was underpredicted.	Reordering preserves both regional error directions.
+1	After adjustment for age, the association was weaker.	The association weakened as participants aged.	Statistical adjustment became a longitudinal change.
+1	The error rate was twice as high in group A as in group B.	Group B had twice the error rate of group A.	The comparison reverses the reference group.
+0	We found no statistically significant difference between the treatments.	The observed difference between treatments did not reach statistical significance.	The revision retains the inferential finding without claiming equivalence.
+0	Each interview lasted approximately half an hour.	Interviews lasted about 30 minutes each.	The duration and approximation apply to each interview.
+1	At least one manuscript omits the final stanza.	Exactly one manuscript lacks the final stanza.	A lower bound became an exact count.
+1	The temperature peaked 30 minutes after the reaction began.	The temperature remained at its peak for 30 minutes.	Time to peak became time at peak.
+0	Wind speed accounted for one quarter of the variance in output.	Wind speed explained 25% of the variability in output.	The proportion of variance explained remains the same.
+1	The model was evaluated on images from a second hospital.	Images from a second hospital were used to train the model.	The external dataset changed from evaluation to training.
+0	We measured salinity before adding the dye.	The dye was added after we measured salinity.	The temporal order is unchanged.
+0	Only one of the eight bridges showed visible cracking.	Seven of the eight bridges showed no visible cracking.	The complementary counts describe the same visual finding.
+1	The decline was evident in adults but not in adolescents.	The decline was evident in both adults and adolescents.	The finding was extended to a subgroup where it was not observed.
+0	The authors attributed the discrepancy to rounding.	In the authors' view, rounding accounted for the discrepancy.	The explanation remains attributed to the authors.
+1	The 95% confidence interval for the slope ranged from −0.2 to 0.6.	The slope had a 95% confidence interval of 0.2 to 0.6.	The lower bound changed sign, excluding zero.
+1	No more than two sites lacked public transport.	Fewer than two sites had no public transport.	The revision rules out exactly two sites.
+0	Each archived letter was written in either French or German, but not both.	Every letter in the archive was written in exactly one of two languages, French and German.	The same two languages and exclusive choice are preserved.
+1	The material may become brittle under repeated loading.	Repeated loading makes the material brittle.	A possibility became a categorical claim.
+0	A one-unit rise in pH corresponded to a 10% drop in yield.	A 10% decrease in yield was associated with a one-unit increase in pH.	The direction, magnitude and associational language are preserved.
+0	Students could use a calculator only during the second section.	Calculator use was restricted to the second section of the test.	The permission is restricted to the same section.
+1	The interviews included 30 teachers from six schools in total.	We interviewed 30 teachers at each of six schools.	A pooled count became a per-school count.
+0	We estimated the slope using ordinary least squares.	Ordinary least squares was used to estimate the slope.	The estimator and its target remain unchanged.
+1	The satellite revisited each site every other day.	The satellite revisited each site twice a day.	The revisit interval changed from two days to half a day.
+1	The stars appeared brighter at shorter wavelengths.	The stars appeared brighter at longer wavelengths.	The wavelength trend is reversed.
+0	The primary analysis omitted records with missing dates.	Records without dates were left out of the main analysis.	The same records were excluded from the same analysis.
+0	The samples were stored at 4 °C for 48 hours.	We kept the samples at 4 °C for two days.	The temperature and elapsed storage time are identical.
+1	The classifier detected 90% of confirmed cases.	Of the cases the classifier flagged, 90% were confirmed.	Sensitivity became positive predictive value.
+1	Estimates for the largest islands were precise.	Even for the largest islands, the estimates were imprecise.	The revision reverses the reported precision for the largest islands.
+0	Rainfall and slope were both included as covariates.	The analysis used slope and rainfall as covariates.	The same two covariates are retained without excluding others.

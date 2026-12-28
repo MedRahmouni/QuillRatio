@@ -1,0 +1,166 @@
+S01|Turn a recurring problem into a question you can investigate.|discover problem brainstorm topic
+S02|Test whether a theory holds in a different setting.|adapt framework theory application
+S03|Investigate unexpected results and rule out simple errors.|outliers surprising anomalies
+S04|Bring community perspectives into the research agenda.|participatory engagement stakeholders
+S05|Generate feasible research ideas within time and resource limits.|brainstorm topics low budget research ideas
+S06|Compare candidate projects by value, risk and feasibility.|choose research topic prioritize ideas
+S07|Find gaps in the literature and turn them into focused research opportunities.|find research gap missing evidence understudied areas
+S08|Identify the closest prior work and compare it with your project.|similar studies nearest competitors
+S09|Test whether your proposed contribution is genuinely new.|novel original originality novelty
+S10|Explain what a replication could settle and why it matters.|repeat reproduce replication study
+S11|State who benefits from your research and what it changes.|significance contribution impact
+S12|Expand a search with synonyms and subject headings.|keywords thesaurus mesh terms
+S13|Build and test database-specific search strings.|boolean pubmed scopus search query database search strategy
+S14|Follow references and citing papers to extend a search.|snowball backward forward references
+S15|Find relevant reports, theses and unpublished evidence.|gray grey literature policy documents
+S16|Update searches and track what changed between runs.|alerts search update
+S17|Plan a systematic review from scope through synthesis.|systematic literature review protocol prisma scoping review
+S18|Apply inclusion criteria consistently across candidate studies.|screen titles abstracts inclusion exclusion
+S19|Design extraction fields and record evidence with traceable sources.|extract data papers tables
+S20|Identify risks of bias and their effect on your conclusions.|risk of bias critical appraisal
+S21|Decide whether and how to combine numerical findings.|meta analysis pooling heterogeneity
+S22|Connect themes across studies while preserving differences.|qualitative synthesis thematic synthesis
+S23|Narrow a broad topic into a clear, answerable research question.|formulate research question pico refine question
+S24|Define a testable prediction and what would refute it.|hypotheses hypothesis null alternative
+S25|Specify the exact quantity or effect you want to estimate.|target treatment effect estimand
+S26|Clarify a construct and distinguish it from neighboring ideas.|define construct operational definition
+S27|Choose a study design that fits your question and constraints.|methodology choose study design
+S28|Choose how to recruit or select a representative sample.|sampling selection recruitment
+S29|Check whether a measure captures the intended construct.|survey reliability validity questionnaire
+S30|Identify confounders and assumptions behind a causal claim.|causality dag confounding causal inference
+S31|Plan interviews and a transparent approach to interpretation.|qualitative research interview focus groups coding
+S32|Connect numerical and qualitative evidence in one study.|mixed methods triangulation
+S33|Assess the provenance, context and limits of historical evidence.|archive primary source history archival letters
+S34|Select a comparator that makes the contrast meaningful.|control group baseline placebo
+S35|Plan assignment to groups and protect allocation integrity.|randomization randomisation allocation
+S36|Connect sample size to the precision your decision needs.|sample size power calculation participants
+S37|Design comparisons that separate main effects from interactions.|factorial experiment interaction
+S38|Keep training and evaluation data independent.|data leakage machine learning train test split cross validation
+S39|Set criteria for proceeding, adapting or stopping after a pilot.|feasibility pilot go no go
+S40|Map an argument into premises, warrants and conclusions.|logical argument philosophy premises
+S41|Find competing explanations and evidence that distinguishes them.|alternative explanations rivals
+S42|Test which assumptions drive a result.|sensitivity analysis robustness checks
+S43|Inspect each step of a proof for hidden assumptions or gaps.|math mathematical proof theorem counterexample
+S44|Match the strength of a claim to the evidence available.|overclaim overstatement cautious interpretation
+S45|Check whether each citation supports the claim beside it.|verify references citation accuracy citation support
+S46|Resolve contribution, credit and author-order questions.|credit author order coauthor authorship
+S47|Plan responsible access, storage and sharing of research data.|data management plan privacy consent
+S48|Identify missing reporting details before submission.|reporting guidelines transparency checklist
+S49|Set appropriate limits and disclosure for AI-assisted research.|research ai ethics chatgpt disclosure
+S50|Break a project into milestones with dependencies and deadlines.|timeline gantt schedule project plan
+S51|Estimate project costs and decide where resources matter most.|grant budget resources costs
+S52|Organize files, versions and instructions for a reproducible project.|folder structure repository version control
+S53|Prepare an agenda and turn supervisor feedback into actions.|supervisor meeting phd advisor
+S54|Transfer project knowledge, files and unresolved decisions.|handoff onboarding successor
+W01|Map each paragraph to the paper’s central argument.|paper outline structure reverse outline
+W02|Give a paragraph one clear purpose and a strong topic sentence.|rewrite paragraph topic sentence
+W03|Adapt the language and detail to your intended readers.|lay summary plain language non specialist
+W04|Draft from supplied evidence while tracking unsupported claims.|write from notes evidence draft
+W05|Connect ideas smoothly across sentences and sections.|flow transitions coherence cohesion
+W06|Create precise, informative titles that match your study.|paper title headline
+W07|Shape your findings into a clear abstract that fits the journal’s word limit.|write abstract improve abstract shorten abstract structured summary
+W08|Build a coherent abstract without section headings.|unstructured abstract narrative abstract
+W09|Choose discoverable keywords and write short summaries.|keywords highlights indexing
+W10|Open the introduction with a compelling reason for the study.|write introduction background hook
+W11|Explain what remains unknown and why it matters.|write gap statement introduction
+W12|Position your study within the relevant theoretical debate.|theoretical conceptual framework
+W13|State the contribution without overstating novelty.|contribution statement
+W14|Write objectives and hypotheses that match the analysis.|write aims objectives hypotheses
+W15|Organize related work around themes and debates.|write literature review related work
+W16|Explain disagreements across published findings.|contradictory inconsistent literature
+W17|Paraphrase accurately while keeping sources visible.|paraphrasing plagiarism attribution
+W18|Compare your approach directly with earlier work.|compare prior studies
+W19|Describe the study setting, design and selection process.|write methods methodology section
+W20|Document exclusions, cleaning and preparation of data.|preprocessing missing data cleaning
+W21|Describe analyses clearly enough for readers to evaluate them.|statistical methods analysis plan
+W22|Report software, environments and computational steps.|software versions computational reproducibility
+W23|Describe qualitative sampling, coding and researcher position.|write qualitative methods reflexivity
+W24|Account for participants at each stage of the study.|dropouts attrition participant flow
+W25|Report effect sizes and uncertainty in interpretable units.|write results confidence intervals effect size
+W26|Explain inconclusive results without claiming equivalence.|non significant null results
+W27|Report secondary analyses and distinguish exploratory work.|subgroup sensitivity analyses
+W28|Connect qualitative themes to supporting excerpts.|write themes quotes qualitative results
+W29|Open the discussion with a calibrated interpretation of findings.|write discussion section
+W30|Separate possible mechanisms from demonstrated explanations.|mechanism interpretation
+W31|Explain how each limitation affects interpretation.|write limitations weaknesses
+W32|Translate findings into appropriately bounded recommendations.|implications practice policy recommendations
+W33|Close the paper with a clear answer and remaining uncertainty.|write conclusion
+W34|Edit a passage while retaining the author’s voice and terminology.|preserve my voice sound like me tone style
+W35|Cut unnecessary words while preserving meaning and nuance.|shorten concise reduce word count
+W36|Make terminology, symbols and abbreviations consistent.|acronyms terminology consistency
+W37|Check that a translation preserves the original claims.|translate translation bilingual
+W38|Improve sentence clarity, grammar and precision.|proofread proofreading grammar polish language
+W39|Compare drafts for subtle changes in meaning, scope or certainty.|compare drafts meaning changed revision drift
+W40|Choose a chart or table that fits the comparison.|visualization plot graph chart choice
+W41|Write captions that explain panels, units and uncertainty.|figure caption legend
+W42|Clarify tables with labels, units and explanatory notes.|table footnotes
+W43|Describe a figure for readers using assistive technology.|alt text alternative text image accessibility
+W44|Check visual scales, labels and comparisons for distortion.|misleading charts axes graph integrity
+W45|Compare journals by audience, scope and submission requirements.|choose journal submit paper where publish venue
+W46|Check that every required submission item is ready.|submission checklist journal requirements
+W47|Draft an editor cover letter grounded in the manuscript.|journal cover letter editor
+W48|Prepare accurate ethics, funding and conflict statements.|conflict of interest declaration ethics funding
+W49|Describe where and how readers can access data and code.|data availability statement code
+W50|Group reviewer comments by issue, priority and dependency.|organize reviewer comments triage
+W51|Respond to each reviewer with a clear answer and traceable change.|reply to reviewers respond reviewer comments rebuttal letter peer review response
+W52|Disagree respectfully with a reviewer using evidence.|push back reviewer disagreement
+W53|Check that promised revisions appear throughout the paper.|verify revisions reviewer changes
+W54|Summarize major changes for the editor on resubmission.|resubmit revision letter
+W55|Plan a thesis around one coherent contribution.|dissertation outline thesis structure
+W56|Develop a proposal linking aims, methods and feasibility.|grant proposal research proposal funding application
+W57|Build a literature chapter around the thesis question.|thesis literature chapter
+W58|Document the choices behind a thesis methodology.|dissertation methods chapter
+W59|Connect findings across chapters into one discussion.|thesis synthesis chapters
+W60|Prepare concise answers to likely defense questions.|prepare thesis defense viva defence
+T01|Explain a difficult concept at three levels of depth.|explain concept simply understand beginners
+T02|Find missing foundations before introducing new material.|prior knowledge prerequisites
+T03|Teach through analogy and show where it breaks down.|metaphor analogy examples
+T04|Demonstrate a process with explicit reasoning at each step.|worked example step by step
+T05|Build practice questions that strengthen recall over time.|study flashcards revision quiz me active recall spaced repetition
+T06|Use questions to locate where reasoning goes off course.|socratic tutoring diagnostic questions
+T07|Get one hint at a time while keeping the solution yours.|homework stuck hints without answer
+T08|Uncover and correct a common misunderstanding.|misconception confusion
+T09|Practice by teaching a concept back in your own words.|teach back feynman
+T10|Practice decisions when evidence is incomplete.|uncertainty probability reasoning
+T11|Write measurable learning outcomes for a lesson or course.|learning objectives outcomes
+T12|Connect objectives, classroom activities and assessment.|align teaching curriculum
+T13|Sequence course topics, practice and assessments.|course syllabus curriculum schedule
+T14|Offer different ways to engage with the same learning goals.|inclusive teaching accessible course
+T15|Turn course feedback into specific improvements.|course evaluations student surveys
+T16|Plan an interactive class with questions and short activities.|lesson plan lecture active learning
+T17|Turn a lecture into a sequence of purposeful slides.|presentation powerpoint slide deck
+T18|Build a seminar around a case and discussion questions.|case study discussion seminar
+T19|Plan a hands-on workshop with checkpoints and feedback.|practical workshop lab session
+T20|Make handouts readable and accessible across formats.|worksheet accessible handout
+T21|Balance assessment coverage across learning outcomes.|exam blueprint assessment plan
+T22|Create multiple-choice questions with plausible distractors.|mcq multiple choice quiz questions
+T23|Design open questions that reveal how learners reason.|essay exam open ended questions
+T24|Assess learning through a realistic task or project.|authentic assessment assignment design
+T25|Identify ambiguous, unfair or misaligned exam items.|exam audit test quality
+T26|Build a grading rubric with observable criteria and clear performance levels.|grading rubric marking scheme scoring criteria
+T27|Help graders apply the same standards consistently.|inter rater grading calibration
+T28|Give actionable feedback that guides a learner’s next attempt.|student feedback formative comments
+T29|Structure constructive peer feedback in the classroom.|student peer review workshop
+T30|Check feedback for uneven standards and assumptions.|fairness bias grading feedback
+T31|Clarify expectations between supervisor and researcher.|mentoring supervision contract
+T32|Help new researchers join a project with confidence.|onboard lab induction
+T33|Run a research meeting with clear decisions and follow-up.|lab group meeting facilitation
+T34|Help a stalled research project regain direction.|project stuck rescue delayed
+T35|Gradually transfer research decisions to a mentee.|research independence mentoring
+T36|Narrow a thesis to a manageable scope.|thesis scope narrow dissertation
+T37|Rehearse a proposal presentation and anticipate questions.|proposal defense rehearsal
+T38|Coach a student through revising a thesis chapter.|chapter feedback coaching
+T39|Run a mock thesis defense with follow-up questions.|mock defense simulation viva practice
+T40|Plan the final steps toward thesis submission.|finish dissertation thesis completion
+T41|Read a paper by rebuilding its argument from evidence.|understand paper critical reading
+T42|Question the methods behind a published result.|critique methodology journal article
+T43|Practice reading charts and interpreting uncertainty.|read graphs figures interpret chart
+T44|Lead a discussion around competing interpretations of evidence.|debate evidence discussion
+T45|Run a journal club focused on whether results could replicate.|journal club replication
+T46|Set clear rules for AI use in a course or assignment.|ai policy course classroom chatgpt rules
+T47|Teach learners to check AI answers against reliable sources.|hallucination fact check ai output
+T48|Practice crediting sources and distinguishing borrowed ideas.|teach citation plagiarism attribution
+T49|Assess how students developed their work across drafts.|process assessment portfolio
+T50|Guide students in explaining their use of AI.|student ai disclosure reflection
+quillratio|Compare selected numerical claims with one supplied analysis. Check simple two-sided t reports for consistency.|verify results p values t test statistics numerical errors check numbers
+quillratio-review|Review a manuscript for unsupported claims and prioritize revisions.|peer review my manuscript referee paper review pre submission

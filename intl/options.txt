@@ -1,0 +1,44 @@
+level
+beginner|Beginner|Débutant|مبتدئ|T01 T04 S23
+intermediate|Intermediate|Intermédiaire|متوسط|S27 S20 W15
+advanced|Advanced|Avancé|متقدم|S42 S25 S41
+method
+quant|Quantitative|Quantitatif|كمي|S36 S25 W25
+qual|Qualitative|Qualitatif|نوعي|S31 W28 W23
+mix|Mixed methods|Méthodes mixtes|مختلط|S32 S22
+exp|Experimental|Expérimental|تجريبي|S34 S35 S37
+comp|Computational|Calcul scientifique|حاسوبي|S38 S52 W22
+hist|Historical|Historique|تاريخي|S33 S40
+theory|Theoretical|Théorique|نظري|S02 S43
+stage
+explore|Explore|Explorer|استكشاف|S01 S07 S06
+design|Design|Concevoir|تصميم|S27 S28 S36
+analyze|Analyze|Analyser|تحليل|S25 S42 W21
+write|Draft|Rédiger|كتابة|W01 W04 W07
+revise|Revise|Réviser|مراجعة|W39 W51 W35
+teaching|Teach|Enseigner|تدريس|T16 T11 T26
+aim
+question|Choose a question|Choisir une question|اختيار سؤال|S23 S07
+assess|Assess evidence|Évaluer les preuves|تقييم الأدلة|S20 S45 S44
+improve|Improve writing|Améliorer la rédaction|تحسين الكتابة|W34 W35 W39
+lesson|Prepare a lesson|Préparer un cours|إعداد درس|T16 T11 T14
+evaluate|Evaluate learning|Évaluer les acquis|تقييم التعلم|T26 T12 T28
+submit|Submit work|Soumettre un travail|تقديم العمل|W45 W46 W47
+output
+list|Checklist|Liste de contrôle|قائمة تحقق|W46
+outline|Outline|Plan|مخطط|W01
+table|Evidence table|Tableau des preuves|جدول الأدلة|S19
+protocol|Protocol|Protocole|بروتوكول|S17
+plan|Lesson plan|Plan de cours|خطة درس|T16
+memo|Review memo|Rapport de lecture|تقرير مراجعة|quillratio-review
+resources
+noData|No data yet|Sans données|لا بيانات بعد|S05
+abstract|Abstracts only|Résumés seuls|ملخصات فقط|S07
+small|Small sample|Petit échantillon|عينة صغيرة|S36
+public|Public sources only|Sources publiques uniquement|مصادر عامة فقط|S15
+time|Limited time|Temps limité|وقت محدود|S50
+cpu|Limited computing|Calcul limité|موارد حوسبة محدودة|S51
+fluency
+new|First session|Première séance|الجلسة الأولى|
+regular|Regular use|Usage régulier|استخدام منتظم|
+expert|Experienced|Expérimenté|متمرس|

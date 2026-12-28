@@ -1,0 +1,54 @@
+Classification
+Chest radiograph triage|240 patients contributed 960 images|240 patients|960 patients|240 test patients
+Retinal referral|The split was at patient level within one clinic|internal validation|external validation|prospective validation
+Melanoma screening|The endpoint was biopsy positivity|biopsy positivity|survival|treatment response
+Mammographic recall|Threshold selection used the test outcomes|exploratory threshold assessment|independent threshold validation|validation of a prespecified threshold
+Brain lesion detection|Sensitivity was computed per lesion|lesion sensitivity|patient sensitivity|scan sensitivity
+Lung nodule triage|Evaluation used a case-control sample|case-control evaluation|population screening evaluation|prospective screening evaluation
+Ultrasound classification|Three readers labeled images by consensus|consensus labels|histology labels|single-reader labels
+OCT referral|Only adults were eligible|adult referral|pediatric referral|all-age referral
+Segmentation
+Liver contours|Scores were averaged equally across volumes|macro averaging|pooled voxels|slice weighting
+Glioma masks|Only enhancing tumor was annotated|enhancing tumor|whole tumor|edema
+Renal masks|Empty reference masks were excluded|nonempty reference masks|all masks|only empty masks
+Cardiac MRI|Contours covered end diastole alone|end diastole|end systole|the full cardiac cycle
+Prostate boundaries|Distances used voxel coordinates without spacing conversion|voxel distances|millimeter distances|centimeter distances
+Retinal vessels|Graders evaluated the central field only|central field segmentation|full field segmentation|peripheral segmentation
+Pancreatic contours|Test masks received manual corrections|assisted segmentation|fully automatic segmentation|unassisted segmentation
+Airway segmentation|All scans used one scanner model|single-model evaluation|cross-scanner validation|multi-vendor evaluation
+ML methodology
+Feature selection|All subjects including test subjects informed feature selection|selection before splitting|training-only selection|nested selection
+Traffic forecasting|Rows were randomly split across dates|random splitting|forward validation|future-only testing
+Sentiment classification|Only the best of ten seeds was retained|best-seed performance|mean across seeds|median across seeds
+Speech recognition|Speakers appeared in both partitions|shared-speaker evaluation|speaker-independent testing|new-speaker testing
+Recommendation|Only warm users were included|warm users|cold-start users|new users
+Language identification|The baseline had one trial and our model had twenty|unequal tuning budgets|matched budgets|identical hyperparameter searches
+Document retrieval|Candidates were restricted to English documents|English retrieval|multilingual retrieval|cross-language transfer
+Image retrieval|Evaluation reused the tuning set|development performance|independent performance|unseen-data performance
+Statistics
+Repeated visits|The endpoint was averaged per person before inference|person-level means|visit-level analysis|first visits only
+Education intervention|Classes were assigned by convenience|nonrandom allocation|random allocation|concealed randomization
+Hospital costs|The estimand was the difference in arithmetic means|mean difference|median difference|geometric mean ratio
+Missing outcomes|Only participants with complete observations entered analysis|complete cases|multiple imputation|all enrolled participants
+Exploratory subgroup|The subgroup was defined after seeing outcomes|post hoc analysis|prespecified analysis|preregistered primary analysis
+Diet survey|Sampling weights were omitted|unweighted estimates|weighted estimates|poststratified estimates
+Trial follow-up|The analysis used only protocol adherents|adherent participants|intention-to-treat analysis|all randomized participants
+Scale reliability|One rating was collected per participant|single ratings|repeated ratings|longitudinal reliability
+Clinical prediction
+Readmission|Follow-up ended at 30 days|30-day risk|90-day risk|annual risk
+Sepsis score|Calibration was assessed only by a plot|visual calibration assessment|estimated calibration slope|formal recalibration
+Stroke prognosis|The target was in-hospital death|in-hospital mortality|one-year mortality|functional independence
+Neonatal risk|Data came from one tertiary center|tertiary-center evaluation|community validation|national validation
+Falls prediction|A discharge variable informed an admission prediction|retrospective assessment|admission-ready prediction|real-time admission deployment
+Kidney injury|Records were collected retrospectively|retrospective evidence|prospective evidence|interventional evidence
+Cardiology triage|No decision curve was calculated|discrimination assessment|demonstrated net benefit|proven clinical utility
+Emergency admissions|Validation used a later period at the same site|temporal validation|geographic validation|multi-hospital validation
+General research
+Forest monitoring|Sampling covered summer only|summer observations|annual observations|winter observations
+Workplace survey|Outcomes were self-reported|self-reported performance|observed performance|objective productivity
+Urban air quality|The comparison used observational records|an observed association|a causal effect|a randomized effect
+Reading comprehension|The study included university students only|university students|schoolchildren|all ages
+Marine ecosystems|Sampling covered shallow reefs|shallow reefs|deep reefs|all marine habitats
+Housing survey|Respondents were volunteers|volunteer respondents|a probability sample|a census
+Battery endurance|Tests used a fixed laboratory temperature|laboratory endurance|field endurance|all-weather endurance
+Museum attendance|Only online bookings were counted|online bookings|all visitors|walk-in visits

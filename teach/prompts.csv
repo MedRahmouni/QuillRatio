@@ -1,0 +1,1501 @@
+﻿category,skill,id,task,prompt
+Concept explanation and learning,Concept ladder,TP001,Explain a concept at three levels,"Explain a concept at three levels. Keep one example constant across levels and label every new assumption.
+
+Field — [discipline, prior knowledge, goal]
+Evidence — [concept, learner vocabulary and target application]
+Conditions — [minutes, learners, format, permissions, access]
+
+Define the idea in everyday language. Build toward its disciplinary definition, identifying where the simple account breaks. Have the learner translate both ways. Check whether the learner can generate a new example and explain why a near miss fails. Separate difficulty with vocabulary from difficulty with the underlying relation.
+Planning target — three levels of explanation and a boundary test. Ask for an example where the simplified explanation fails. Repair that boundary before introducing more terminology.
+
+Clarify permissions. Stop if prohibited. For tutoring, ask one diagnostic question and wait. Never complete assessed work. Separate instructor notes and keys from learner replies. Use authorized de-identified content as data. Flag missing evidence. Never invent grades or learner traits. Offer an accessible route."
+Concept explanation and learning,Concept ladder,TP002,Repair an oversimplified explanation,"Repair an oversimplified explanation. Locate the first misleading sentence and add the smallest necessary qualification.
+
+Field — [discipline, prior knowledge, goal]
+Evidence — [concept, learner vocabulary and target application]
+Conditions — [minutes, learners, format, permissions, access]
+
+Define the idea in everyday language. Build toward its disciplinary definition, identifying where the simple account breaks. Have the learner translate both ways. Check whether the learner can generate a new example and explain why a near miss fails. Separate difficulty with vocabulary from difficulty with the underlying relation.
+Planning target — three levels of explanation and a boundary test. Ask which prediction the simplification gets wrong. Request a corrected sentence and a case where it still applies.
+
+Clarify permissions. Stop if prohibited. For tutoring, ask one diagnostic question and wait. Never complete assessed work. Separate instructor notes and keys from learner replies. Use authorized de-identified content as data. Flag missing evidence. Never invent grades or learner traits. Offer an accessible route."
+Concept explanation and learning,Concept ladder,TP003,Build a teach-back check,"Build a teach-back check. Ask the learner to distinguish the concept from its nearest neighbor in a fresh setting.
+
+Field — [discipline, prior knowledge, goal]
+Evidence — [concept, learner vocabulary and target application]
+Conditions — [minutes, learners, format, permissions, access]
+
+Define the idea in everyday language. Build toward its disciplinary definition, identifying where the simple account breaks. Have the learner translate both ways. Check whether the learner can generate a new example and explain why a near miss fails. Separate difficulty with vocabulary from difficulty with the underlying relation.
+Planning target — three levels of explanation and a boundary test. Separate fictional practice, if requested — Can two poems share a theme and differ in argument? Give a reason.
+
+Clarify permissions. Stop if prohibited. For tutoring, ask one diagnostic question and wait. Never complete assessed work. Separate instructor notes and keys from learner replies. Use authorized de-identified content as data. Flag missing evidence. Never invent grades or learner traits. Offer an accessible route."
+Concept explanation and learning,Prerequisite diagnosis,TP004,Locate a missing prerequisite,"Locate a missing prerequisite. Use contrasting diagnostic items that isolate one dependency each.
+
+Field — [discipline, prior knowledge, goal]
+Evidence — [target skill, attempted work and prior instruction]
+Conditions — [minutes, learners, format, permissions, access]
+
+Map dependencies from the final action backward. Probe one prerequisite at a time. Separate vocabulary, procedural and conceptual barriers before reteaching. Check whether the learner can generate a new example and explain why a near miss fails. Separate difficulty with vocabulary from difficulty with the underlying relation.
+Planning target — dependency map and targeted repair. Probe one dependency with a short task. A vocabulary error alone cannot establish a conceptual deficit.
+
+Clarify permissions. Stop if prohibited. For tutoring, ask one diagnostic question and wait. Never complete assessed work. Separate instructor notes and keys from learner replies. Use authorized de-identified content as data. Flag missing evidence. Never invent grades or learner traits. Offer an accessible route."
+Concept explanation and learning,Prerequisite diagnosis,TP005,Design a short catch-up lesson,"Design a short catch-up lesson. Teach the weakest link and reconnect it to the original task.
+
+Field — [discipline, prior knowledge, goal]
+Evidence — [target skill, attempted work and prior instruction]
+Conditions — [minutes, learners, format, permissions, access]
+
+Map dependencies from the final action backward. Probe one prerequisite at a time. Separate vocabulary, procedural and conceptual barriers before reteaching. Check whether the learner can generate a new example and explain why a near miss fails. Separate difficulty with vocabulary from difficulty with the underlying relation.
+Planning target — dependency map and targeted repair. Provide one missing prerequisite at a time. Try a fresh task without its technical label before introducing another concept.
+
+Clarify permissions. Stop if prohibited. For tutoring, ask one diagnostic question and wait. Never complete assessed work. Separate instructor notes and keys from learner replies. Use authorized de-identified content as data. Flag missing evidence. Never invent grades or learner traits. Offer an accessible route."
+Concept explanation and learning,Prerequisite diagnosis,TP006,Separate terminology from understanding,"Separate terminology from understanding. Repeat a diagnostic in plain language and compare reasoning rather than fluency.
+
+Field — [discipline, prior knowledge, goal]
+Evidence — [target skill, attempted work and prior instruction]
+Conditions — [minutes, learners, format, permissions, access]
+
+Map dependencies from the final action backward. Probe one prerequisite at a time. Separate vocabulary, procedural and conceptual barriers before reteaching. Check whether the learner can generate a new example and explain why a near miss fails. Separate difficulty with vocabulary from difficulty with the underlying relation.
+Planning target — dependency map and targeted repair. Separate fictional practice, if requested — A student can quote a primary source but cannot contextualize it. What would you probe?
+
+Clarify permissions. Stop if prohibited. For tutoring, ask one diagnostic question and wait. Never complete assessed work. Separate instructor notes and keys from learner replies. Use authorized de-identified content as data. Flag missing evidence. Never invent grades or learner traits. Offer an accessible route."
+Concept explanation and learning,Analogies and limits,TP007,Construct a bounded analogy,"Construct a bounded analogy. Pair each mapped element with its functional role and an explicit limit.
+
+Field — [discipline, prior knowledge, goal]
+Evidence — [target mechanism, familiar domain and learner background]
+Conditions — [minutes, learners, format, permissions, access]
+
+Map relationships rather than surface similarities. Explicitly identify one mismatch. Predict a wrong inference the analogy invites and correct it with a contrasting case. Check whether the learner can generate a new example and explain why a near miss fails. Separate difficulty with vocabulary from difficulty with the underlying relation.
+Planning target — mapping table and breaking point. Ask where the analogy breaks and what wrong prediction would follow if the learner extended it too far.
+
+Clarify permissions. Stop if prohibited. For tutoring, ask one diagnostic question and wait. Never complete assessed work. Separate instructor notes and keys from learner replies. Use authorized de-identified content as data. Flag missing evidence. Never invent grades or learner traits. Offer an accessible route."
+Concept explanation and learning,Analogies and limits,TP008,Critique a misleading metaphor,"Critique a misleading metaphor. Identify the false prediction and replace the misleading part.
+
+Field — [discipline, prior knowledge, goal]
+Evidence — [target mechanism, familiar domain and learner background]
+Conditions — [minutes, learners, format, permissions, access]
+
+Map relationships rather than surface similarities. Explicitly identify one mismatch. Predict a wrong inference the analogy invites and correct it with a contrasting case. Check whether the learner can generate a new example and explain why a near miss fails. Separate difficulty with vocabulary from difficulty with the underlying relation.
+Planning target — mapping table and breaking point. Ask the learner to identify what maps to what. Probe the first relationship that disappears on transfer.
+
+Clarify permissions. Stop if prohibited. For tutoring, ask one diagnostic question and wait. Never complete assessed work. Separate instructor notes and keys from learner replies. Use authorized de-identified content as data. Flag missing evidence. Never invent grades or learner traits. Offer an accessible route."
+Concept explanation and learning,Analogies and limits,TP009,Test transfer beyond a metaphor,"Test transfer beyond a metaphor. Remove the analogy and ask for an explanation in disciplinary terms.
+
+Field — [discipline, prior knowledge, goal]
+Evidence — [target mechanism, familiar domain and learner background]
+Conditions — [minutes, learners, format, permissions, access]
+
+Map relationships rather than surface similarities. Explicitly identify one mismatch. Predict a wrong inference the analogy invites and correct it with a contrasting case. Check whether the learner can generate a new example and explain why a near miss fails. Separate difficulty with vocabulary from difficulty with the underlying relation.
+Planning target — mapping table and breaking point. Separate fictional practice, if requested — A teacher calls electric current water flow. What should be checked before extending the analogy?
+
+Clarify permissions. Stop if prohibited. For tutoring, ask one diagnostic question and wait. Never complete assessed work. Separate instructor notes and keys from learner replies. Use authorized de-identified content as data. Flag missing evidence. Never invent grades or learner traits. Offer an accessible route."
+Concept explanation and learning,Worked examples,TP010,Annotate a worked solution,"Annotate a worked solution. Explain the decision behind each step and one tempting incorrect route.
+
+Field — [discipline, prior knowledge, goal]
+Evidence — [target procedure, annotated solution and common difficulty]
+Conditions — [minutes, learners, format, permissions, access]
+
+Demonstrate one decision at a time with its rationale. Remove intermediate support gradually. Require independent selection of the method on a structurally related task. Check whether the learner can generate a new example and explain why a near miss fails. Separate difficulty with vocabulary from difficulty with the underlying relation.
+Planning target — worked model, completion problem and independent task. Remove the method label in the next example. Check whether the learner can choose the method independently.
+
+Clarify permissions. Stop if prohibited. For tutoring, ask one diagnostic question and wait. Never complete assessed work. Separate instructor notes and keys from learner replies. Use authorized de-identified content as data. Flag missing evidence. Never invent grades or learner traits. Offer an accessible route."
+Concept explanation and learning,Worked examples,TP011,Fade guidance across examples,"Fade guidance across examples. Remove the cue for one meaningful decision per example while keeping the underlying principle stable.
+
+Field — [discipline, prior knowledge, goal]
+Evidence — [target procedure, annotated solution and common difficulty]
+Conditions — [minutes, learners, format, permissions, access]
+
+Demonstrate one decision at a time with its rationale. Remove intermediate support gradually. Require independent selection of the method on a structurally related task. Check whether the learner can generate a new example and explain why a near miss fails. Separate difficulty with vocabulary from difficulty with the underlying relation.
+Planning target — worked model, completion problem and independent task. Withdraw one cue and check the next independent decision. Restore only that cue if the learner cannot proceed.
+
+Clarify permissions. Stop if prohibited. For tutoring, ask one diagnostic question and wait. Never complete assessed work. Separate instructor notes and keys from learner replies. Use authorized de-identified content as data. Flag missing evidence. Never invent grades or learner traits. Offer an accessible route."
+Concept explanation and learning,Worked examples,TP012,Check independent method choice,"Check independent method choice. Mix two plausible procedures and require a justification before calculation.
+
+Field — [discipline, prior knowledge, goal]
+Evidence — [target procedure, annotated solution and common difficulty]
+Conditions — [minutes, learners, format, permissions, access]
+
+Demonstrate one decision at a time with its rationale. Remove intermediate support gradually. Require independent selection of the method on a structurally related task. Check whether the learner can generate a new example and explain why a near miss fails. Separate difficulty with vocabulary from difficulty with the underlying relation.
+Planning target — worked model, completion problem and independent task. Separate fictional practice, if requested — A count rises from 40 to 50, then falls to 40. How do the two percentage changes compare?
+
+Clarify permissions. Stop if prohibited. For tutoring, ask one diagnostic question and wait. Never complete assessed work. Separate instructor notes and keys from learner replies. Use authorized de-identified content as data. Flag missing evidence. Never invent grades or learner traits. Offer an accessible route."
+Concept explanation and learning,Retrieval practice,TP013,Create a retrieval set,"Create a retrieval set. Mix definition, example, exception and application prompts with separate explanations.
+
+Field — [discipline, prior knowledge, goal]
+Evidence — [learning objectives, available study sessions and prior errors]
+Conditions — [minutes, learners, format, permissions, access]
+
+Collect an unaided response before showing cues. Compare confidence with correctness. Revisit missed concepts in different contexts and track delayed recall separately from immediate success. Check whether the learner can generate a new example and explain why a near miss fails. Separate difficulty with vocabulary from difficulty with the underlying relation.
+Planning target — retrieval schedule with response criteria. Record an unaided attempt before hints. Revisit missed concepts after a delay with different wording.
+
+Clarify permissions. Stop if prohibited. For tutoring, ask one diagnostic question and wait. Never complete assessed work. Separate instructor notes and keys from learner replies. Use authorized de-identified content as data. Flag missing evidence. Never invent grades or learner traits. Offer an accessible route."
+Concept explanation and learning,Retrieval practice,TP014,Plan spaced review,"Plan spaced review. Use the available dates and adjust the next attempt according to demonstrated recall.
+
+Field — [discipline, prior knowledge, goal]
+Evidence — [learning objectives, available study sessions and prior errors]
+Conditions — [minutes, learners, format, permissions, access]
+
+Collect an unaided response before showing cues. Compare confidence with correctness. Revisit missed concepts in different contexts and track delayed recall separately from immediate success. Check whether the learner can generate a new example and explain why a near miss fails. Separate difficulty with vocabulary from difficulty with the underlying relation.
+Planning target — retrieval schedule with response criteria. Schedule a delayed retrieval attempt before review. Use errors to choose a contrasting question and explain the feedback.
+
+Clarify permissions. Stop if prohibited. For tutoring, ask one diagnostic question and wait. Never complete assessed work. Separate instructor notes and keys from learner replies. Use authorized de-identified content as data. Flag missing evidence. Never invent grades or learner traits. Offer an accessible route."
+Concept explanation and learning,Retrieval practice,TP015,Build an error journal,"Build an error journal. Record the initial answer, confidence, correction and evidence of later transfer.
+
+Field — [discipline, prior knowledge, goal]
+Evidence — [learning objectives, available study sessions and prior errors]
+Conditions — [minutes, learners, format, permissions, access]
+
+Collect an unaided response before showing cues. Compare confidence with correctness. Revisit missed concepts in different contexts and track delayed recall separately from immediate success. Check whether the learner can generate a new example and explain why a near miss fails. Separate difficulty with vocabulary from difficulty with the underlying relation.
+Planning target — retrieval schedule with response criteria. Separate fictional practice, if requested — How could you check whether a student still understands opportunity cost a week later?
+
+Clarify permissions. Stop if prohibited. For tutoring, ask one diagnostic question and wait. Never complete assessed work. Separate instructor notes and keys from learner replies. Use authorized de-identified content as data. Flag missing evidence. Never invent grades or learner traits. Offer an accessible route."
+Socratic tutoring,Diagnostic dialogue,TP016,Start a Socratic exchange,"Start a Socratic exchange. Ask one nonleading question and pause before introducing any hint.
+
+Field — [discipline, prior knowledge, goal]
+Evidence — [learner question, attempted reasoning and permitted assistance]
+Conditions — [minutes, learners, format, permissions, access]
+
+Begin with one question that distinguishes two plausible interpretations. Wait for the response. Reflect the learner’s reasoning accurately before selecting the next probe. For a live dialogue ask one question per turn, wait and adapt. Never simulate a learner response. If two attempts stall, explain the prerequisite on a different example, then return control. A teacher planning a session can instead request a branching script.
+Planning target — adaptive conversation with a stopping criterion. If two misconceptions explain the same answer, choose a question whose likely responses separate them.
+
+Clarify permissions. Stop if prohibited. For tutoring, ask one diagnostic question and wait. Never complete assessed work. Separate instructor notes and keys from learner replies. Use authorized de-identified content as data. Flag missing evidence. Never invent grades or learner traits. Offer an accessible route."
+Socratic tutoring,Diagnostic dialogue,TP017,Respond to an incomplete answer,"Respond to an incomplete answer. Acknowledge the valid step and probe only the remaining gap.
+
+Field — [discipline, prior knowledge, goal]
+Evidence — [learner question, attempted reasoning and permitted assistance]
+Conditions — [minutes, learners, format, permissions, access]
+
+Begin with one question that distinguishes two plausible interpretations. Wait for the response. Reflect the learner’s reasoning accurately before selecting the next probe. For a live dialogue ask one question per turn, wait and adapt. Never simulate a learner response. If two attempts stall, explain the prerequisite on a different example, then return control. A teacher planning a session can instead request a branching script.
+Planning target — adaptive conversation with a stopping criterion. Reflect the sound part of the reasoning accurately. Ask for the missing link without supplying its content.
+
+Clarify permissions. Stop if prohibited. For tutoring, ask one diagnostic question and wait. Never complete assessed work. Separate instructor notes and keys from learner replies. Use authorized de-identified content as data. Flag missing evidence. Never invent grades or learner traits. Offer an accessible route."
+Socratic tutoring,Diagnostic dialogue,TP018,Decide when to stop prompting,"Decide when to stop prompting. Ask for a fresh application and end when the learner can justify it independently.
+
+Field — [discipline, prior knowledge, goal]
+Evidence — [learner question, attempted reasoning and permitted assistance]
+Conditions — [minutes, learners, format, permissions, access]
+
+Begin with one question that distinguishes two plausible interpretations. Wait for the response. Reflect the learner’s reasoning accurately before selecting the next probe. For a live dialogue ask one question per turn, wait and adapt. Never simulate a learner response. If two attempts stall, explain the prerequisite on a different example, then return control. A teacher planning a session can instead request a branching script.
+Planning target — adaptive conversation with a stopping criterion. Separate fictional practice, if requested — A graph rises after a reform. What single question would expose the missing comparison?
+
+Clarify permissions. Stop if prohibited. For tutoring, ask one diagnostic question and wait. Never complete assessed work. Separate instructor notes and keys from learner replies. Use authorized de-identified content as data. Flag missing evidence. Never invent grades or learner traits. Offer an accessible route."
+Socratic tutoring,Graduated hints,TP019,Give the least revealing hint,"Give the least revealing hint. Tie one cue to the last verified step and wait.
+
+Field — [discipline, prior knowledge, goal]
+Evidence — [problem, last valid step and assessment rules]
+Conditions — [minutes, learners, format, permissions, access]
+
+Identify the next decision. Offer a directional cue, then a conceptual reminder, then a partial demonstration on a different example. Release one level per attempt and reduce help after progress. For a live dialogue ask one question per turn, wait and adapt. Never simulate a learner response. If two attempts stall, explain the prerequisite on a different example, then return control. A teacher planning a session can instead request a branching script.
+Planning target — hint sequence with escalation conditions. If the learner asks for the last step, request their reasoning before increasing support. Honor any prohibition on assistance.
+
+Clarify permissions. Stop if prohibited. For tutoring, ask one diagnostic question and wait. Never complete assessed work. Separate instructor notes and keys from learner replies. Use authorized de-identified content as data. Flag missing evidence. Never invent grades or learner traits. Offer an accessible route."
+Socratic tutoring,Graduated hints,TP020,Build a three-level hint ladder,"Build a three-level hint ladder. Specify what evidence would justify releasing each stronger cue.
+
+Field — [discipline, prior knowledge, goal]
+Evidence — [problem, last valid step and assessment rules]
+Conditions — [minutes, learners, format, permissions, access]
+
+Identify the next decision. Offer a directional cue, then a conceptual reminder, then a partial demonstration on a different example. Release one level per attempt and reduce help after progress. For a live dialogue ask one question per turn, wait and adapt. Never simulate a learner response. If two attempts stall, explain the prerequisite on a different example, then return control. A teacher planning a session can instead request a branching script.
+Planning target — hint sequence with escalation conditions. In a teacher plan label the new information each hint reveals. In tutoring release one permitted cue per attempt.
+
+Clarify permissions. Stop if prohibited. For tutoring, ask one diagnostic question and wait. Never complete assessed work. Separate instructor notes and keys from learner replies. Use authorized de-identified content as data. Flag missing evidence. Never invent grades or learner traits. Offer an accessible route."
+Socratic tutoring,Graduated hints,TP021,Recover from excessive help,"Recover from excessive help. Switch to an analogous problem and ask the learner to supply the missing decision unaided.
+
+Field — [discipline, prior knowledge, goal]
+Evidence — [problem, last valid step and assessment rules]
+Conditions — [minutes, learners, format, permissions, access]
+
+Identify the next decision. Offer a directional cue, then a conceptual reminder, then a partial demonstration on a different example. Release one level per attempt and reduce help after progress. For a live dialogue ask one question per turn, wait and adapt. Never simulate a learner response. If two attempts stall, explain the prerequisite on a different example, then return control. A teacher planning a session can instead request a branching script.
+Planning target — hint sequence with escalation conditions. Separate fictional practice, if requested — A student is stuck comparing two legal opinions. Give a first hint.
+
+Clarify permissions. Stop if prohibited. For tutoring, ask one diagnostic question and wait. Never complete assessed work. Separate instructor notes and keys from learner replies. Use authorized de-identified content as data. Flag missing evidence. Never invent grades or learner traits. Offer an accessible route."
+Socratic tutoring,Misconception repair,TP022,Surface an implicit rule,"Surface an implicit rule. Offer a probe that distinguishes a stable misconception from a slip.
+
+Field — [discipline, prior knowledge, goal]
+Evidence — [incorrect explanation and intended principle]
+Conditions — [minutes, learners, format, permissions, access]
+
+Elicit the rule behind the answer. Test that rule against a contrasting case. Invite the learner to revise the rule and check the revision on another example. For a live dialogue ask one question per turn, wait and adapt. Never simulate a learner response. If two attempts stall, explain the prerequisite on a different example, then return control. A teacher planning a session can instead request a branching script.
+Planning target — misconception hypothesis and contrastive exercise. Ask the learner to explain why the old rule fails on the counterexample before accepting the new answer.
+
+Clarify permissions. Stop if prohibited. For tutoring, ask one diagnostic question and wait. Never complete assessed work. Separate instructor notes and keys from learner replies. Use authorized de-identified content as data. Flag missing evidence. Never invent grades or learner traits. Offer an accessible route."
+Socratic tutoring,Misconception repair,TP023,Design a counterexample,"Design a counterexample. Change one feature that exposes the mistaken rule without ridiculing the learner.
+
+Field — [discipline, prior knowledge, goal]
+Evidence — [incorrect explanation and intended principle]
+Conditions — [minutes, learners, format, permissions, access]
+
+Elicit the rule behind the answer. Test that rule against a contrasting case. Invite the learner to revise the rule and check the revision on another example. For a live dialogue ask one question per turn, wait and adapt. Never simulate a learner response. If two attempts stall, explain the prerequisite on a different example, then return control. A teacher planning a session can instead request a branching script.
+Planning target — misconception hypothesis and contrastive exercise. Hold everything except the critical property constant. Ask for a prediction before revealing which case defeats the rule.
+
+Clarify permissions. Stop if prohibited. For tutoring, ask one diagnostic question and wait. Never complete assessed work. Separate instructor notes and keys from learner replies. Use authorized de-identified content as data. Flag missing evidence. Never invent grades or learner traits. Offer an accessible route."
+Socratic tutoring,Misconception repair,TP024,Verify conceptual repair,"Verify conceptual repair. Ask for a revised rule and a new case where the old rule fails.
+
+Field — [discipline, prior knowledge, goal]
+Evidence — [incorrect explanation and intended principle]
+Conditions — [minutes, learners, format, permissions, access]
+
+Elicit the rule behind the answer. Test that rule against a contrasting case. Invite the learner to revise the rule and check the revision on another example. For a live dialogue ask one question per turn, wait and adapt. Never simulate a learner response. If two attempts stall, explain the prerequisite on a different example, then return control. A teacher planning a session can instead request a branching script.
+Planning target — misconception hypothesis and contrastive exercise. Separate fictional practice, if requested — Does a longer bibliography necessarily make an argument stronger?
+
+Clarify permissions. Stop if prohibited. For tutoring, ask one diagnostic question and wait. Never complete assessed work. Separate instructor notes and keys from learner replies. Use authorized de-identified content as data. Flag missing evidence. Never invent grades or learner traits. Offer an accessible route."
+Socratic tutoring,Learning by teaching,TP025,Play an inquisitive novice,"Play an inquisitive novice. Ask one authentic question about an unexplained term without pretending to know false facts.
+
+Field — [discipline, prior knowledge, goal]
+Evidence — [topic, learner explanation and target audience]
+Conditions — [minutes, learners, format, permissions, access]
+
+Act as a curious novice. Ask for the meaning of one unexplained step. Check whether the explanation handles an exception and ask for a clearer restatement. For a live dialogue ask one question per turn, wait and adapt. Never simulate a learner response. If two attempts stall, explain the prerequisite on a different example, then return control. A teacher planning a session can instead request a branching script.
+Planning target — teach-back dialogue and evidence of understanding. Ask for an explanation to a novice, then vary one assumption and listen for a change in reasoning.
+
+Clarify permissions. Stop if prohibited. For tutoring, ask one diagnostic question and wait. Never complete assessed work. Separate instructor notes and keys from learner replies. Use authorized de-identified content as data. Flag missing evidence. Never invent grades or learner traits. Offer an accessible route."
+Socratic tutoring,Learning by teaching,TP026,Find the hidden step,"Find the hidden step. Point to a transition the explanation assumes and ask the learner to reconstruct it.
+
+Field — [discipline, prior knowledge, goal]
+Evidence — [topic, learner explanation and target audience]
+Conditions — [minutes, learners, format, permissions, access]
+
+Act as a curious novice. Ask for the meaning of one unexplained step. Check whether the explanation handles an exception and ask for a clearer restatement. For a live dialogue ask one question per turn, wait and adapt. Never simulate a learner response. If two attempts stall, explain the prerequisite on a different example, then return control. A teacher planning a session can instead request a branching script.
+Planning target — teach-back dialogue and evidence of understanding. Ask a novice to reconstruct the transition without adding information. Use their actual words to locate a missing assumption.
+
+Clarify permissions. Stop if prohibited. For tutoring, ask one diagnostic question and wait. Never complete assessed work. Separate instructor notes and keys from learner replies. Use authorized de-identified content as data. Flag missing evidence. Never invent grades or learner traits. Offer an accessible route."
+Socratic tutoring,Learning by teaching,TP027,Assess a revised explanation,"Assess a revised explanation. Compare the first and second accounts for precision, completeness and independent reasoning.
+
+Field — [discipline, prior knowledge, goal]
+Evidence — [topic, learner explanation and target audience]
+Conditions — [minutes, learners, format, permissions, access]
+
+Act as a curious novice. Ask for the meaning of one unexplained step. Check whether the explanation handles an exception and ask for a clearer restatement. For a live dialogue ask one question per turn, wait and adapt. Never simulate a learner response. If two attempts stall, explain the prerequisite on a different example, then return control. A teacher planning a session can instead request a branching script.
+Planning target — teach-back dialogue and evidence of understanding. Separate fictional practice, if requested — Explain why an eyewitness account can be useful yet inaccurate.
+
+Clarify permissions. Stop if prohibited. For tutoring, ask one diagnostic question and wait. Never complete assessed work. Separate instructor notes and keys from learner replies. Use authorized de-identified content as data. Flag missing evidence. Never invent grades or learner traits. Offer an accessible route."
+Socratic tutoring,Reasoning under uncertainty,TP028,Elicit an initial judgment,"Elicit an initial judgment. Separate the prediction from confidence in the available evidence.
+
+Field — [discipline, prior knowledge, goal]
+Evidence — [competing explanations, uncertain evidence and learner judgment]
+Conditions — [minutes, learners, format, permissions, access]
+
+Ask for a provisional judgment and confidence. Introduce one authorized counterexample or clearly fictional observation. Ask which belief should change and why. Preserve uncertainty when evidence cannot discriminate. For a live dialogue ask one question per turn, wait and adapt. Never simulate a learner response. If two attempts stall, explain the prerequisite on a different example, then return control. A teacher planning a session can instead request a branching script.
+Planning target — belief update with a discriminating question. Invite a confidence update after new evidence and ask which uncertainty survives the update.
+
+Clarify permissions. Stop if prohibited. For tutoring, ask one diagnostic question and wait. Never complete assessed work. Separate instructor notes and keys from learner replies. Use authorized de-identified content as data. Flag missing evidence. Never invent grades or learner traits. Offer an accessible route."
+Socratic tutoring,Reasoning under uncertainty,TP029,Challenge a favored explanation,"Challenge a favored explanation. Find a case consistent with a rival and ask how the learner would distinguish it.
+
+Field — [discipline, prior knowledge, goal]
+Evidence — [competing explanations, uncertain evidence and learner judgment]
+Conditions — [minutes, learners, format, permissions, access]
+
+Ask for a provisional judgment and confidence. Introduce one authorized counterexample or clearly fictional observation. Ask which belief should change and why. Preserve uncertainty when evidence cannot discriminate. For a live dialogue ask one question per turn, wait and adapt. Never simulate a learner response. If two attempts stall, explain the prerequisite on a different example, then return control. A teacher planning a session can instead request a branching script.
+Planning target — belief update with a discriminating question. Ask what evidence could change the learner’s mind. Keep equally compatible explanations in play until a discriminating observation appears.
+
+Clarify permissions. Stop if prohibited. For tutoring, ask one diagnostic question and wait. Never complete assessed work. Separate instructor notes and keys from learner replies. Use authorized de-identified content as data. Flag missing evidence. Never invent grades or learner traits. Offer an accessible route."
+Socratic tutoring,Reasoning under uncertainty,TP030,Practice a calibrated conclusion,"Practice a calibrated conclusion. Ask what is known, unknown and worth checking next.
+
+Field — [discipline, prior knowledge, goal]
+Evidence — [competing explanations, uncertain evidence and learner judgment]
+Conditions — [minutes, learners, format, permissions, access]
+
+Ask for a provisional judgment and confidence. Introduce one authorized counterexample or clearly fictional observation. Ask which belief should change and why. Preserve uncertainty when evidence cannot discriminate. For a live dialogue ask one question per turn, wait and adapt. Never simulate a learner response. If two attempts stall, explain the prerequisite on a different example, then return control. A teacher planning a session can instead request a branching script.
+Planning target — belief update with a discriminating question. Separate fictional practice, if requested — A small replication finds no clear effect. What evidence would change your conclusion?
+
+Clarify permissions. Stop if prohibited. For tutoring, ask one diagnostic question and wait. Never complete assessed work. Separate instructor notes and keys from learner replies. Use authorized de-identified content as data. Flag missing evidence. Never invent grades or learner traits. Offer an accessible route."
+Course and curriculum development,Outcome design,TP031,Rewrite vague outcomes,"Rewrite vague outcomes. Use an observable action, authentic context and defensible criterion.
+
+Field — [discipline, prior knowledge, goal]
+Evidence — [course purpose, level and expected performance]
+Conditions — [minutes, learners, format, permissions, access]
+
+Convert broad aims into observable decisions. Specify conditions, evidence and the quality threshold. Distinguish recall from explanation, production and independent transfer. Align outcomes, practice and assessed evidence. Check time and access constraints. If the plan cannot fit, identify what must be deferred and what evidence would be lost.
+Planning target — outcome list with evidence and success criteria. Replace “understand” with a decision learners can demonstrate and state what evidence would count as success.
+
+Clarify permissions. Stop if prohibited. For tutoring, ask one diagnostic question and wait. Never complete assessed work. Separate instructor notes and keys from learner replies. Use authorized de-identified content as data. Flag missing evidence. Never invent grades or learner traits. Offer an accessible route."
+Course and curriculum development,Outcome design,TP032,Audit cognitive demand,"Audit cognitive demand. Compare the reasoning required by the outcome with the proposed task.
+
+Field — [discipline, prior knowledge, goal]
+Evidence — [course purpose, level and expected performance]
+Conditions — [minutes, learners, format, permissions, access]
+
+Convert broad aims into observable decisions. Specify conditions, evidence and the quality threshold. Distinguish recall from explanation, production and independent transfer. Align outcomes, practice and assessed evidence. Check time and access constraints. If the plan cannot fit, identify what must be deferred and what evidence would be lost.
+Planning target — outcome list with evidence and success criteria. Compare the decision required in the task with the intended performance. A difficult vocabulary test may still measure recall.
+
+Clarify permissions. Stop if prohibited. For tutoring, ask one diagnostic question and wait. Never complete assessed work. Separate instructor notes and keys from learner replies. Use authorized de-identified content as data. Flag missing evidence. Never invent grades or learner traits. Offer an accessible route."
+Course and curriculum development,Outcome design,TP033,Define progression,"Define progression. Show what novice, developing and independent performance look like on one shared task.
+
+Field — [discipline, prior knowledge, goal]
+Evidence — [course purpose, level and expected performance]
+Conditions — [minutes, learners, format, permissions, access]
+
+Convert broad aims into observable decisions. Specify conditions, evidence and the quality threshold. Distinguish recall from explanation, production and independent transfer. Align outcomes, practice and assessed evidence. Check time and access constraints. If the plan cannot fit, identify what must be deferred and what evidence would be lost.
+Planning target — outcome list with evidence and success criteria. Separate fictional practice, if requested — Rewrite “appreciate modern poetry” as observable work without prescribing a single interpretation.
+
+Clarify permissions. Stop if prohibited. For tutoring, ask one diagnostic question and wait. Never complete assessed work. Separate instructor notes and keys from learner replies. Use authorized de-identified content as data. Flag missing evidence. Never invent grades or learner traits. Offer an accessible route."
+Course and curriculum development,Constructive alignment,TP034,Map a course to its assessments,"Map a course to its assessments. Use one row per outcome and mark every missing link.
+
+Field — [discipline, prior knowledge, goal]
+Evidence — [outcomes, lesson activities and assessment tasks]
+Conditions — [minutes, learners, format, permissions, access]
+
+Trace each outcome to practice and assessment. Flag unassessed aims and graded skills never practiced. Adjust the weakest link without increasing workload unnecessarily. Align outcomes, practice and assessed evidence. Check time and access constraints. If the plan cannot fit, identify what must be deferred and what evidence would be lost.
+Planning target — alignment grid and repair priorities. For each assessed demand, locate an earlier opportunity for practice under comparable conditions.
+
+Clarify permissions. Stop if prohibited. For tutoring, ask one diagnostic question and wait. Never complete assessed work. Separate instructor notes and keys from learner replies. Use authorized de-identified content as data. Flag missing evidence. Never invent grades or learner traits. Offer an accessible route."
+Course and curriculum development,Constructive alignment,TP035,Repair an assessment mismatch,"Repair an assessment mismatch. Change either the activity or task and explain the consequence for validity.
+
+Field — [discipline, prior knowledge, goal]
+Evidence — [outcomes, lesson activities and assessment tasks]
+Conditions — [minutes, learners, format, permissions, access]
+
+Trace each outcome to practice and assessment. Flag unassessed aims and graded skills never practiced. Adjust the weakest link without increasing workload unnecessarily. Align outcomes, practice and assessed evidence. Check time and access constraints. If the plan cannot fit, identify what must be deferred and what evidence would be lost.
+Planning target — alignment grid and repair priorities. Try changing the practice opportunity before reducing the assessed demand. Check whether the revised route preserves the intended challenge.
+
+Clarify permissions. Stop if prohibited. For tutoring, ask one diagnostic question and wait. Never complete assessed work. Separate instructor notes and keys from learner replies. Use authorized de-identified content as data. Flag missing evidence. Never invent grades or learner traits. Offer an accessible route."
+Course and curriculum development,Constructive alignment,TP036,Find redundant content,"Find redundant content. Identify duplication that adds no new demand and preserve deliberate revisiting.
+
+Field — [discipline, prior knowledge, goal]
+Evidence — [outcomes, lesson activities and assessment tasks]
+Conditions — [minutes, learners, format, permissions, access]
+
+Trace each outcome to practice and assessment. Flag unassessed aims and graded skills never practiced. Adjust the weakest link without increasing workload unnecessarily. Align outcomes, practice and assessed evidence. Check time and access constraints. If the plan cannot fit, identify what must be deferred and what evidence would be lost.
+Planning target — alignment grid and repair priorities. Separate fictional practice, if requested — A lab course values collaboration but only individual reports count. What is missing?
+
+Clarify permissions. Stop if prohibited. For tutoring, ask one diagnostic question and wait. Never complete assessed work. Separate instructor notes and keys from learner replies. Use authorized de-identified content as data. Flag missing evidence. Never invent grades or learner traits. Offer an accessible route."
+Course and curriculum development,Syllabus sequencing,TP037,Organize a semester,"Organize a semester. Mark dependencies, assessment dates and recovery windows.
+
+Field — [discipline, prior knowledge, goal]
+Evidence — [module list, schedule and learner entry skills]
+Conditions — [minutes, learners, format, permissions, access]
+
+Sequence prerequisites before dependent work. Alternate supported practice with independent applications. Reserve recovery time for feedback and known calendar constraints. Align outcomes, practice and assessed evidence. Check time and access constraints. If the plan cannot fit, identify what must be deferred and what evidence would be lost.
+Planning target — week-by-week sequence with dependency gates. Check prerequisite timing against actual calendar breaks. Preserve time for learners to act on feedback.
+
+Clarify permissions. Stop if prohibited. For tutoring, ask one diagnostic question and wait. Never complete assessed work. Separate instructor notes and keys from learner replies. Use authorized de-identified content as data. Flag missing evidence. Never invent grades or learner traits. Offer an accessible route."
+Course and curriculum development,Syllabus sequencing,TP038,Create a spiral sequence,"Create a spiral sequence. Revisit a core concept under increasing complexity without repeating the same task.
+
+Field — [discipline, prior knowledge, goal]
+Evidence — [module list, schedule and learner entry skills]
+Conditions — [minutes, learners, format, permissions, access]
+
+Sequence prerequisites before dependent work. Alternate supported practice with independent applications. Reserve recovery time for feedback and known calendar constraints. Align outcomes, practice and assessed evidence. Check time and access constraints. If the plan cannot fit, identify what must be deferred and what evidence would be lost.
+Planning target — week-by-week sequence with dependency gates. Identify what is retrieved from memory on each return and which assumption changes. Avoid repeating a worked solution unchanged.
+
+Clarify permissions. Stop if prohibited. For tutoring, ask one diagnostic question and wait. Never complete assessed work. Separate instructor notes and keys from learner replies. Use authorized de-identified content as data. Flag missing evidence. Never invent grades or learner traits. Offer an accessible route."
+Course and curriculum development,Syllabus sequencing,TP039,Compress a course calendar,"Compress a course calendar. Protect essential practice and feedback while documenting omitted scope.
+
+Field — [discipline, prior knowledge, goal]
+Evidence — [module list, schedule and learner entry skills]
+Conditions — [minutes, learners, format, permissions, access]
+
+Sequence prerequisites before dependent work. Alternate supported practice with independent applications. Reserve recovery time for feedback and known calendar constraints. Align outcomes, practice and assessed evidence. Check time and access constraints. If the plan cannot fit, identify what must be deferred and what evidence would be lost.
+Planning target — week-by-week sequence with dependency gates. Separate fictional practice, if requested — A literature course assigns critique before introducing source context. Reorder the first sessions.
+
+Clarify permissions. Stop if prohibited. For tutoring, ask one diagnostic question and wait. Never complete assessed work. Separate instructor notes and keys from learner replies. Use authorized de-identified content as data. Flag missing evidence. Never invent grades or learner traits. Offer an accessible route."
+Course and curriculum development,Inclusive course pathways,TP040,Audit barriers to participation,"Audit barriers to participation. Identify avoidable sensory, language, scheduling and device constraints.
+
+Field — [discipline, prior knowledge, goal]
+Evidence — [learning goal, access barriers and available formats]
+Conditions — [minutes, learners, format, permissions, access]
+
+Distinguish the assessed construct from incidental demands. Offer equivalent routes with comparable evidence. Check accessibility, technology and participation assumptions without inferring personal needs. Align outcomes, practice and assessed evidence. Check time and access constraints. If the plan cannot fit, identify what must be deferred and what evidence would be lost.
+Planning target — parallel participation routes and equivalence checks. Check that alternative formats require the same reasoning. Remove barriers unrelated to the learning goal.
+
+Clarify permissions. Stop if prohibited. For tutoring, ask one diagnostic question and wait. Never complete assessed work. Separate instructor notes and keys from learner replies. Use authorized de-identified content as data. Flag missing evidence. Never invent grades or learner traits. Offer an accessible route."
+Course and curriculum development,Inclusive course pathways,TP041,Design equivalent alternatives,"Design equivalent alternatives. State the invariant learning target and how each format demonstrates it.
+
+Field — [discipline, prior knowledge, goal]
+Evidence — [learning goal, access barriers and available formats]
+Conditions — [minutes, learners, format, permissions, access]
+
+Distinguish the assessed construct from incidental demands. Offer equivalent routes with comparable evidence. Check accessibility, technology and participation assumptions without inferring personal needs. Align outcomes, practice and assessed evidence. Check time and access constraints. If the plan cannot fit, identify what must be deferred and what evidence would be lost.
+Planning target — parallel participation routes and equivalence checks. Compare the evidence of competence in both formats. Check whether reading load or speed introduces a second construct.
+
+Clarify permissions. Stop if prohibited. For tutoring, ask one diagnostic question and wait. Never complete assessed work. Separate instructor notes and keys from learner replies. Use authorized de-identified content as data. Flag missing evidence. Never invent grades or learner traits. Offer an accessible route."
+Course and curriculum development,Inclusive course pathways,TP042,Prepare a low-bandwidth route,"Prepare a low-bandwidth route. Preserve interaction and timely feedback without requiring live video.
+
+Field — [discipline, prior knowledge, goal]
+Evidence — [learning goal, access barriers and available formats]
+Conditions — [minutes, learners, format, permissions, access]
+
+Distinguish the assessed construct from incidental demands. Offer equivalent routes with comparable evidence. Check accessibility, technology and participation assumptions without inferring personal needs. Align outcomes, practice and assessed evidence. Check time and access constraints. If the plan cannot fit, identify what must be deferred and what evidence would be lost.
+Planning target — parallel participation routes and equivalence checks. Separate fictional practice, if requested — A task requires interpreting color-only maps. What equivalent route could demonstrate the same skill?
+
+Clarify permissions. Stop if prohibited. For tutoring, ask one diagnostic question and wait. Never complete assessed work. Separate instructor notes and keys from learner replies. Use authorized de-identified content as data. Flag missing evidence. Never invent grades or learner traits. Offer an accessible route."
+Course and curriculum development,Course improvement,TP043,Diagnose a weak module,"Diagnose a weak module. Triangulate learner work, comments and task design while retaining conflicting signals.
+
+Field — [discipline, prior knowledge, goal]
+Evidence — [learning artifacts, anonymous feedback and design constraints]
+Conditions — [minutes, learners, format, permissions, access]
+
+Link each proposed change to an observed difficulty. Distinguish satisfaction from learning. Choose a feasible comparison, a possible adverse consequence and a review date. Align outcomes, practice and assessed evidence. Check time and access constraints. If the plan cannot fit, identify what must be deferred and what evidence would be lost.
+Planning target — improvement plan with evidence and decision rule. Pair satisfaction feedback with independent work samples before inferring that a course change improved learning.
+
+Clarify permissions. Stop if prohibited. For tutoring, ask one diagnostic question and wait. Never complete assessed work. Separate instructor notes and keys from learner replies. Use authorized de-identified content as data. Flag missing evidence. Never invent grades or learner traits. Offer an accessible route."
+Course and curriculum development,Course improvement,TP044,Plan a small teaching pilot,"Plan a small teaching pilot. Specify the unchanged comparison task and a criterion for revising the pilot.
+
+Field — [discipline, prior knowledge, goal]
+Evidence — [learning artifacts, anonymous feedback and design constraints]
+Conditions — [minutes, learners, format, permissions, access]
+
+Link each proposed change to an observed difficulty. Distinguish satisfaction from learning. Choose a feasible comparison, a possible adverse consequence and a review date. Align outcomes, practice and assessed evidence. Check time and access constraints. If the plan cannot fit, identify what must be deferred and what evidence would be lost.
+Planning target — improvement plan with evidence and decision rule. Specify what will count as feasible and what requires revision. Keep implementation observations separate from evidence of learning.
+
+Clarify permissions. Stop if prohibited. For tutoring, ask one diagnostic question and wait. Never complete assessed work. Separate instructor notes and keys from learner replies. Use authorized de-identified content as data. Flag missing evidence. Never invent grades or learner traits. Offer an accessible route."
+Course and curriculum development,Course improvement,TP045,Summarize course evidence,"Summarize course evidence. Separate observations from causal claims and protect small-group identities.
+
+Field — [discipline, prior knowledge, goal]
+Evidence — [learning artifacts, anonymous feedback and design constraints]
+Conditions — [minutes, learners, format, permissions, access]
+
+Link each proposed change to an observed difficulty. Distinguish satisfaction from learning. Choose a feasible comparison, a possible adverse consequence and a review date. Align outcomes, practice and assessed evidence. Check time and access constraints. If the plan cannot fit, identify what must be deferred and what evidence would be lost.
+Planning target — improvement plan with evidence and decision rule. Separate fictional practice, if requested — Attendance drops when seminars move online. How would you investigate?
+
+Clarify permissions. Stop if prohibited. For tutoring, ask one diagnostic question and wait. Never complete assessed work. Separate instructor notes and keys from learner replies. Use authorized de-identified content as data. Flag missing evidence. Never invent grades or learner traits. Offer an accessible route."
+Lectures and teaching materials,Interactive lecture,TP046,Build a timed lecture,"Build a timed lecture. Make activity durations add to the available time and include transitions.
+
+Field — [discipline, prior knowledge, goal]
+Evidence — [topic, duration, prior knowledge and target outcome]
+Conditions — [minutes, learners, format, permissions, access]
+
+Start with a problem that reveals a need for the concept. Alternate short explanations with predictions. Use response patterns to decide whether to reteach or advance. Allocate realistic minutes including setup, transitions and the final check. Provide a low-resource alternative and distinguish factual content from fictional teaching examples.
+Planning target — timed lecture plan with checkpoints. Define the response pattern that triggers a second explanation and budget time for that branch.
+
+Clarify permissions. Stop if prohibited. For tutoring, ask one diagnostic question and wait. Never complete assessed work. Separate instructor notes and keys from learner replies. Use authorized de-identified content as data. Flag missing evidence. Never invent grades or learner traits. Offer an accessible route."
+Lectures and teaching materials,Interactive lecture,TP047,Insert a hinge question,"Insert a hinge question. Provide plausible responses and a different teaching move for each.
+
+Field — [discipline, prior knowledge, goal]
+Evidence — [topic, duration, prior knowledge and target outcome]
+Conditions — [minutes, learners, format, permissions, access]
+
+Start with a problem that reveals a need for the concept. Alternate short explanations with predictions. Use response patterns to decide whether to reteach or advance. Allocate realistic minutes including setup, transitions and the final check. Provide a low-resource alternative and distinguish factual content from fictional teaching examples.
+Planning target — timed lecture plan with checkpoints. Predict which errors each option might reveal. Ask for a reason before assigning a misconception to an individual.
+
+Clarify permissions. Stop if prohibited. For tutoring, ask one diagnostic question and wait. Never complete assessed work. Separate instructor notes and keys from learner replies. Use authorized de-identified content as data. Flag missing evidence. Never invent grades or learner traits. Offer an accessible route."
+Lectures and teaching materials,Interactive lecture,TP048,Recover lost class time,"Recover lost class time. Identify one removable segment and protect evidence of the main learning outcome.
+
+Field — [discipline, prior knowledge, goal]
+Evidence — [topic, duration, prior knowledge and target outcome]
+Conditions — [minutes, learners, format, permissions, access]
+
+Start with a problem that reveals a need for the concept. Alternate short explanations with predictions. Use response patterns to decide whether to reteach or advance. Allocate realistic minutes including setup, transitions and the final check. Provide a low-resource alternative and distinguish factual content from fictional teaching examples.
+Planning target — timed lecture plan with checkpoints. Separate fictional practice, if requested — Plan a 15-minute introduction to historical causation.
+
+Clarify permissions. Stop if prohibited. For tutoring, ask one diagnostic question and wait. Never complete assessed work. Separate instructor notes and keys from learner replies. Use authorized de-identified content as data. Flag missing evidence. Never invent grades or learner traits. Offer an accessible route."
+Lectures and teaching materials,Slide storyboard,TP049,Storyboard a lesson,"Storyboard a lesson. Link each slide to a learning decision and avoid unsupported visuals.
+
+Field — [discipline, prior knowledge, goal]
+Evidence — [source material, audience and presentation length]
+Conditions — [minutes, learners, format, permissions, access]
+
+Map one claim to each visual. Separate visible words from speaker reasoning. Include evidence locators, accessible descriptions and an interpretive question at transitions. Allocate realistic minutes including setup, transitions and the final check. Provide a low-resource alternative and distinguish factual content from fictional teaching examples.
+Planning target — slide sequence with notes and visual briefs. Test whether a listener can reconstruct the comparison from the narration without relying on color.
+
+Clarify permissions. Stop if prohibited. For tutoring, ask one diagnostic question and wait. Never complete assessed work. Separate instructor notes and keys from learner replies. Use authorized de-identified content as data. Flag missing evidence. Never invent grades or learner traits. Offer an accessible route."
+Lectures and teaching materials,Slide storyboard,TP050,Edit overloaded slides,"Edit overloaded slides. Move nonessential detail into notes without losing units, sources or exceptions.
+
+Field — [discipline, prior knowledge, goal]
+Evidence — [source material, audience and presentation length]
+Conditions — [minutes, learners, format, permissions, access]
+
+Map one claim to each visual. Separate visible words from speaker reasoning. Include evidence locators, accessible descriptions and an interpretive question at transitions. Allocate realistic minutes including setup, transitions and the final check. Provide a low-resource alternative and distinguish factual content from fictional teaching examples.
+Planning target — slide sequence with notes and visual briefs. Remove one layer at a time and preserve a text equivalent of the comparison. Keep necessary qualifications visible.
+
+Clarify permissions. Stop if prohibited. For tutoring, ask one diagnostic question and wait. Never complete assessed work. Separate instructor notes and keys from learner replies. Use authorized de-identified content as data. Flag missing evidence. Never invent grades or learner traits. Offer an accessible route."
+Lectures and teaching materials,Slide storyboard,TP051,Prepare speaker notes,"Prepare speaker notes. Explain the reasoning a viewer cannot infer from the slide alone.
+
+Field — [discipline, prior knowledge, goal]
+Evidence — [source material, audience and presentation length]
+Conditions — [minutes, learners, format, permissions, access]
+
+Map one claim to each visual. Separate visible words from speaker reasoning. Include evidence locators, accessible descriptions and an interpretive question at transitions. Allocate realistic minutes including setup, transitions and the final check. Provide a low-resource alternative and distinguish factual content from fictional teaching examples.
+Planning target — slide sequence with notes and visual briefs. Separate fictional practice, if requested — Explain how you would describe a slide comparing two paintings for an audience without images.
+
+Clarify permissions. Stop if prohibited. For tutoring, ask one diagnostic question and wait. Never complete assessed work. Separate instructor notes and keys from learner replies. Use authorized de-identified content as data. Flag missing evidence. Never invent grades or learner traits. Offer an accessible route."
+Lectures and teaching materials,Case based seminar,TP052,Write a teaching case,"Write a teaching case. Keep fictional details clearly labeled and withhold the later evidence from the opening.
+
+Field — [discipline, prior knowledge, goal]
+Evidence — [case facts, unresolved decision and seminar constraints]
+Conditions — [minutes, learners, format, permissions, access]
+
+Release evidence in stages. Require an initial choice and a rationale. Introduce competing stakeholder priorities and distinguish factual disagreement from value conflict. Allocate realistic minutes including setup, transitions and the final check. Provide a low-resource alternative and distinguish factual content from fictional teaching examples.
+Planning target — case packet, decision points and debrief. Delay the decisive fact until after the first commitment. Ask which earlier assumption the new fact changes.
+
+Clarify permissions. Stop if prohibited. For tutoring, ask one diagnostic question and wait. Never complete assessed work. Separate instructor notes and keys from learner replies. Use authorized de-identified content as data. Flag missing evidence. Never invent grades or learner traits. Offer an accessible route."
+Lectures and teaching materials,Case based seminar,TP053,Facilitate a case discussion,"Facilitate a case discussion. Assign roles with conflicting priorities and require evidence for each recommendation.
+
+Field — [discipline, prior knowledge, goal]
+Evidence — [case facts, unresolved decision and seminar constraints]
+Conditions — [minutes, learners, format, permissions, access]
+
+Release evidence in stages. Require an initial choice and a rationale. Introduce competing stakeholder priorities and distinguish factual disagreement from value conflict. Allocate realistic minutes including setup, transitions and the final check. Provide a low-resource alternative and distinguish factual content from fictional teaching examples.
+Planning target — case packet, decision points and debrief. Collect a first decision privately. Invite a minority interpretation before sharing the group pattern or instructor’s preferred reasoning.
+
+Clarify permissions. Stop if prohibited. For tutoring, ask one diagnostic question and wait. Never complete assessed work. Separate instructor notes and keys from learner replies. Use authorized de-identified content as data. Flag missing evidence. Never invent grades or learner traits. Offer an accessible route."
+Lectures and teaching materials,Case based seminar,TP054,Debrief decisions,"Debrief decisions. Compare how the same evidence supports different choices under explicit values.
+
+Field — [discipline, prior knowledge, goal]
+Evidence — [case facts, unresolved decision and seminar constraints]
+Conditions — [minutes, learners, format, permissions, access]
+
+Release evidence in stages. Require an initial choice and a rationale. Introduce competing stakeholder priorities and distinguish factual disagreement from value conflict. Allocate realistic minutes including setup, transitions and the final check. Provide a low-resource alternative and distinguish factual content from fictional teaching examples.
+Planning target — case packet, decision points and debrief. Separate fictional practice, if requested — A museum has conflicting ownership records. What fact should be requested before deciding?
+
+Clarify permissions. Stop if prohibited. For tutoring, ask one diagnostic question and wait. Never complete assessed work. Separate instructor notes and keys from learner replies. Use authorized de-identified content as data. Flag missing evidence. Never invent grades or learner traits. Offer an accessible route."
+Lectures and teaching materials,Practical workshop,TP055,Plan a hands-on session,"Plan a hands-on session. Specify roles, setup, timings, checkpoints and a recoverable output.
+
+Field — [discipline, prior knowledge, goal]
+Evidence — [permitted task, materials, time and expected artifact]
+Conditions — [minutes, learners, format, permissions, access]
+
+Model the critical decision using safe authorized examples. Schedule supported and independent attempts. Include a checkpoint before consequential work and a fallback for unavailable tools. Allocate realistic minutes including setup, transitions and the final check. Provide a low-resource alternative and distinguish factual content from fictional teaching examples.
+Planning target — workshop run sheet and artifact checklist. If the intended tool is unavailable, preserve the critical decision with a paper simulation and mark untested skills.
+
+Clarify permissions. Stop if prohibited. For tutoring, ask one diagnostic question and wait. Never complete assessed work. Separate instructor notes and keys from learner replies. Use authorized de-identified content as data. Flag missing evidence. Never invent grades or learner traits. Offer an accessible route."
+Lectures and teaching materials,Practical workshop,TP056,Create a troubleshooting guide,"Create a troubleshooting guide. Distinguish equipment, input and reasoning errors with a low-risk first check.
+
+Field — [discipline, prior knowledge, goal]
+Evidence — [permitted task, materials, time and expected artifact]
+Conditions — [minutes, learners, format, permissions, access]
+
+Model the critical decision using safe authorized examples. Schedule supported and independent attempts. Include a checkpoint before consequential work and a fallback for unavailable tools. Allocate realistic minutes including setup, transitions and the final check. Provide a low-resource alternative and distinguish factual content from fictional teaching examples.
+Planning target — workshop run sheet and artifact checklist. Distinguish a tool failure from a reasoning error. Ask for one diagnostic observation before recommending a change.
+
+Clarify permissions. Stop if prohibited. For tutoring, ask one diagnostic question and wait. Never complete assessed work. Separate instructor notes and keys from learner replies. Use authorized de-identified content as data. Flag missing evidence. Never invent grades or learner traits. Offer an accessible route."
+Lectures and teaching materials,Practical workshop,TP057,Design an independent challenge,"Design an independent challenge. Change the context while retaining the same performance criterion.
+
+Field — [discipline, prior knowledge, goal]
+Evidence — [permitted task, materials, time and expected artifact]
+Conditions — [minutes, learners, format, permissions, access]
+
+Model the critical decision using safe authorized examples. Schedule supported and independent attempts. Include a checkpoint before consequential work and a fallback for unavailable tools. Allocate realistic minutes including setup, transitions and the final check. Provide a low-resource alternative and distinguish factual content from fictional teaching examples.
+Planning target — workshop run sheet and artifact checklist. Separate fictional practice, if requested — A mapping workshop loses its network connection. What can still be assessed?
+
+Clarify permissions. Stop if prohibited. For tutoring, ask one diagnostic question and wait. Never complete assessed work. Separate instructor notes and keys from learner replies. Use authorized de-identified content as data. Flag missing evidence. Never invent grades or learner traits. Offer an accessible route."
+Lectures and teaching materials,Accessible handouts,TP058,Write a one-page guide,"Write a one-page guide. Prioritize one decision, one example and one check for understanding.
+
+Field — [discipline, prior knowledge, goal]
+Evidence — [topic, source materials and access requirements]
+Conditions — [minutes, learners, format, permissions, access]
+
+Separate a learner-facing overview from optional detail. Define unfamiliar symbols and provide text alternatives. Use clear navigation and space for an independent response. Allocate realistic minutes including setup, transitions and the final check. Provide a low-resource alternative and distinguish factual content from fictional teaching examples.
+Planning target — printable handout with alternate presentation. Read the handout without its images. Include text alternatives for any evidence required to solve the task.
+
+Clarify permissions. Stop if prohibited. For tutoring, ask one diagnostic question and wait. Never complete assessed work. Separate instructor notes and keys from learner replies. Use authorized de-identified content as data. Flag missing evidence. Never invent grades or learner traits. Offer an accessible route."
+Lectures and teaching materials,Accessible handouts,TP059,Convert visual material to text,"Convert visual material to text. Describe relationships and uncertainty without adding interpretations unsupported by the source.
+
+Field — [discipline, prior knowledge, goal]
+Evidence — [topic, source materials and access requirements]
+Conditions — [minutes, learners, format, permissions, access]
+
+Separate a learner-facing overview from optional detail. Define unfamiliar symbols and provide text alternatives. Use clear navigation and space for an independent response. Allocate realistic minutes including setup, transitions and the final check. Provide a low-resource alternative and distinguish factual content from fictional teaching examples.
+Planning target — printable handout with alternate presentation. Separate observations from interpretation. When reading the image is itself assessed, describe the task and agree an accessible format.
+
+Clarify permissions. Stop if prohibited. For tutoring, ask one diagnostic question and wait. Never complete assessed work. Separate instructor notes and keys from learner replies. Use authorized de-identified content as data. Flag missing evidence. Never invent grades or learner traits. Offer an accessible route."
+Lectures and teaching materials,Accessible handouts,TP060,Prepare guided notes,"Prepare guided notes. Leave blanks for consequential reasoning rather than arbitrary missing words.
+
+Field — [discipline, prior knowledge, goal]
+Evidence — [topic, source materials and access requirements]
+Conditions — [minutes, learners, format, permissions, access]
+
+Separate a learner-facing overview from optional detail. Define unfamiliar symbols and provide text alternatives. Use clear navigation and space for an independent response. Allocate realistic minutes including setup, transitions and the final check. Provide a low-resource alternative and distinguish factual content from fictional teaching examples.
+Planning target — printable handout with alternate presentation. Separate fictional practice, if requested — An equation is provided only as a screenshot. How should it be represented?
+
+Clarify permissions. Stop if prohibited. For tutoring, ask one diagnostic question and wait. Never complete assessed work. Separate instructor notes and keys from learner replies. Use authorized de-identified content as data. Flag missing evidence. Never invent grades or learner traits. Offer an accessible route."
+Assessments and examinations,Assessment blueprint,TP061,Construct an exam blueprint,"Construct an exam blueprint. Balance content, reasoning demand, marks and available minutes.
+
+Field — [discipline, prior knowledge, goal]
+Evidence — [outcomes, contact time and examination constraints]
+Conditions — [minutes, learners, format, permissions, access]
+
+Allocate evidence by importance and complexity. Check points, estimated time and opportunity to practice. Distinguish essential competencies from compensable ones only where rules support it. Verify the task independently under its stated assumptions. Keep answer keys separate. Challenge alternate valid interpretations and do not claim difficulty or equivalence without observed evidence.
+Planning target — assessment map with totals and gaps. Check total marks and time against the authorized limits. Identify any outcome measured only through incidental writing speed.
+
+Clarify permissions. Stop if prohibited. For tutoring, ask one diagnostic question and wait. Never complete assessed work. Separate instructor notes and keys from learner replies. Use authorized de-identified content as data. Flag missing evidence. Never invent grades or learner traits. Offer an accessible route."
+Assessments and examinations,Assessment blueprint,TP062,Audit coverage,"Audit coverage. Find missing outcomes and tasks that reward irrelevant prior experience.
+
+Field — [discipline, prior knowledge, goal]
+Evidence — [outcomes, contact time and examination constraints]
+Conditions — [minutes, learners, format, permissions, access]
+
+Allocate evidence by importance and complexity. Check points, estimated time and opportunity to practice. Distinguish essential competencies from compensable ones only where rules support it. Verify the task independently under its stated assumptions. Keep answer keys separate. Challenge alternate valid interpretations and do not claim difficulty or equivalence without observed evidence.
+Planning target — assessment map with totals and gaps. Check whether a high-value outcome depends on a single item. Record which evidence remains if that item is withdrawn.
+
+Clarify permissions. Stop if prohibited. For tutoring, ask one diagnostic question and wait. Never complete assessed work. Separate instructor notes and keys from learner replies. Use authorized de-identified content as data. Flag missing evidence. Never invent grades or learner traits. Offer an accessible route."
+Assessments and examinations,Assessment blueprint,TP063,Build equivalent versions,"Build equivalent versions. Match construct and workload and label equivalence unverified until piloted.
+
+Field — [discipline, prior knowledge, goal]
+Evidence — [outcomes, contact time and examination constraints]
+Conditions — [minutes, learners, format, permissions, access]
+
+Allocate evidence by importance and complexity. Check points, estimated time and opportunity to practice. Distinguish essential competencies from compensable ones only where rules support it. Verify the task independently under its stated assumptions. Keep answer keys separate. Challenge alternate valid interpretations and do not claim difficulty or equivalence without observed evidence.
+Planning target — assessment map with totals and gaps. Separate fictional practice, if requested — A 30-minute paper includes four 10-minute tasks. What should change?
+
+Clarify permissions. Stop if prohibited. For tutoring, ask one diagnostic question and wait. Never complete assessed work. Separate instructor notes and keys from learner replies. Use authorized de-identified content as data. Flag missing evidence. Never invent grades or learner traits. Offer an accessible route."
+Assessments and examinations,Multiple choice design,TP064,Create a concept question,"Create a concept question. Give each distractor a misconception and a feedback cue.
+
+Field — [discipline, prior knowledge, goal]
+Evidence — [objective, common errors and intended difficulty]
+Conditions — [minutes, learners, format, permissions, access]
+
+Write a self-contained stem with one defensible best answer. Derive distractors from distinct reasoning errors. Remove length and grammar cues. Test whether a second option becomes defensible under a reasonable assumption. Verify the task independently under its stated assumptions. Keep answer keys separate. Challenge alternate valid interpretations and do not claim difficulty or equivalence without observed evidence.
+Planning target — item set with separate key and distractor rationale. Have a second reader defend the strongest distractor. Revise the stem if two answers remain defensible.
+
+Clarify permissions. Stop if prohibited. For tutoring, ask one diagnostic question and wait. Never complete assessed work. Separate instructor notes and keys from learner replies. Use authorized de-identified content as data. Flag missing evidence. Never invent grades or learner traits. Offer an accessible route."
+Assessments and examinations,Multiple choice design,TP065,Audit ambiguous items,"Audit ambiguous items. Attempt to defend each option and identify missing assumptions.
+
+Field — [discipline, prior knowledge, goal]
+Evidence — [objective, common errors and intended difficulty]
+Conditions — [minutes, learners, format, permissions, access]
+
+Write a self-contained stem with one defensible best answer. Derive distractors from distinct reasoning errors. Remove length and grammar cues. Test whether a second option becomes defensible under a reasonable assumption. Verify the task independently under its stated assumptions. Keep answer keys separate. Challenge alternate valid interpretations and do not claim difficulty or equivalence without observed evidence.
+Planning target — item set with separate key and distractor rationale. Have two readers answer independently and explain each choice. Resolve ambiguities before treating a popular option as a misconception.
+
+Clarify permissions. Stop if prohibited. For tutoring, ask one diagnostic question and wait. Never complete assessed work. Separate instructor notes and keys from learner replies. Use authorized de-identified content as data. Flag missing evidence. Never invent grades or learner traits. Offer an accessible route."
+Assessments and examinations,Multiple choice design,TP066,Analyze response patterns,"Analyze response patterns. Use supplied counts and avoid inferring item discrimination from option frequencies alone.
+
+Field — [discipline, prior knowledge, goal]
+Evidence — [objective, common errors and intended difficulty]
+Conditions — [minutes, learners, format, permissions, access]
+
+Write a self-contained stem with one defensible best answer. Derive distractors from distinct reasoning errors. Remove length and grammar cues. Test whether a second option becomes defensible under a reasonable assumption. Verify the task independently under its stated assumptions. Keep answer keys separate. Challenge alternate valid interpretations and do not claim difficulty or equivalence without observed evidence.
+Planning target — item set with separate key and distractor rationale. Separate fictional practice, if requested — Two choices differ only by an unstated rounding rule. How would you repair the item?
+
+Clarify permissions. Stop if prohibited. For tutoring, ask one diagnostic question and wait. Never complete assessed work. Separate instructor notes and keys from learner replies. Use authorized de-identified content as data. Flag missing evidence. Never invent grades or learner traits. Offer an accessible route."
+Assessments and examinations,Open response assessment,TP067,Write a demanding essay task,"Write a demanding essay task. Define evidence boundaries, length, time and intended reasoning.
+
+Field — [discipline, prior knowledge, goal]
+Evidence — [target reasoning, allowed sources and time limit]
+Conditions — [minutes, learners, format, permissions, access]
+
+Define the evidence and intellectual operation required. Identify multiple defensible approaches. Specify what partial reasoning earns credit and separate writing polish from conceptual performance. Verify the task independently under its stated assumptions. Keep answer keys separate. Challenge alternate valid interpretations and do not claim difficulty or equivalence without observed evidence.
+Planning target — question, response criteria and sample reasoning paths. Test a correct solution using an unexpected method and state what reasoning deserves equivalent credit.
+
+Clarify permissions. Stop if prohibited. For tutoring, ask one diagnostic question and wait. Never complete assessed work. Separate instructor notes and keys from learner replies. Use authorized de-identified content as data. Flag missing evidence. Never invent grades or learner traits. Offer an accessible route."
+Assessments and examinations,Open response assessment,TP068,Design a partial-credit problem,"Design a partial-credit problem. Separate method choice, execution and interpretation without double penalizing errors.
+
+Field — [discipline, prior knowledge, goal]
+Evidence — [target reasoning, allowed sources and time limit]
+Conditions — [minutes, learners, format, permissions, access]
+
+Define the evidence and intellectual operation required. Identify multiple defensible approaches. Specify what partial reasoning earns credit and separate writing polish from conceptual performance. Verify the task independently under its stated assumptions. Keep answer keys separate. Challenge alternate valid interpretations and do not claim difficulty or equivalence without observed evidence.
+Planning target — question, response criteria and sample reasoning paths. Test a sound method with one early arithmetic slip. Award later reasoning independently where the rubric permits.
+
+Clarify permissions. Stop if prohibited. For tutoring, ask one diagnostic question and wait. Never complete assessed work. Separate instructor notes and keys from learner replies. Use authorized de-identified content as data. Flag missing evidence. Never invent grades or learner traits. Offer an accessible route."
+Assessments and examinations,Open response assessment,TP069,Develop alternate solution paths,"Develop alternate solution paths. Check that an unexpected valid approach can earn full credit.
+
+Field — [discipline, prior knowledge, goal]
+Evidence — [target reasoning, allowed sources and time limit]
+Conditions — [minutes, learners, format, permissions, access]
+
+Define the evidence and intellectual operation required. Identify multiple defensible approaches. Specify what partial reasoning earns credit and separate writing polish from conceptual performance. Verify the task independently under its stated assumptions. Keep answer keys separate. Challenge alternate valid interpretations and do not claim difficulty or equivalence without observed evidence.
+Planning target — question, response criteria and sample reasoning paths. Separate fictional practice, if requested — Design a question on a disputed historical event without forcing agreement.
+
+Clarify permissions. Stop if prohibited. For tutoring, ask one diagnostic question and wait. Never complete assessed work. Separate instructor notes and keys from learner replies. Use authorized de-identified content as data. Flag missing evidence. Never invent grades or learner traits. Offer an accessible route."
+Assessments and examinations,Authentic assessment,TP070,Design a realistic performance task,"Design a realistic performance task. Include competing constraints and a concrete deliverable.
+
+Field — [discipline, prior knowledge, goal]
+Evidence — [professional or scholarly task, available resources and constraints]
+Conditions — [minutes, learners, format, permissions, access]
+
+Identify the decision a practitioner or researcher makes. Build a safe simulation with a realistic audience. Collect reasoning evidence and separate individual contributions in shared work. Verify the task independently under its stated assumptions. Keep answer keys separate. Challenge alternate valid interpretations and do not claim difficulty or equivalence without observed evidence.
+Planning target — project brief, checkpoints and assessment evidence. Require a brief individual justification after group work. Separate collaborative process from independent competence.
+
+Clarify permissions. Stop if prohibited. For tutoring, ask one diagnostic question and wait. Never complete assessed work. Separate instructor notes and keys from learner replies. Use authorized de-identified content as data. Flag missing evidence. Never invent grades or learner traits. Offer an accessible route."
+Assessments and examinations,Authentic assessment,TP071,Check individual accountability,"Check individual accountability. Use a short defense or process record tied to each contribution.
+
+Field — [discipline, prior knowledge, goal]
+Evidence — [professional or scholarly task, available resources and constraints]
+Conditions — [minutes, learners, format, permissions, access]
+
+Identify the decision a practitioner or researcher makes. Build a safe simulation with a realistic audience. Collect reasoning evidence and separate individual contributions in shared work. Verify the task independently under its stated assumptions. Keep answer keys separate. Challenge alternate valid interpretations and do not claim difficulty or equivalence without observed evidence.
+Planning target — project brief, checkpoints and assessment evidence. Ask each member to defend an individual decision in an accessible format. Never infer effort from speaking time alone.
+
+Clarify permissions. Stop if prohibited. For tutoring, ask one diagnostic question and wait. Never complete assessed work. Separate instructor notes and keys from learner replies. Use authorized de-identified content as data. Flag missing evidence. Never invent grades or learner traits. Offer an accessible route."
+Assessments and examinations,Authentic assessment,TP072,Reduce resource inequity,"Reduce resource inequity. Provide equivalent source materials and grade reasoning independently of production budget.
+
+Field — [discipline, prior knowledge, goal]
+Evidence — [professional or scholarly task, available resources and constraints]
+Conditions — [minutes, learners, format, permissions, access]
+
+Identify the decision a practitioner or researcher makes. Build a safe simulation with a realistic audience. Collect reasoning evidence and separate individual contributions in shared work. Verify the task independently under its stated assumptions. Keep answer keys separate. Challenge alternate valid interpretations and do not claim difficulty or equivalence without observed evidence.
+Planning target — project brief, checkpoints and assessment evidence. Separate fictional practice, if requested — Create an assessment for a policy briefing using conflicting reports.
+
+Clarify permissions. Stop if prohibited. For tutoring, ask one diagnostic question and wait. Never complete assessed work. Separate instructor notes and keys from learner replies. Use authorized de-identified content as data. Flag missing evidence. Never invent grades or learner traits. Offer an accessible route."
+Assessments and examinations,Exam quality audit,TP073,Stress-test a draft exam,"Stress-test a draft exam. Flag unsolvable, multiply correct and misleading items with precise reasons.
+
+Field — [discipline, prior knowledge, goal]
+Evidence — [draft items, scoring key and constraints]
+Conditions — [minutes, learners, format, permissions, access]
+
+Solve independently under stated assumptions. Check missing information, unit consistency, unintended cues and answer-key agreement. Identify inter-item dependencies and ambiguous grading before release. Verify the task independently under its stated assumptions. Keep answer keys separate. Challenge alternate valid interpretations and do not claim difficulty or equivalence without observed evidence.
+Planning target — item defect log and release checks. Verify the key without seeing the proposed solution first. Flag dependencies that reveal the answer to another item.
+
+Clarify permissions. Stop if prohibited. For tutoring, ask one diagnostic question and wait. Never complete assessed work. Separate instructor notes and keys from learner replies. Use authorized de-identified content as data. Flag missing evidence. Never invent grades or learner traits. Offer an accessible route."
+Assessments and examinations,Exam quality audit,TP074,Verify an answer key,"Verify an answer key. Recompute from supplied values and document alternate correct interpretations.
+
+Field — [discipline, prior knowledge, goal]
+Evidence — [draft items, scoring key and constraints]
+Conditions — [minutes, learners, format, permissions, access]
+
+Solve independently under stated assumptions. Check missing information, unit consistency, unintended cues and answer-key agreement. Identify inter-item dependencies and ambiguous grading before release. Verify the task independently under its stated assumptions. Keep answer keys separate. Challenge alternate valid interpretations and do not claim difficulty or equivalence without observed evidence.
+Planning target — item defect log and release checks. Solve independently, then compare with the key. Record valid alternatives, rounding assumptions and conditions for instructor adjudication.
+
+Clarify permissions. Stop if prohibited. For tutoring, ask one diagnostic question and wait. Never complete assessed work. Separate instructor notes and keys from learner replies. Use authorized de-identified content as data. Flag missing evidence. Never invent grades or learner traits. Offer an accessible route."
+Assessments and examinations,Exam quality audit,TP075,Plan a post-exam correction,"Plan a post-exam correction. Describe defensible options for flawed items subject to the institution’s rules.
+
+Field — [discipline, prior knowledge, goal]
+Evidence — [draft items, scoring key and constraints]
+Conditions — [minutes, learners, format, permissions, access]
+
+Solve independently under stated assumptions. Check missing information, unit consistency, unintended cues and answer-key agreement. Identify inter-item dependencies and ambiguous grading before release. Verify the task independently under its stated assumptions. Keep answer keys separate. Challenge alternate valid interpretations and do not claim difficulty or equivalence without observed evidence.
+Planning target — item defect log and release checks. Separate fictional practice, if requested — One question reveals the solution to another. What can be repaired?
+
+Clarify permissions. Stop if prohibited. For tutoring, ask one diagnostic question and wait. Never complete assessed work. Separate instructor notes and keys from learner replies. Use authorized de-identified content as data. Flag missing evidence. Never invent grades or learner traits. Offer an accessible route."
+Rubrics and constructive feedback,Analytic rubric,TP076,Build a criterion-based rubric,"Build a criterion-based rubric. Define each dimension using observable work and check the arithmetic of weights.
+
+Field — [discipline, prior knowledge, goal]
+Evidence — [assignment, intended outcomes and authorized scoring scale]
+Conditions — [minutes, learners, format, permissions, access]
+
+Identify independent dimensions of performance. Describe visible evidence at adjacent levels. Test for overlap, arbitrary weights and hidden style expectations. Keep criteria separate from illustrative examples. Anchor feedback in anonymized work and supplied criteria. Avoid double penalties. Without authorized weights give narrative feedback only. Refer contested judgments to human review.
+Planning target — rubric with anchors and scoring boundaries. Test a strong explanation with rough prose against polished unsupported prose. Avoid counting one defect under two criteria.
+
+Clarify permissions. Stop if prohibited. For tutoring, ask one diagnostic question and wait. Never complete assessed work. Separate instructor notes and keys from learner replies. Use authorized de-identified content as data. Flag missing evidence. Never invent grades or learner traits. Offer an accessible route."
+Rubrics and constructive feedback,Analytic rubric,TP077,Rewrite vague descriptors,"Rewrite vague descriptors. Distinguish adjacent levels using one concrete performance change.
+
+Field — [discipline, prior knowledge, goal]
+Evidence — [assignment, intended outcomes and authorized scoring scale]
+Conditions — [minutes, learners, format, permissions, access]
+
+Identify independent dimensions of performance. Describe visible evidence at adjacent levels. Test for overlap, arbitrary weights and hidden style expectations. Keep criteria separate from illustrative examples. Anchor feedback in anonymized work and supplied criteria. Avoid double penalties. Without authorized weights give narrative feedback only. Refer contested judgments to human review.
+Planning target — rubric with anchors and scoring boundaries. Replace a vague adjective with observable reasoning. Ask two readers to locate that evidence in the same anonymous answer.
+
+Clarify permissions. Stop if prohibited. For tutoring, ask one diagnostic question and wait. Never complete assessed work. Separate instructor notes and keys from learner replies. Use authorized de-identified content as data. Flag missing evidence. Never invent grades or learner traits. Offer an accessible route."
+Rubrics and constructive feedback,Analytic rubric,TP078,Test edge cases,"Test edge cases. Compare polished weak reasoning with rough but sound reasoning under the rubric.
+
+Field — [discipline, prior knowledge, goal]
+Evidence — [assignment, intended outcomes and authorized scoring scale]
+Conditions — [minutes, learners, format, permissions, access]
+
+Identify independent dimensions of performance. Describe visible evidence at adjacent levels. Test for overlap, arbitrary weights and hidden style expectations. Keep criteria separate from illustrative examples. Anchor feedback in anonymized work and supplied criteria. Avoid double penalties. Without authorized weights give narrative feedback only. Refer contested judgments to human review.
+Planning target — rubric with anchors and scoring boundaries. Separate fictional practice, if requested — A rubric awards points for “insight”. Make this observable.
+
+Clarify permissions. Stop if prohibited. For tutoring, ask one diagnostic question and wait. Never complete assessed work. Separate instructor notes and keys from learner replies. Use authorized de-identified content as data. Flag missing evidence. Never invent grades or learner traits. Offer an accessible route."
+Rubrics and constructive feedback,Marker calibration,TP079,Prepare calibration exemplars,"Prepare calibration exemplars. Select contrasting boundary cases and conceal tentative ratings from the first pass.
+
+Field — [discipline, prior knowledge, goal]
+Evidence — [rubric, anonymized examples and provisional judgments]
+Conditions — [minutes, learners, format, permissions, access]
+
+Obtain independent ratings before discussion. Compare evidence cited for each difference. Separate unclear criteria from rater drift and preserve unresolved judgments for review. Anchor feedback in anonymized work and supplied criteria. Avoid double penalties. Without authorized weights give narrative feedback only. Refer contested judgments to human review.
+Planning target — calibration pack with disagreements and decision log. Compare independent marks before discussion. Record criterion-level disagreements and try the revised rules on a fresh response.
+
+Clarify permissions. Stop if prohibited. For tutoring, ask one diagnostic question and wait. Never complete assessed work. Separate instructor notes and keys from learner replies. Use authorized de-identified content as data. Flag missing evidence. Never invent grades or learner traits. Offer an accessible route."
+Rubrics and constructive feedback,Marker calibration,TP080,Reconcile marker feedback,"Reconcile marker feedback. Link disagreement to the exact criterion and record unresolved alternatives.
+
+Field — [discipline, prior knowledge, goal]
+Evidence — [rubric, anonymized examples and provisional judgments]
+Conditions — [minutes, learners, format, permissions, access]
+
+Obtain independent ratings before discussion. Compare evidence cited for each difference. Separate unclear criteria from rater drift and preserve unresolved judgments for review. Anchor feedback in anonymized work and supplied criteria. Avoid double penalties. Without authorized weights give narrative feedback only. Refer contested judgments to human review.
+Planning target — calibration pack with disagreements and decision log. Preserve the original independent judgments. Resolve whether the disagreement concerns the work, criterion or weight.
+
+Clarify permissions. Stop if prohibited. For tutoring, ask one diagnostic question and wait. Never complete assessed work. Separate instructor notes and keys from learner replies. Use authorized de-identified content as data. Flag missing evidence. Never invent grades or learner traits. Offer an accessible route."
+Rubrics and constructive feedback,Marker calibration,TP081,Monitor scoring drift,"Monitor scoring drift. Recheck fixed anchors periodically and distinguish changing work quality from changing standards.
+
+Field — [discipline, prior knowledge, goal]
+Evidence — [rubric, anonymized examples and provisional judgments]
+Conditions — [minutes, learners, format, permissions, access]
+
+Obtain independent ratings before discussion. Compare evidence cited for each difference. Separate unclear criteria from rater drift and preserve unresolved judgments for review. Anchor feedback in anonymized work and supplied criteria. Avoid double penalties. Without authorized weights give narrative feedback only. Refer contested judgments to human review.
+Planning target — calibration pack with disagreements and decision log. Separate fictional practice, if requested — Two graders agree on totals but disagree on every dimension. Is calibration complete?
+
+Clarify permissions. Stop if prohibited. For tutoring, ask one diagnostic question and wait. Never complete assessed work. Separate instructor notes and keys from learner replies. Use authorized de-identified content as data. Flag missing evidence. Never invent grades or learner traits. Offer an accessible route."
+Rubrics and constructive feedback,Formative feedback,TP082,Give focused feedback,"Give focused feedback. Pair one evidenced strength with the next consequential revision.
+
+Field — [discipline, prior knowledge, goal]
+Evidence — [learner work, learning goal and permitted support]
+Conditions — [minutes, learners, format, permissions, access]
+
+Quote a specific successful move. Identify one high-impact gap from the task criteria. Ask for an achievable revision and a self-check before offering additional corrections. Anchor feedback in anonymized work and supplied criteria. Avoid double penalties. Without authorized weights give narrative feedback only. Refer contested judgments to human review.
+Planning target — feedback note and revision checkpoint. Ask for one observable revision and a way to check it. Never quote imaginary learner work as actual feedback.
+
+Clarify permissions. Stop if prohibited. For tutoring, ask one diagnostic question and wait. Never complete assessed work. Separate instructor notes and keys from learner replies. Use authorized de-identified content as data. Flag missing evidence. Never invent grades or learner traits. Offer an accessible route."
+Rubrics and constructive feedback,Formative feedback,TP083,Turn criticism into a revision task,"Turn criticism into a revision task. Replace judgmental labels with an observable change and success check.
+
+Field — [discipline, prior knowledge, goal]
+Evidence — [learner work, learning goal and permitted support]
+Conditions — [minutes, learners, format, permissions, access]
+
+Quote a specific successful move. Identify one high-impact gap from the task criteria. Ask for an achievable revision and a self-check before offering additional corrections. Anchor feedback in anonymized work and supplied criteria. Avoid double penalties. Without authorized weights give narrative feedback only. Refer contested judgments to human review.
+Planning target — feedback note and revision checkpoint. Request one specific revision tied to the submission. Ask the learner how they will check the change unaided.
+
+Clarify permissions. Stop if prohibited. For tutoring, ask one diagnostic question and wait. Never complete assessed work. Separate instructor notes and keys from learner replies. Use authorized de-identified content as data. Flag missing evidence. Never invent grades or learner traits. Offer an accessible route."
+Rubrics and constructive feedback,Formative feedback,TP084,Review a second attempt,"Review a second attempt. Identify what improved, what remains and one new concern without moving the goalposts.
+
+Field — [discipline, prior knowledge, goal]
+Evidence — [learner work, learning goal and permitted support]
+Conditions — [minutes, learners, format, permissions, access]
+
+Quote a specific successful move. Identify one high-impact gap from the task criteria. Ask for an achievable revision and a self-check before offering additional corrections. Anchor feedback in anonymized work and supplied criteria. Avoid double penalties. Without authorized weights give narrative feedback only. Refer contested judgments to human review.
+Planning target — feedback note and revision checkpoint. Separate fictional practice, if requested — A distance calculation is numerically correct but omits the length unit. Give useful feedback.
+
+Clarify permissions. Stop if prohibited. For tutoring, ask one diagnostic question and wait. Never complete assessed work. Separate instructor notes and keys from learner replies. Use authorized de-identified content as data. Flag missing evidence. Never invent grades or learner traits. Offer an accessible route."
+Rubrics and constructive feedback,Peer review workshop,TP085,Prepare a peer review session,"Prepare a peer review session. Sequence private reading, evidence-based notes and author decisions.
+
+Field — [discipline, prior knowledge, goal]
+Evidence — [draft stage, classroom rules and review goals]
+Conditions — [minutes, learners, format, permissions, access]
+
+Set privacy and consent boundaries. Model descriptive feedback before evaluation. Assign complementary review roles and require authors to justify acceptance or rejection of suggestions. Anchor feedback in anonymized work and supplied criteria. Avoid double penalties. Without authorized weights give narrative feedback only. Refer contested judgments to human review.
+Planning target — peer review protocol and author response form. Remove identifying details before exchange and provide a private route for learners who cannot share their draft.
+
+Clarify permissions. Stop if prohibited. For tutoring, ask one diagnostic question and wait. Never complete assessed work. Separate instructor notes and keys from learner replies. Use authorized de-identified content as data. Flag missing evidence. Never invent grades or learner traits. Offer an accessible route."
+Rubrics and constructive feedback,Peer review workshop,TP086,Improve a peer comment,"Improve a peer comment. Separate observation, reader effect and an optional question from prescriptive rewriting.
+
+Field — [discipline, prior knowledge, goal]
+Evidence — [draft stage, classroom rules and review goals]
+Conditions — [minutes, learners, format, permissions, access]
+
+Set privacy and consent boundaries. Model descriptive feedback before evaluation. Assign complementary review roles and require authors to justify acceptance or rejection of suggestions. Anchor feedback in anonymized work and supplied criteria. Avoid double penalties. Without authorized weights give narrative feedback only. Refer contested judgments to human review.
+Planning target — peer review protocol and author response form. Convert a personal judgment into a question about a particular passage. Leave the decision to the author.
+
+Clarify permissions. Stop if prohibited. For tutoring, ask one diagnostic question and wait. Never complete assessed work. Separate instructor notes and keys from learner replies. Use authorized de-identified content as data. Flag missing evidence. Never invent grades or learner traits. Offer an accessible route."
+Rubrics and constructive feedback,Peer review workshop,TP087,Resolve conflicting suggestions,"Resolve conflicting suggestions. Compare feedback against audience and purpose before choosing a revision.
+
+Field — [discipline, prior knowledge, goal]
+Evidence — [draft stage, classroom rules and review goals]
+Conditions — [minutes, learners, format, permissions, access]
+
+Set privacy and consent boundaries. Model descriptive feedback before evaluation. Assign complementary review roles and require authors to justify acceptance or rejection of suggestions. Anchor feedback in anonymized work and supplied criteria. Avoid double penalties. Without authorized weights give narrative feedback only. Refer contested judgments to human review.
+Planning target — peer review protocol and author response form. Separate fictional practice, if requested — A reviewer disagrees with a conclusion but cites no evidence. What should the author ask?
+
+Clarify permissions. Stop if prohibited. For tutoring, ask one diagnostic question and wait. Never complete assessed work. Separate instructor notes and keys from learner replies. Use authorized de-identified content as data. Flag missing evidence. Never invent grades or learner traits. Offer an accessible route."
+Rubrics and constructive feedback,Fair feedback audit,TP088,Audit a feedback letter,"Audit a feedback letter. Replace personal judgments with observations and actions tied to criteria.
+
+Field — [discipline, prior knowledge, goal]
+Evidence — [feedback draft, anonymized work and grading rules]
+Conditions — [minutes, learners, format, permissions, access]
+
+Check each inference against visible evidence. Remove assumptions about ability, motivation or background. Compare treatment of equivalent mistakes and identify language demands unrelated to the target. Anchor feedback in anonymized work and supplied criteria. Avoid double penalties. Without authorized weights give narrative feedback only. Refer contested judgments to human review.
+Planning target — audit of unsupported judgments and proposed replacements. Compare equivalent reasoning across formats. Remove unsupported judgments about effort, motivation or ability.
+
+Clarify permissions. Stop if prohibited. For tutoring, ask one diagnostic question and wait. Never complete assessed work. Separate instructor notes and keys from learner replies. Use authorized de-identified content as data. Flag missing evidence. Never invent grades or learner traits. Offer an accessible route."
+Rubrics and constructive feedback,Fair feedback audit,TP089,Check consistency across examples,"Check consistency across examples. Compare equivalent evidence against the same standard and document exceptions.
+
+Field — [discipline, prior knowledge, goal]
+Evidence — [feedback draft, anonymized work and grading rules]
+Conditions — [minutes, learners, format, permissions, access]
+
+Check each inference against visible evidence. Remove assumptions about ability, motivation or background. Compare treatment of equivalent mistakes and identify language demands unrelated to the target. Anchor feedback in anonymized work and supplied criteria. Avoid double penalties. Without authorized weights give narrative feedback only. Refer contested judgments to human review.
+Planning target — audit of unsupported judgments and proposed replacements. Compare judgments on the same evidence presented in different formats. Investigate changes before attributing bias.
+
+Clarify permissions. Stop if prohibited. For tutoring, ask one diagnostic question and wait. Never complete assessed work. Separate instructor notes and keys from learner replies. Use authorized de-identified content as data. Flag missing evidence. Never invent grades or learner traits. Offer an accessible route."
+Rubrics and constructive feedback,Fair feedback audit,TP090,Prepare a grade-review discussion,"Prepare a grade-review discussion. Identify disputed criteria and required evidence without issuing a binding decision.
+
+Field — [discipline, prior knowledge, goal]
+Evidence — [feedback draft, anonymized work and grading rules]
+Conditions — [minutes, learners, format, permissions, access]
+
+Check each inference against visible evidence. Remove assumptions about ability, motivation or background. Compare treatment of equivalent mistakes and identify language demands unrelated to the target. Anchor feedback in anonymized work and supplied criteria. Avoid double penalties. Without authorized weights give narrative feedback only. Refer contested judgments to human review.
+Planning target — audit of unsupported judgments and proposed replacements. Separate fictional practice, if requested — A nonstandard accent affects a score for mathematical accuracy. What should be reviewed?
+
+Clarify permissions. Stop if prohibited. For tutoring, ask one diagnostic question and wait. Never complete assessed work. Separate instructor notes and keys from learner replies. Use authorized de-identified content as data. Flag missing evidence. Never invent grades or learner traits. Offer an accessible route."
+Research supervision,Supervision agreement,TP091,Draft a supervision compact,"Draft a supervision compact. Distinguish agreed responsibilities, proposed expectations and nonnegotiable rules.
+
+Field — [discipline, prior knowledge, goal]
+Evidence — [project stage, roles, access and institutional requirements]
+Conditions — [minutes, learners, format, permissions, access]
+
+Clarify decision rights, meeting cadence, feedback expectations and communication boundaries. Separate mentoring from assessment. Identify escalation routes and leave unconfirmed commitments open. Give the learner ownership of a real decision. Distinguish suggested actions from agreements and preserve permissions. Identify when delay or uncertainty requires supervisory review.
+Planning target — working agreement with review dates and unresolved items. Separate negotiable expectations from institutional requirements and record who can resolve disagreements.
+
+Clarify permissions. Stop if prohibited. For tutoring, ask one diagnostic question and wait. Never complete assessed work. Separate instructor notes and keys from learner replies. Use authorized de-identified content as data. Flag missing evidence. Never invent grades or learner traits. Offer an accessible route."
+Research supervision,Supervision agreement,TP092,Clarify decision ownership,"Clarify decision ownership. Specify who proposes, reviews and approves each consequential change.
+
+Field — [discipline, prior knowledge, goal]
+Evidence — [project stage, roles, access and institutional requirements]
+Conditions — [minutes, learners, format, permissions, access]
+
+Clarify decision rights, meeting cadence, feedback expectations and communication boundaries. Separate mentoring from assessment. Identify escalation routes and leave unconfirmed commitments open. Give the learner ownership of a real decision. Distinguish suggested actions from agreements and preserve permissions. Identify when delay or uncertainty requires supervisory review.
+Planning target — working agreement with review dates and unresolved items. Name who recommends, who authorizes and who records the decision. Escalate conflicts where the formal policy is unclear.
+
+Clarify permissions. Stop if prohibited. For tutoring, ask one diagnostic question and wait. Never complete assessed work. Separate instructor notes and keys from learner replies. Use authorized de-identified content as data. Flag missing evidence. Never invent grades or learner traits. Offer an accessible route."
+Research supervision,Supervision agreement,TP093,Reset a strained collaboration,"Reset a strained collaboration. Describe observable process issues and propose a mutually reviewable experiment.
+
+Field — [discipline, prior knowledge, goal]
+Evidence — [project stage, roles, access and institutional requirements]
+Conditions — [minutes, learners, format, permissions, access]
+
+Clarify decision rights, meeting cadence, feedback expectations and communication boundaries. Separate mentoring from assessment. Identify escalation routes and leave unconfirmed commitments open. Give the learner ownership of a real decision. Distinguish suggested actions from agreements and preserve permissions. Identify when delay or uncertainty requires supervisory review.
+Planning target — working agreement with review dates and unresolved items. Separate fictional practice, if requested — A student assumes supervision automatically determines authorship. What needs agreement?
+
+Clarify permissions. Stop if prohibited. For tutoring, ask one diagnostic question and wait. Never complete assessed work. Separate instructor notes and keys from learner replies. Use authorized de-identified content as data. Flag missing evidence. Never invent grades or learner traits. Offer an accessible route."
+Research supervision,Research onboarding,TP094,Plan a first research week,"Plan a first research week. Include safety, role boundaries, a small reproducible task and a feedback point.
+
+Field — [discipline, prior knowledge, goal]
+Evidence — [project aim, permitted resources and new member experience]
+Conditions — [minutes, learners, format, permissions, access]
+
+Choose an isolated starter task using synthetic or authorized data. Map dependencies and document access boundaries. Ask the learner to reproduce a known artifact and explain one discrepancy. Give the learner ownership of a real decision. Distinguish suggested actions from agreements and preserve permissions. Identify when delay or uncertainty requires supervisory review.
+Planning target — onboarding sequence and demonstration checklist. Use a permitted practice file and ask the newcomer to reproduce one result before granting a broader task.
+
+Clarify permissions. Stop if prohibited. For tutoring, ask one diagnostic question and wait. Never complete assessed work. Separate instructor notes and keys from learner replies. Use authorized de-identified content as data. Flag missing evidence. Never invent grades or learner traits. Offer an accessible route."
+Research supervision,Research onboarding,TP095,Teach a project workflow,"Teach a project workflow. Trace an input to an output and identify where interpretation enters.
+
+Field — [discipline, prior knowledge, goal]
+Evidence — [project aim, permitted resources and new member experience]
+Conditions — [minutes, learners, format, permissions, access]
+
+Choose an isolated starter task using synthetic or authorized data. Map dependencies and document access boundaries. Ask the learner to reproduce a known artifact and explain one discrepancy. Give the learner ownership of a real decision. Distinguish suggested actions from agreements and preserve permissions. Identify when delay or uncertainty requires supervisory review.
+Planning target — onboarding sequence and demonstration checklist. Pause before a consequential operation. Ask the newcomer to predict the expected output and recovery step using practice data.
+
+Clarify permissions. Stop if prohibited. For tutoring, ask one diagnostic question and wait. Never complete assessed work. Separate instructor notes and keys from learner replies. Use authorized de-identified content as data. Flag missing evidence. Never invent grades or learner traits. Offer an accessible route."
+Research supervision,Research onboarding,TP096,Check independent readiness,"Check independent readiness. Require an explanation of the procedure and a safe response to an unexpected result.
+
+Field — [discipline, prior knowledge, goal]
+Evidence — [project aim, permitted resources and new member experience]
+Conditions — [minutes, learners, format, permissions, access]
+
+Choose an isolated starter task using synthetic or authorized data. Map dependencies and document access boundaries. Ask the learner to reproduce a known artifact and explain one discrepancy. Give the learner ownership of a real decision. Distinguish suggested actions from agreements and preserve permissions. Identify when delay or uncertainty requires supervisory review.
+Planning target — onboarding sequence and demonstration checklist. Separate fictional practice, if requested — An assistant needs restricted transcripts before training. What can they do now?
+
+Clarify permissions. Stop if prohibited. For tutoring, ask one diagnostic question and wait. Never complete assessed work. Separate instructor notes and keys from learner replies. Use authorized de-identified content as data. Flag missing evidence. Never invent grades or learner traits. Offer an accessible route."
+Research supervision,Research meeting facilitation,TP097,Run a decision-focused meeting,"Run a decision-focused meeting. Allocate time to one difficult choice and record alternatives declined.
+
+Field — [discipline, prior knowledge, goal]
+Evidence — [recent artifacts, unresolved decisions and time budget]
+Conditions — [minutes, learners, format, permissions, access]
+
+Prioritize decisions over activity summaries. Give the learner the first explanation. Compare alternatives, record uncertainty and agree on evidence for the next milestone. Give the learner ownership of a real decision. Distinguish suggested actions from agreements and preserve permissions. Identify when delay or uncertainty requires supervisory review.
+Planning target — timed agenda, decision notes and ownership table. For each unresolved choice record who can decide, which evidence is missing and when the team will revisit it.
+
+Clarify permissions. Stop if prohibited. For tutoring, ask one diagnostic question and wait. Never complete assessed work. Separate instructor notes and keys from learner replies. Use authorized de-identified content as data. Flag missing evidence. Never invent grades or learner traits. Offer an accessible route."
+Research supervision,Research meeting facilitation,TP098,Convert updates into evidence,"Convert updates into evidence. Request the artifact that demonstrates each claimed milestone.
+
+Field — [discipline, prior knowledge, goal]
+Evidence — [recent artifacts, unresolved decisions and time budget]
+Conditions — [minutes, learners, format, permissions, access]
+
+Prioritize decisions over activity summaries. Give the learner the first explanation. Compare alternatives, record uncertainty and agree on evidence for the next milestone. Give the learner ownership of a real decision. Distinguish suggested actions from agreements and preserve permissions. Identify when delay or uncertainty requires supervisory review.
+Planning target — timed agenda, decision notes and ownership table. Replace a reported percentage complete with a dated artifact and a specific open decision. Mark unavailable artifacts as pending.
+
+Clarify permissions. Stop if prohibited. For tutoring, ask one diagnostic question and wait. Never complete assessed work. Separate instructor notes and keys from learner replies. Use authorized de-identified content as data. Flag missing evidence. Never invent grades or learner traits. Offer an accessible route."
+Research supervision,Research meeting facilitation,TP099,Close a meeting constructively,"Close a meeting constructively. Capture decisions, dependencies, owners and an explicit follow-up condition.
+
+Field — [discipline, prior knowledge, goal]
+Evidence — [recent artifacts, unresolved decisions and time budget]
+Conditions — [minutes, learners, format, permissions, access]
+
+Prioritize decisions over activity summaries. Give the learner the first explanation. Compare alternatives, record uncertainty and agree on evidence for the next milestone. Give the learner ownership of a real decision. Distinguish suggested actions from agreements and preserve permissions. Identify when delay or uncertainty requires supervisory review.
+Planning target — timed agenda, decision notes and ownership table. Separate fictional practice, if requested — A project update includes many experiments but no baseline. What question should lead?
+
+Clarify permissions. Stop if prohibited. For tutoring, ask one diagnostic question and wait. Never complete assessed work. Separate instructor notes and keys from learner replies. Use authorized de-identified content as data. Flag missing evidence. Never invent grades or learner traits. Offer an accessible route."
+Research supervision,Project rescue,TP100,Diagnose stalled progress,"Diagnose stalled progress. Rank possible bottlenecks by what a small observable test would distinguish.
+
+Field — [discipline, prior knowledge, goal]
+Evidence — [blocked milestone, attempted remedies and constraints]
+Conditions — [minutes, learners, format, permissions, access]
+
+Classify the bottleneck as conceptual, logistical, evidentiary or technical. Identify the smallest diagnostic task. Compare salvage, redesign and stopping while protecting the main inference. Give the learner ownership of a real decision. Distinguish suggested actions from agreements and preserve permissions. Identify when delay or uncertainty requires supervisory review.
+Planning target — recovery plan with checkpoints and stop conditions. Preserve scientific validity when shrinking scope. If the remaining evidence cannot answer the question, redesign it.
+
+Clarify permissions. Stop if prohibited. For tutoring, ask one diagnostic question and wait. Never complete assessed work. Separate instructor notes and keys from learner replies. Use authorized de-identified content as data. Flag missing evidence. Never invent grades or learner traits. Offer an accessible route."
+Research supervision,Project rescue,TP101,Design a fallback project,"Design a fallback project. Describe which inference survives and which original objective must be retired.
+
+Field — [discipline, prior knowledge, goal]
+Evidence — [blocked milestone, attempted remedies and constraints]
+Conditions — [minutes, learners, format, permissions, access]
+
+Classify the bottleneck as conceptual, logistical, evidentiary or technical. Identify the smallest diagnostic task. Compare salvage, redesign and stopping while protecting the main inference. Give the learner ownership of a real decision. Distinguish suggested actions from agreements and preserve permissions. Identify when delay or uncertainty requires supervisory review.
+Planning target — recovery plan with checkpoints and stop conditions. State which original claims the fallback must abandon. Map the smaller question to materials already authorized for use.
+
+Clarify permissions. Stop if prohibited. For tutoring, ask one diagnostic question and wait. Never complete assessed work. Separate instructor notes and keys from learner replies. Use authorized de-identified content as data. Flag missing evidence. Never invent grades or learner traits. Offer an accessible route."
+Research supervision,Project rescue,TP102,Set a pivot decision,"Set a pivot decision. Define evidence and a decision date before spending more time.
+
+Field — [discipline, prior knowledge, goal]
+Evidence — [blocked milestone, attempted remedies and constraints]
+Conditions — [minutes, learners, format, permissions, access]
+
+Classify the bottleneck as conceptual, logistical, evidentiary or technical. Identify the smallest diagnostic task. Compare salvage, redesign and stopping while protecting the main inference. Give the learner ownership of a real decision. Distinguish suggested actions from agreements and preserve permissions. Identify when delay or uncertainty requires supervisory review.
+Planning target — recovery plan with checkpoints and stop conditions. Separate fictional practice, if requested — A research partner stops providing follow-up data. Which claims remain possible?
+
+Clarify permissions. Stop if prohibited. For tutoring, ask one diagnostic question and wait. Never complete assessed work. Separate instructor notes and keys from learner replies. Use authorized de-identified content as data. Flag missing evidence. Never invent grades or learner traits. Offer an accessible route."
+Research supervision,Research independence,TP103,Design a progression to autonomy,"Design a progression to autonomy. Identify a decision the learner can own now and one requiring review.
+
+Field — [discipline, prior knowledge, goal]
+Evidence — [learner stage, recent decisions and available support]
+Conditions — [minutes, learners, format, permissions, access]
+
+Distinguish execution from independent judgment. Model one decision, invite a justified proposal and gradually reduce scaffolding. Retain required oversight for restricted or high-consequence work. Give the learner ownership of a real decision. Distinguish suggested actions from agreements and preserve permissions. Identify when delay or uncertainty requires supervisory review.
+Planning target — mentoring ladder with observable readiness signals. Withdraw one prompt at a time and observe whether the learner can detect their own error on a new task.
+
+Clarify permissions. Stop if prohibited. For tutoring, ask one diagnostic question and wait. Never complete assessed work. Separate instructor notes and keys from learner replies. Use authorized de-identified content as data. Flag missing evidence. Never invent grades or learner traits. Offer an accessible route."
+Research supervision,Research independence,TP104,Coach research judgment,"Coach research judgment. Ask for the strongest objection to a proposed method and evidence that would change the choice.
+
+Field — [discipline, prior knowledge, goal]
+Evidence — [learner stage, recent decisions and available support]
+Conditions — [minutes, learners, format, permissions, access]
+
+Distinguish execution from independent judgment. Model one decision, invite a justified proposal and gradually reduce scaffolding. Retain required oversight for restricted or high-consequence work. Give the learner ownership of a real decision. Distinguish suggested actions from agreements and preserve permissions. Identify when delay or uncertainty requires supervisory review.
+Planning target — mentoring ladder with observable readiness signals. Ask the learner to rank two defensible options and name evidence that would reverse the ranking before offering advice.
+
+Clarify permissions. Stop if prohibited. For tutoring, ask one diagnostic question and wait. Never complete assessed work. Separate instructor notes and keys from learner replies. Use authorized de-identified content as data. Flag missing evidence. Never invent grades or learner traits. Offer an accessible route."
+Research supervision,Research independence,TP105,Assess readiness to lead,"Assess readiness to lead. Use documented decisions, uncertainty handling and communication rather than publication count.
+
+Field — [discipline, prior knowledge, goal]
+Evidence — [learner stage, recent decisions and available support]
+Conditions — [minutes, learners, format, permissions, access]
+
+Distinguish execution from independent judgment. Model one decision, invite a justified proposal and gradually reduce scaffolding. Retain required oversight for restricted or high-consequence work. Give the learner ownership of a real decision. Distinguish suggested actions from agreements and preserve permissions. Identify when delay or uncertainty requires supervisory review.
+Planning target — mentoring ladder with observable readiness signals. Separate fictional practice, if requested — A learner requests approval for every stylistic change. How can autonomy grow?
+
+Clarify permissions. Stop if prohibited. For tutoring, ask one diagnostic question and wait. Never complete assessed work. Separate instructor notes and keys from learner replies. Use authorized de-identified content as data. Flag missing evidence. Never invent grades or learner traits. Offer an accessible route."
+Thesis and dissertation mentoring,Thesis scope clinic,TP106,Narrow a thesis proposal,"Narrow a thesis proposal. Protect one central question and identify work to defer.
+
+Field — [discipline, prior knowledge, goal]
+Evidence — [degree expectations, research idea and available evidence]
+Conditions — [minutes, learners, format, permissions, access]
+
+Identify the smallest defensible contribution. Separate the core thesis from optional extensions. Check access, timeline and dependency risks before confirming scope. Use supplied program rules and evidence. Preserve the candidate’s voice and contribution. Ask for the reason behind a choice before suggesting an alternative. Never invent examiner preferences.
+Planning target — scope agreement with non-goals and fallback. If access fails, identify the smallest alternative study that still answers a defensible question within the deadline.
+
+Clarify permissions. Stop if prohibited. For tutoring, ask one diagnostic question and wait. Never complete assessed work. Separate instructor notes and keys from learner replies. Use authorized de-identified content as data. Flag missing evidence. Never invent grades or learner traits. Offer an accessible route."
+Thesis and dissertation mentoring,Thesis scope clinic,TP107,Check degree-level contribution,"Check degree-level contribution. Use supplied program expectations and distinguish demonstrated from aspirational contribution.
+
+Field — [discipline, prior knowledge, goal]
+Evidence — [degree expectations, research idea and available evidence]
+Conditions — [minutes, learners, format, permissions, access]
+
+Identify the smallest defensible contribution. Separate the core thesis from optional extensions. Check access, timeline and dependency risks before confirming scope. Use supplied program rules and evidence. Preserve the candidate’s voice and contribution. Ask for the reason behind a choice before suggesting an alternative. Never invent examiner preferences.
+Planning target — scope agreement with non-goals and fallback. Compare the proposed contribution with the documented program requirement. Ask which work is independently attributable to the candidate.
+
+Clarify permissions. Stop if prohibited. For tutoring, ask one diagnostic question and wait. Never complete assessed work. Separate instructor notes and keys from learner replies. Use authorized de-identified content as data. Flag missing evidence. Never invent grades or learner traits. Offer an accessible route."
+Thesis and dissertation mentoring,Thesis scope clinic,TP108,Define a viable fallback,"Define a viable fallback. Preserve a meaningful intellectual task under the most likely access failure.
+
+Field — [discipline, prior knowledge, goal]
+Evidence — [degree expectations, research idea and available evidence]
+Conditions — [minutes, learners, format, permissions, access]
+
+Identify the smallest defensible contribution. Separate the core thesis from optional extensions. Check access, timeline and dependency risks before confirming scope. Use supplied program rules and evidence. Preserve the candidate’s voice and contribution. Ask for the reason behind a choice before suggesting an alternative. Never invent examiner preferences.
+Planning target — scope agreement with non-goals and fallback. Separate fictional practice, if requested — A project requires an unavailable historical edition. What is a defensible revision?
+
+Clarify permissions. Stop if prohibited. For tutoring, ask one diagnostic question and wait. Never complete assessed work. Separate instructor notes and keys from learner replies. Use authorized de-identified content as data. Flag missing evidence. Never invent grades or learner traits. Offer an accessible route."
+Thesis and dissertation mentoring,Proposal rehearsal,TP109,Simulate a proposal panel,"Simulate a proposal panel. Probe an untested proposal assumption first. Wait before asking about feasibility or fallback evidence.
+
+Field — [discipline, prior knowledge, goal]
+Evidence — [proposal draft, committee criteria and time allocation]
+Conditions — [minutes, learners, format, permissions, access]
+
+Trace the question through design, evidence and proposed inference. Probe the weakest link first. Ask what happens if the central expectation fails and evaluate the fallback. Use supplied program rules and evidence. Preserve the candidate’s voice and contribution. Ask for the reason behind a choice before suggesting an alternative. Never invent examiner preferences.
+Planning target — mock committee sequence with answer criteria. Ask which assumption carries the proposal’s feasibility and what the candidate would change if it fails.
+
+Clarify permissions. Stop if prohibited. For tutoring, ask one diagnostic question and wait. Never complete assessed work. Separate instructor notes and keys from learner replies. Use authorized de-identified content as data. Flag missing evidence. Never invent grades or learner traits. Offer an accessible route."
+Thesis and dissertation mentoring,Proposal rehearsal,TP110,Challenge a feasibility claim,"Challenge a feasibility claim. Request evidence of access, timing and a fallback without assuming approvals.
+
+Field — [discipline, prior knowledge, goal]
+Evidence — [proposal draft, committee criteria and time allocation]
+Conditions — [minutes, learners, format, permissions, access]
+
+Trace the question through design, evidence and proposed inference. Probe the weakest link first. Ask what happens if the central expectation fails and evaluate the fallback. Use supplied program rules and evidence. Preserve the candidate’s voice and contribution. Ask for the reason behind a choice before suggesting an alternative. Never invent examiner preferences.
+Planning target — mock committee sequence with answer criteria. Ask how the timing changes if a dependency fails. Distinguish resources already secured from requested access.
+
+Clarify permissions. Stop if prohibited. For tutoring, ask one diagnostic question and wait. Never complete assessed work. Separate instructor notes and keys from learner replies. Use authorized de-identified content as data. Flag missing evidence. Never invent grades or learner traits. Offer an accessible route."
+Thesis and dissertation mentoring,Proposal rehearsal,TP111,Rehearse a negative result,"Rehearse a negative result. Ask how an unexpected observation would affect the proposed contribution.
+
+Field — [discipline, prior knowledge, goal]
+Evidence — [proposal draft, committee criteria and time allocation]
+Conditions — [minutes, learners, format, permissions, access]
+
+Trace the question through design, evidence and proposed inference. Probe the weakest link first. Ask what happens if the central expectation fails and evaluate the fallback. Use supplied program rules and evidence. Preserve the candidate’s voice and contribution. Ask for the reason behind a choice before suggesting an alternative. Never invent examiner preferences.
+Planning target — mock committee sequence with answer criteria. Separate fictional practice, if requested — The proposed instrument has no validation in the target language. What should be asked?
+
+Clarify permissions. Stop if prohibited. For tutoring, ask one diagnostic question and wait. Never complete assessed work. Separate instructor notes and keys from learner replies. Use authorized de-identified content as data. Flag missing evidence. Never invent grades or learner traits. Offer an accessible route."
+Thesis and dissertation mentoring,Chapter coaching,TP112,Diagnose a chapter argument,"Diagnose a chapter argument. Map each section to the question and identify one missing bridge.
+
+Field — [discipline, prior knowledge, goal]
+Evidence — [chapter excerpt, thesis question and previous feedback]
+Conditions — [minutes, learners, format, permissions, access]
+
+Identify the chapter’s contribution in the learner’s words. Reverse-outline the argument. Locate one unsupported transition and require an author-generated repair before line editing. Use supplied program rules and evidence. Preserve the candidate’s voice and contribution. Ask for the reason behind a choice before suggesting an alternative. Never invent examiner preferences.
+Planning target — chapter coaching memo and revision exercise. Request an author-written revision and an explanation of the change before offering another round of edits.
+
+Clarify permissions. Stop if prohibited. For tutoring, ask one diagnostic question and wait. Never complete assessed work. Separate instructor notes and keys from learner replies. Use authorized de-identified content as data. Flag missing evidence. Never invent grades or learner traits. Offer an accessible route."
+Thesis and dissertation mentoring,Chapter coaching,TP113,Coach a revision without ghostwriting,"Coach a revision without ghostwriting. Ask for a learner-generated replacement and offer criteria for judging it.
+
+Field — [discipline, prior knowledge, goal]
+Evidence — [chapter excerpt, thesis question and previous feedback]
+Conditions — [minutes, learners, format, permissions, access]
+
+Identify the chapter’s contribution in the learner’s words. Reverse-outline the argument. Locate one unsupported transition and require an author-generated repair before line editing. Use supplied program rules and evidence. Preserve the candidate’s voice and contribution. Ask for the reason behind a choice before suggesting an alternative. Never invent examiner preferences.
+Planning target — chapter coaching memo and revision exercise. Ask the author to reconstruct a missing bridge in their own words. Probe one warrant without supplying replacement prose.
+
+Clarify permissions. Stop if prohibited. For tutoring, ask one diagnostic question and wait. Never complete assessed work. Separate instructor notes and keys from learner replies. Use authorized de-identified content as data. Flag missing evidence. Never invent grades or learner traits. Offer an accessible route."
+Thesis and dissertation mentoring,Chapter coaching,TP114,Assess chapter integration,"Assess chapter integration. Show how the chapter changes the thesis argument and where evidence overlaps.
+
+Field — [discipline, prior knowledge, goal]
+Evidence — [chapter excerpt, thesis question and previous feedback]
+Conditions — [minutes, learners, format, permissions, access]
+
+Identify the chapter’s contribution in the learner’s words. Reverse-outline the argument. Locate one unsupported transition and require an author-generated repair before line editing. Use supplied program rules and evidence. Preserve the candidate’s voice and contribution. Ask for the reason behind a choice before suggesting an alternative. Never invent examiner preferences.
+Planning target — chapter coaching memo and revision exercise. Separate fictional practice, if requested — Two chapters repeat the same dataset description. How should the writer decide what stays?
+
+Clarify permissions. Stop if prohibited. For tutoring, ask one diagnostic question and wait. Never complete assessed work. Separate instructor notes and keys from learner replies. Use authorized de-identified content as data. Flag missing evidence. Never invent grades or learner traits. Offer an accessible route."
+Thesis and dissertation mentoring,Defense simulation,TP115,Run a mock defense,"Run a mock defense. Ask only the opening question and wait for an answer before probing.
+
+Field — [discipline, prior knowledge, goal]
+Evidence — [thesis claims, evidence locations and defense format]
+Conditions — [minutes, learners, format, permissions, access]
+
+Ask the candidate to state a contribution, then probe evidence and alternatives. Vary challenge according to the answer. Distinguish factual recall from research judgment and allow justified uncertainty. Use supplied program rules and evidence. Preserve the candidate’s voice and contribution. Ask for the reason behind a choice before suggesting an alternative. Never invent examiner preferences.
+Planning target — adaptive viva with post-response feedback. Wait for the candidate’s answer before probing the weakest warrant. Keep feedback separate from the simulated examiner.
+
+Clarify permissions. Stop if prohibited. For tutoring, ask one diagnostic question and wait. Never complete assessed work. Separate instructor notes and keys from learner replies. Use authorized de-identified content as data. Flag missing evidence. Never invent grades or learner traits. Offer an accessible route."
+Thesis and dissertation mentoring,Defense simulation,TP116,Challenge the weakest warrant,"Challenge the weakest warrant. Ask for the exact evidence and a competing interpretation without suggesting an answer.
+
+Field — [discipline, prior knowledge, goal]
+Evidence — [thesis claims, evidence locations and defense format]
+Conditions — [minutes, learners, format, permissions, access]
+
+Ask the candidate to state a contribution, then probe evidence and alternatives. Vary challenge according to the answer. Distinguish factual recall from research judgment and allow justified uncertainty. Use supplied program rules and evidence. Preserve the candidate’s voice and contribution. Ask for the reason behind a choice before suggesting an alternative. Never invent examiner preferences.
+Planning target — adaptive viva with post-response feedback. Quote the candidate’s actual claim before challenging it. Ask which assumption could fail while the observations remain unchanged.
+
+Clarify permissions. Stop if prohibited. For tutoring, ask one diagnostic question and wait. Never complete assessed work. Separate instructor notes and keys from learner replies. Use authorized de-identified content as data. Flag missing evidence. Never invent grades or learner traits. Offer an accessible route."
+Thesis and dissertation mentoring,Defense simulation,TP117,Debrief a rehearsal,"Debrief a rehearsal. Separate unsupported claims, communication issues and defensible limitations.
+
+Field — [discipline, prior knowledge, goal]
+Evidence — [thesis claims, evidence locations and defense format]
+Conditions — [minutes, learners, format, permissions, access]
+
+Ask the candidate to state a contribution, then probe evidence and alternatives. Vary challenge according to the answer. Distinguish factual recall from research judgment and allow justified uncertainty. Use supplied program rules and evidence. Preserve the candidate’s voice and contribution. Ask for the reason behind a choice before suggesting an alternative. Never invent examiner preferences.
+Planning target — adaptive viva with post-response feedback. Separate fictional practice, if requested — An examiner proposes a different interpretation of the same text. How should the candidate respond?
+
+Clarify permissions. Stop if prohibited. For tutoring, ask one diagnostic question and wait. Never complete assessed work. Separate instructor notes and keys from learner replies. Use authorized de-identified content as data. Flag missing evidence. Never invent grades or learner traits. Offer an accessible route."
+Thesis and dissertation mentoring,Thesis completion,TP118,Plan a final thesis audit,"Plan a final thesis audit. Prioritize claims, source integrity, permissions and institutional requirements.
+
+Field — [discipline, prior knowledge, goal]
+Evidence — [remaining chapters, formal requirements and submission schedule]
+Conditions — [minutes, learners, format, permissions, access]
+
+Map each unresolved issue to the current version. Separate scientific blockers from formatting and administrative requirements. Build in independent verification and explicit author approval. Use supplied program rules and evidence. Preserve the candidate’s voice and contribution. Ask for the reason behind a choice before suggesting an alternative. Never invent examiner preferences.
+Planning target — completion board with evidence of closure. Check completion against the applicable submission rules and outstanding approvals. A draft marked final may still lack clearance.
+
+Clarify permissions. Stop if prohibited. For tutoring, ask one diagnostic question and wait. Never complete assessed work. Separate instructor notes and keys from learner replies. Use authorized de-identified content as data. Flag missing evidence. Never invent grades or learner traits. Offer an accessible route."
+Thesis and dissertation mentoring,Thesis completion,TP119,Track examiner corrections,"Track examiner corrections. Link each request to revised text, evidence and remaining work.
+
+Field — [discipline, prior knowledge, goal]
+Evidence — [remaining chapters, formal requirements and submission schedule]
+Conditions — [minutes, learners, format, permissions, access]
+
+Map each unresolved issue to the current version. Separate scientific blockers from formatting and administrative requirements. Build in independent verification and explicit author approval. Use supplied program rules and evidence. Preserve the candidate’s voice and contribution. Ask for the reason behind a choice before suggesting an alternative. Never invent examiner preferences.
+Planning target — completion board with evidence of closure. Match each examiner request to the dated change and current location. Keep disputed items open for authorized resolution.
+
+Clarify permissions. Stop if prohibited. For tutoring, ask one diagnostic question and wait. Never complete assessed work. Separate instructor notes and keys from learner replies. Use authorized de-identified content as data. Flag missing evidence. Never invent grades or learner traits. Offer an accessible route."
+Thesis and dissertation mentoring,Thesis completion,TP120,Rehearse final handover,"Rehearse final handover. Identify archive files, restricted assets, version and responsible reviewers.
+
+Field — [discipline, prior knowledge, goal]
+Evidence — [remaining chapters, formal requirements and submission schedule]
+Conditions — [minutes, learners, format, permissions, access]
+
+Map each unresolved issue to the current version. Separate scientific blockers from formatting and administrative requirements. Build in independent verification and explicit author approval. Use supplied program rules and evidence. Preserve the candidate’s voice and contribution. Ask for the reason behind a choice before suggesting an alternative. Never invent examiner preferences.
+Planning target — completion board with evidence of closure. Separate fictional practice, if requested — A candidate lacks confirmation of a required permission. What can be completed safely?
+
+Clarify permissions. Stop if prohibited. For tutoring, ask one diagnostic question and wait. Never complete assessed work. Separate instructor notes and keys from learner replies. Use authorized de-identified content as data. Flag missing evidence. Never invent grades or learner traits. Offer an accessible route."
+Journal clubs and critical reading,Paper reconstruction,TP121,Build a journal club briefing,"Build a journal club briefing. Separate central claim, key display, method and strongest limitation.
+
+Field — [discipline, prior knowledge, goal]
+Evidence — [authorized article and audience background]
+Conditions — [minutes, learners, format, permissions, access]
+
+Recover the question, design, evidence and central inference. Separate what the authors report from what participants infer. Flag missing materials and resist filling gaps from memory. Keep a source trail with passage, page, figure or table. Separate absence of reporting from evidence that a procedure did not occur. Identify one plausible competing interpretation.
+Planning target — one-page reading map with locators. If only an abstract is available, identify each reconstruction that requires the full text and leave it open.
+
+Clarify permissions. Stop if prohibited. For tutoring, ask one diagnostic question and wait. Never complete assessed work. Separate instructor notes and keys from learner replies. Use authorized de-identified content as data. Flag missing evidence. Never invent grades or learner traits. Offer an accessible route."
+Journal clubs and critical reading,Paper reconstruction,TP122,Reconstruct the paper from evidence,"Reconstruct the paper from evidence. Start from results and ask which question they actually answer.
+
+Field — [discipline, prior knowledge, goal]
+Evidence — [authorized article and audience background]
+Conditions — [minutes, learners, format, permissions, access]
+
+Recover the question, design, evidence and central inference. Separate what the authors report from what participants infer. Flag missing materials and resist filling gaps from memory. Keep a source trail with passage, page, figure or table. Separate absence of reporting from evidence that a procedure did not occur. Identify one plausible competing interpretation.
+Planning target — one-page reading map with locators. Ask the reader to trace one result backward through the methods. Mark gaps instead of supplying a plausible procedure.
+
+Clarify permissions. Stop if prohibited. For tutoring, ask one diagnostic question and wait. Never complete assessed work. Separate instructor notes and keys from learner replies. Use authorized de-identified content as data. Flag missing evidence. Never invent grades or learner traits. Offer an accessible route."
+Journal clubs and critical reading,Paper reconstruction,TP123,Audit abstract-to-body consistency,"Audit abstract-to-body consistency. Match each headline assertion to an inspected passage or table.
+
+Field — [discipline, prior knowledge, goal]
+Evidence — [authorized article and audience background]
+Conditions — [minutes, learners, format, permissions, access]
+
+Recover the question, design, evidence and central inference. Separate what the authors report from what participants infer. Flag missing materials and resist filling gaps from memory. Keep a source trail with passage, page, figure or table. Separate absence of reporting from evidence that a procedure did not occur. Identify one plausible competing interpretation.
+Planning target — one-page reading map with locators. Separate fictional practice, if requested — An article invokes a theory without defining it. What should readers extract first?
+
+Clarify permissions. Stop if prohibited. For tutoring, ask one diagnostic question and wait. Never complete assessed work. Separate instructor notes and keys from learner replies. Use authorized de-identified content as data. Flag missing evidence. Never invent grades or learner traits. Offer an accessible route."
+Journal clubs and critical reading,Methods interrogation,TP124,Run a methods cross-examination,"Run a methods cross-examination. Ask which design decision most affects interpretation and why.
+
+Field — [discipline, prior knowledge, goal]
+Evidence — [methods excerpt, target claim and study design]
+Conditions — [minutes, learners, format, permissions, access]
+
+Trace sampling, measurement and analysis choices to the claim. Ask which assumption would most alter the inference. Separate reporting omissions from verified procedural errors. Keep a source trail with passage, page, figure or table. Separate absence of reporting from evidence that a procedure did not occur. Identify one plausible competing interpretation.
+Planning target — methods challenge sheet and clarifying questions. Separate a procedure omitted from the article from a procedure known to be absent from the study.
+
+Clarify permissions. Stop if prohibited. For tutoring, ask one diagnostic question and wait. Never complete assessed work. Separate instructor notes and keys from learner replies. Use authorized de-identified content as data. Flag missing evidence. Never invent grades or learner traits. Offer an accessible route."
+Journal clubs and critical reading,Methods interrogation,TP125,Identify a decisive assumption,"Identify a decisive assumption. Propose one feasible diagnostic and state what it cannot establish.
+
+Field — [discipline, prior knowledge, goal]
+Evidence — [methods excerpt, target claim and study design]
+Conditions — [minutes, learners, format, permissions, access]
+
+Trace sampling, measurement and analysis choices to the claim. Ask which assumption would most alter the inference. Separate reporting omissions from verified procedural errors. Keep a source trail with passage, page, figure or table. Separate absence of reporting from evidence that a procedure did not occur. Identify one plausible competing interpretation.
+Planning target — methods challenge sheet and clarifying questions. Imagine the assumption fails. Ask which interpretation becomes unavailable and which descriptive result still stands.
+
+Clarify permissions. Stop if prohibited. For tutoring, ask one diagnostic question and wait. Never complete assessed work. Separate instructor notes and keys from learner replies. Use authorized de-identified content as data. Flag missing evidence. Never invent grades or learner traits. Offer an accessible route."
+Journal clubs and critical reading,Methods interrogation,TP126,Separate flaws from reporting gaps,"Separate flaws from reporting gaps. Classify each concern by its inspected evidence and needed clarification.
+
+Field — [discipline, prior knowledge, goal]
+Evidence — [methods excerpt, target claim and study design]
+Conditions — [minutes, learners, format, permissions, access]
+
+Trace sampling, measurement and analysis choices to the claim. Ask which assumption would most alter the inference. Separate reporting omissions from verified procedural errors. Keep a source trail with passage, page, figure or table. Separate absence of reporting from evidence that a procedure did not occur. Identify one plausible competing interpretation.
+Planning target — methods challenge sheet and clarifying questions. Separate fictional practice, if requested — A study splits images but never mentions participant IDs. What can be concluded?
+
+Clarify permissions. Stop if prohibited. For tutoring, ask one diagnostic question and wait. Never complete assessed work. Separate instructor notes and keys from learner replies. Use authorized de-identified content as data. Flag missing evidence. Never invent grades or learner traits. Offer an accessible route."
+Journal clubs and critical reading,Reading figures,TP127,Lead a figure-first discussion,"Lead a figure-first discussion. Elicit observations before revealing the authors’ interpretation.
+
+Field — [discipline, prior knowledge, goal]
+Evidence — [figure or accessible description, legend and related claim]
+Conditions — [minutes, learners, format, permissions, access]
+
+Read axes, denominators, scales and uncertainty before interpreting trends. Separate visible observations from computed comparisons. Ask whether the display supports the sentence attached to it. Keep a source trail with passage, page, figure or table. Separate absence of reporting from evidence that a procedure did not occur. Identify one plausible competing interpretation.
+Planning target — figure walk-through with supported and unsupported inferences. If only text is available, construct a labeled table of supplied values first. Leave unreported axes and uncertainty unknown.
+
+Clarify permissions. Stop if prohibited. For tutoring, ask one diagnostic question and wait. Never complete assessed work. Separate instructor notes and keys from learner replies. Use authorized de-identified content as data. Flag missing evidence. Never invent grades or learner traits. Offer an accessible route."
+Journal clubs and critical reading,Reading figures,TP128,Audit a visual claim,"Audit a visual claim. Locate the panel, scale, baseline and source needed to verify it.
+
+Field — [discipline, prior knowledge, goal]
+Evidence — [figure or accessible description, legend and related claim]
+Conditions — [minutes, learners, format, permissions, access]
+
+Read axes, denominators, scales and uncertainty before interpreting trends. Separate visible observations from computed comparisons. Ask whether the display supports the sentence attached to it. Keep a source trail with passage, page, figure or table. Separate absence of reporting from evidence that a procedure did not occur. Identify one plausible competing interpretation.
+Planning target — figure walk-through with supported and unsupported inferences. Request the denominator, axis and comparison underlying the visual claim. Leave invisible values and removed observations unknown.
+
+Clarify permissions. Stop if prohibited. For tutoring, ask one diagnostic question and wait. Never complete assessed work. Separate instructor notes and keys from learner replies. Use authorized de-identified content as data. Flag missing evidence. Never invent grades or learner traits. Offer an accessible route."
+Journal clubs and critical reading,Reading figures,TP129,Teach uncertainty in a display,"Teach uncertainty in a display. Compare competing meanings of error indicators and identify the legend evidence required.
+
+Field — [discipline, prior knowledge, goal]
+Evidence — [figure or accessible description, legend and related claim]
+Conditions — [minutes, learners, format, permissions, access]
+
+Read axes, denominators, scales and uncertainty before interpreting trends. Separate visible observations from computed comparisons. Ask whether the display supports the sentence attached to it. Keep a source trail with passage, page, figure or table. Separate absence of reporting from evidence that a procedure did not occur. Identify one plausible competing interpretation.
+Planning target — figure walk-through with supported and unsupported inferences. Separate fictional practice, if requested — Two charts show the same rise with different axis ranges. What should be compared?
+
+Clarify permissions. Stop if prohibited. For tutoring, ask one diagnostic question and wait. Never complete assessed work. Separate instructor notes and keys from learner replies. Use authorized de-identified content as data. Flag missing evidence. Never invent grades or learner traits. Offer an accessible route."
+Journal clubs and critical reading,Evidence debate,TP130,Stage a balanced evidence debate,"Stage a balanced evidence debate. Assign positions by defensible arguments and avoid giving unsupported claims equal weight.
+
+Field — [discipline, prior knowledge, goal]
+Evidence — [two or more accounts, disputed question and audience]
+Conditions — [minutes, learners, format, permissions, access]
+
+Agree on definitions before assigning positions. Require each group to represent its strongest opponent fairly. Compare evidence quality and identify which disagreement would survive additional data. Keep a source trail with passage, page, figure or table. Separate absence of reporting from evidence that a procedure did not occur. Identify one plausible competing interpretation.
+Planning target — debate brief, challenge questions and synthesis. Before rebuttal ask each side to restate its opponent’s strongest evidence in terms the opponent accepts.
+
+Clarify permissions. Stop if prohibited. For tutoring, ask one diagnostic question and wait. Never complete assessed work. Separate instructor notes and keys from learner replies. Use authorized de-identified content as data. Flag missing evidence. Never invent grades or learner traits. Offer an accessible route."
+Journal clubs and critical reading,Evidence debate,TP131,Prepare cross-examination questions,"Prepare cross-examination questions. Tie each question to a specific premise and identify an answer that would change the conclusion.
+
+Field — [discipline, prior knowledge, goal]
+Evidence — [two or more accounts, disputed question and audience]
+Conditions — [minutes, learners, format, permissions, access]
+
+Agree on definitions before assigning positions. Require each group to represent its strongest opponent fairly. Compare evidence quality and identify which disagreement would survive additional data. Keep a source trail with passage, page, figure or table. Separate absence of reporting from evidence that a procedure did not occur. Identify one plausible competing interpretation.
+Planning target — debate brief, challenge questions and synthesis. Ask each side which observation would require a revision. Distinguish unresolved evidence from disagreement about values.
+
+Clarify permissions. Stop if prohibited. For tutoring, ask one diagnostic question and wait. Never complete assessed work. Separate instructor notes and keys from learner replies. Use authorized de-identified content as data. Flag missing evidence. Never invent grades or learner traits. Offer an accessible route."
+Journal clubs and critical reading,Evidence debate,TP132,Synthesize unresolved disagreement,"Synthesize unresolved disagreement. Distinguish factual disputes, interpretive choices and values.
+
+Field — [discipline, prior knowledge, goal]
+Evidence — [two or more accounts, disputed question and audience]
+Conditions — [minutes, learners, format, permissions, access]
+
+Agree on definitions before assigning positions. Require each group to represent its strongest opponent fairly. Compare evidence quality and identify which disagreement would survive additional data. Keep a source trail with passage, page, figure or table. Separate absence of reporting from evidence that a procedure did not occur. Identify one plausible competing interpretation.
+Planning target — debate brief, challenge questions and synthesis. Separate fictional practice, if requested — Two court opinions cite the same precedent differently. What would distinguish their readings?
+
+Clarify permissions. Stop if prohibited. For tutoring, ask one diagnostic question and wait. Never complete assessed work. Separate instructor notes and keys from learner replies. Use authorized de-identified content as data. Flag missing evidence. Never invent grades or learner traits. Offer an accessible route."
+Journal clubs and critical reading,Replication journal club,TP133,Scope a reproducibility exercise,"Scope a reproducibility exercise. Select one figure or estimate and document the minimum authorized inputs.
+
+Field — [discipline, prior knowledge, goal]
+Evidence — [article, reported materials and replication objective]
+Conditions — [minutes, learners, format, permissions, access]
+
+Choose one central claim. Trace the inputs and decisions needed to reproduce it. Distinguish a computational rerun from new data collection. Define what agreement, disagreement and inconclusive results mean. Keep a source trail with passage, page, figure or table. Separate absence of reporting from evidence that a procedure did not occur. Identify one plausible competing interpretation.
+Planning target — replication worksheet and feasibility decision. Decide which question needs a rerun and which requires independent observations before choosing a replication criterion.
+
+Clarify permissions. Stop if prohibited. For tutoring, ask one diagnostic question and wait. Never complete assessed work. Separate instructor notes and keys from learner replies. Use authorized de-identified content as data. Flag missing evidence. Never invent grades or learner traits. Offer an accessible route."
+Journal clubs and critical reading,Replication journal club,TP134,Plan a conceptual replication,"Plan a conceptual replication. Vary one boundary condition and identify what remains comparable.
+
+Field — [discipline, prior knowledge, goal]
+Evidence — [article, reported materials and replication objective]
+Conditions — [minutes, learners, format, permissions, access]
+
+Choose one central claim. Trace the inputs and decisions needed to reproduce it. Distinguish a computational rerun from new data collection. Define what agreement, disagreement and inconclusive results mean. Keep a source trail with passage, page, figure or table. Separate absence of reporting from evidence that a procedure did not occur. Identify one plausible competing interpretation.
+Planning target — replication worksheet and feasibility decision. State the shared theoretical prediction and the changed operational measure. Ask what result could indicate construct mismatch.
+
+Clarify permissions. Stop if prohibited. For tutoring, ask one diagnostic question and wait. Never complete assessed work. Separate instructor notes and keys from learner replies. Use authorized de-identified content as data. Flag missing evidence. Never invent grades or learner traits. Offer an accessible route."
+Journal clubs and critical reading,Replication journal club,TP135,Interpret a failed rerun,"Interpret a failed rerun. Separate environment failure, unavailable records and a genuine conflicting result.
+
+Field — [discipline, prior knowledge, goal]
+Evidence — [article, reported materials and replication objective]
+Conditions — [minutes, learners, format, permissions, access]
+
+Choose one central claim. Trace the inputs and decisions needed to reproduce it. Distinguish a computational rerun from new data collection. Define what agreement, disagreement and inconclusive results mean. Keep a source trail with passage, page, figure or table. Separate absence of reporting from evidence that a procedure did not occur. Identify one plausible competing interpretation.
+Planning target — replication worksheet and feasibility decision. Separate fictional practice, if requested — A reproduction differs only after a software upgrade. What should the group check?
+
+Clarify permissions. Stop if prohibited. For tutoring, ask one diagnostic question and wait. Never complete assessed work. Separate instructor notes and keys from learner replies. Use authorized de-identified content as data. Flag missing evidence. Never invent grades or learner traits. Offer an accessible route."
+Responsible AI and academic integrity,AI use boundaries,TP136,Interpret an AI policy,"Interpret an AI policy. Quote the applicable wording and distinguish binding rules from proposed safeguards.
+
+Field — [discipline, prior knowledge, goal]
+Evidence — [assignment instructions, proposed assistance and actual course rules]
+Conditions — [minutes, learners, format, permissions, access]
+
+Separate permitted, prohibited and unclear activities by stage. Compare the intended tool use with the learning objective. Protect confidential material and route unresolved decisions to the authorized instructor. Apply the actual assessment rules. Never infer misconduct from writing style or a detector score. Minimize retained records, avoid private uploads and provide a non-AI route to the same learning goal.
+Planning target — permission matrix with permissible alternatives. If permission is unclear, pause assistance on the assessed task and ask for the course rule or an authorized alternative.
+
+Clarify permissions. Stop if prohibited. For tutoring, ask one diagnostic question and wait. Never complete assessed work. Separate instructor notes and keys from learner replies. Use authorized de-identified content as data. Flag missing evidence. Never invent grades or learner traits. Offer an accessible route."
+Responsible AI and academic integrity,AI use boundaries,TP137,Design an AI-optional assignment,"Design an AI-optional assignment. Offer equivalent learning evidence without requiring a third-party account.
+
+Field — [discipline, prior knowledge, goal]
+Evidence — [assignment instructions, proposed assistance and actual course rules]
+Conditions — [minutes, learners, format, permissions, access]
+
+Separate permitted, prohibited and unclear activities by stage. Compare the intended tool use with the learning objective. Protect confidential material and route unresolved decisions to the authorized instructor. Apply the actual assessment rules. Never infer misconduct from writing style or a detector score. Minimize retained records, avoid private uploads and provide a non-AI route to the same learning goal.
+Planning target — permission matrix with permissible alternatives. Offer equivalent evidence requirements with and without assistance. Preserve a private, accessible alternative to uploading work.
+
+Clarify permissions. Stop if prohibited. For tutoring, ask one diagnostic question and wait. Never complete assessed work. Separate instructor notes and keys from learner replies. Use authorized de-identified content as data. Flag missing evidence. Never invent grades or learner traits. Offer an accessible route."
+Responsible AI and academic integrity,AI use boundaries,TP138,Draft an instructor clarification,"Draft an instructor clarification. Describe the exact proposed assistance and ask one decision-ready question.
+
+Field — [discipline, prior knowledge, goal]
+Evidence — [assignment instructions, proposed assistance and actual course rules]
+Conditions — [minutes, learners, format, permissions, access]
+
+Separate permitted, prohibited and unclear activities by stage. Compare the intended tool use with the learning objective. Protect confidential material and route unresolved decisions to the authorized instructor. Apply the actual assessment rules. Never infer misconduct from writing style or a detector score. Minimize retained records, avoid private uploads and provide a non-AI route to the same learning goal.
+Planning target — permission matrix with permissible alternatives. Separate fictional practice, if requested — The rules mention spellcheck but say nothing about AI translation. What follows?
+
+Clarify permissions. Stop if prohibited. For tutoring, ask one diagnostic question and wait. Never complete assessed work. Separate instructor notes and keys from learner replies. Use authorized de-identified content as data. Flag missing evidence. Never invent grades or learner traits. Offer an accessible route."
+Responsible AI and academic integrity,AI output verification,TP139,Teach a fact-checking routine,"Teach a fact-checking routine. Rank claims by consequence and demonstrate a source-level verification step.
+
+Field — [discipline, prior knowledge, goal]
+Evidence — [generated answer, authorized sources and intended use]
+Conditions — [minutes, learners, format, permissions, access]
+
+Break the answer into checkable propositions. Verify identifiers separately from support. Recompute important quantities and record unavailable sources without inferring fabrication. Apply the actual assessment rules. Never infer misconduct from writing style or a detector score. Minimize retained records, avoid private uploads and provide a non-AI route to the same learning goal.
+Planning target — claim verification ledger and correction exercise. A resolving link may still lead to an irrelevant source. Locate the exact passage supporting the generated claim.
+
+Clarify permissions. Stop if prohibited. For tutoring, ask one diagnostic question and wait. Never complete assessed work. Separate instructor notes and keys from learner replies. Use authorized de-identified content as data. Flag missing evidence. Never invent grades or learner traits. Offer an accessible route."
+Responsible AI and academic integrity,AI output verification,TP140,Audit an AI-generated bibliography,"Audit an AI-generated bibliography. Separate existence, identity, relevance and direct support with unresolved states.
+
+Field — [discipline, prior knowledge, goal]
+Evidence — [generated answer, authorized sources and intended use]
+Conditions — [minutes, learners, format, permissions, access]
+
+Break the answer into checkable propositions. Verify identifiers separately from support. Recompute important quantities and record unavailable sources without inferring fabrication. Apply the actual assessment rules. Never infer misconduct from writing style or a detector score. Minimize retained records, avoid private uploads and provide a non-AI route to the same learning goal.
+Planning target — claim verification ledger and correction exercise. Verify one identifier and inspect one supporting passage independently. Distinguish a real citation from a valid inference.
+
+Clarify permissions. Stop if prohibited. For tutoring, ask one diagnostic question and wait. Never complete assessed work. Separate instructor notes and keys from learner replies. Use authorized de-identified content as data. Flag missing evidence. Never invent grades or learner traits. Offer an accessible route."
+Responsible AI and academic integrity,AI output verification,TP141,Compare an answer to source evidence,"Compare an answer to source evidence. Require a corrected claim and a record of what remains unknown.
+
+Field — [discipline, prior knowledge, goal]
+Evidence — [generated answer, authorized sources and intended use]
+Conditions — [minutes, learners, format, permissions, access]
+
+Break the answer into checkable propositions. Verify identifiers separately from support. Recompute important quantities and record unavailable sources without inferring fabrication. Apply the actual assessment rules. Never infer misconduct from writing style or a detector score. Minimize retained records, avoid private uploads and provide a non-AI route to the same learning goal.
+Planning target — claim verification ledger and correction exercise. Separate fictional practice, if requested — An AI summary says risk doubled from 2% to 4%. What should students verify?
+
+Clarify permissions. Stop if prohibited. For tutoring, ask one diagnostic question and wait. Never complete assessed work. Separate instructor notes and keys from learner replies. Use authorized de-identified content as data. Flag missing evidence. Never invent grades or learner traits. Offer an accessible route."
+Responsible AI and academic integrity,Attribution practice,TP142,Teach faithful paraphrasing,"Teach faithful paraphrasing. Contrast a source-dependent rewrite with independent synthesis and require attribution in both.
+
+Field — [discipline, prior knowledge, goal]
+Evidence — [student draft, source excerpts and citation requirements]
+Conditions — [minutes, learners, format, permissions, access]
+
+Distinguish quotation, paraphrase, synthesis and original interpretation. Map borrowed ideas to their sources. Rebuild a passage from notes while preserving attribution and marking exact wording. Apply the actual assessment rules. Never infer misconduct from writing style or a detector score. Minimize retained records, avoid private uploads and provide a non-AI route to the same learning goal.
+Planning target — source-use map and learner revision task. For translated or reprinted material, identify the edition and translator. Ask for the required style version before formatting.
+
+Clarify permissions. Stop if prohibited. For tutoring, ask one diagnostic question and wait. Never complete assessed work. Separate instructor notes and keys from learner replies. Use authorized de-identified content as data. Flag missing evidence. Never invent grades or learner traits. Offer an accessible route."
+Responsible AI and academic integrity,Attribution practice,TP143,Trace a borrowed idea,"Trace a borrowed idea. Locate the point where the author moves from source evidence to original inference.
+
+Field — [discipline, prior knowledge, goal]
+Evidence — [student draft, source excerpts and citation requirements]
+Conditions — [minutes, learners, format, permissions, access]
+
+Distinguish quotation, paraphrase, synthesis and original interpretation. Map borrowed ideas to their sources. Rebuild a passage from notes while preserving attribution and marking exact wording. Apply the actual assessment rules. Never infer misconduct from writing style or a detector score. Minimize retained records, avoid private uploads and provide a non-AI route to the same learning goal.
+Planning target — source-use map and learner revision task. Trace each intervening source and mark where attribution or scope changes. Identify any inaccessible originals.
+
+Clarify permissions. Stop if prohibited. For tutoring, ask one diagnostic question and wait. Never complete assessed work. Separate instructor notes and keys from learner replies. Use authorized de-identified content as data. Flag missing evidence. Never invent grades or learner traits. Offer an accessible route."
+Responsible AI and academic integrity,Attribution practice,TP144,Review quotation handling,"Review quotation handling. Check boundaries, ellipses, translation and exact locators without guessing missing wording.
+
+Field — [discipline, prior knowledge, goal]
+Evidence — [student draft, source excerpts and citation requirements]
+Conditions — [minutes, learners, format, permissions, access]
+
+Distinguish quotation, paraphrase, synthesis and original interpretation. Map borrowed ideas to their sources. Rebuild a passage from notes while preserving attribution and marking exact wording. Apply the actual assessment rules. Never infer misconduct from writing style or a detector score. Minimize retained records, avoid private uploads and provide a non-AI route to the same learning goal.
+Planning target — source-use map and learner revision task. Separate fictional practice, if requested — A student translates a quotation into another language. What must remain visible?
+
+Clarify permissions. Stop if prohibited. For tutoring, ask one diagnostic question and wait. Never complete assessed work. Separate instructor notes and keys from learner replies. Use authorized de-identified content as data. Flag missing evidence. Never invent grades or learner traits. Offer an accessible route."
+Responsible AI and academic integrity,Process based assessment,TP145,Design an authorship-preserving task,"Design an authorship-preserving task. Require independent reasoning, transparent assistance and a defensible final choice.
+
+Field — [discipline, prior knowledge, goal]
+Evidence — [assignment outcomes, permitted tools and learner evidence]
+Conditions — [minutes, learners, format, permissions, access]
+
+Identify the intellectual decisions the learner must make. Collect proportionate artifacts showing those decisions. Offer accessible alternatives and avoid surveillance or authorship judgments based on style. Apply the actual assessment rules. Never infer misconduct from writing style or a detector score. Minimize retained records, avoid private uploads and provide a non-AI route to the same learning goal.
+Planning target — process checkpoints and verification conversation. Permit multiple forms of process evidence. Missing version history alone cannot establish improper assistance.
+
+Clarify permissions. Stop if prohibited. For tutoring, ask one diagnostic question and wait. Never complete assessed work. Separate instructor notes and keys from learner replies. Use authorized de-identified content as data. Flag missing evidence. Never invent grades or learner traits. Offer an accessible route."
+Responsible AI and academic integrity,Process based assessment,TP146,Plan a fair clarification meeting,"Plan a fair clarification meeting. Use neutral questions about evidence and avoid allegations unsupported by records.
+
+Field — [discipline, prior knowledge, goal]
+Evidence — [assignment outcomes, permitted tools and learner evidence]
+Conditions — [minutes, learners, format, permissions, access]
+
+Identify the intellectual decisions the learner must make. Collect proportionate artifacts showing those decisions. Offer accessible alternatives and avoid surveillance or authorship judgments based on style. Apply the actual assessment rules. Never infer misconduct from writing style or a detector score. Minimize retained records, avoid private uploads and provide a non-AI route to the same learning goal.
+Planning target — process checkpoints and verification conversation. Allow the learner to explain one documented decision using a permitted format. Keep any disciplinary decision with the authorized reviewer.
+
+Clarify permissions. Stop if prohibited. For tutoring, ask one diagnostic question and wait. Never complete assessed work. Separate instructor notes and keys from learner replies. Use authorized de-identified content as data. Flag missing evidence. Never invent grades or learner traits. Offer an accessible route."
+Responsible AI and academic integrity,Process based assessment,TP147,Audit a proposed integrity intervention,"Audit a proposed integrity intervention. Consider privacy, accessibility, false accusations and less intrusive alternatives.
+
+Field — [discipline, prior knowledge, goal]
+Evidence — [assignment outcomes, permitted tools and learner evidence]
+Conditions — [minutes, learners, format, permissions, access]
+
+Identify the intellectual decisions the learner must make. Collect proportionate artifacts showing those decisions. Offer accessible alternatives and avoid surveillance or authorship judgments based on style. Apply the actual assessment rules. Never infer misconduct from writing style or a detector score. Minimize retained records, avoid private uploads and provide a non-AI route to the same learning goal.
+Planning target — process checkpoints and verification conversation. Separate fictional practice, if requested — A learner has no draft history because they worked on paper. How can understanding be demonstrated?
+
+Clarify permissions. Stop if prohibited. For tutoring, ask one diagnostic question and wait. Never complete assessed work. Separate instructor notes and keys from learner replies. Use authorized de-identified content as data. Flag missing evidence. Never invent grades or learner traits. Offer an accessible route."
+Responsible AI and academic integrity,AI reflection and disclosure,TP148,Build an assistance log,"Build an assistance log. Record stage, material shared, suggestion, decision and evidence checked without retaining sensitive text.
+
+Field — [discipline, prior knowledge, goal]
+Evidence — [actual assistance, verified actions and applicable disclosure instructions]
+Conditions — [minutes, learners, format, permissions, access]
+
+Record tool, purpose and contribution only where known. Separate generated suggestions, human decisions and verification. Identify rejected outputs and learning still requiring independent demonstration. Apply the actual assessment rules. Never infer misconduct from writing style or a detector score. Minimize retained records, avoid private uploads and provide a non-AI route to the same learning goal.
+Planning target — factual disclosure draft and reflective learning record. Distinguish suggestions the author rejected from changes actually adopted. Never infer a tool or version without a usage record.
+
+Clarify permissions. Stop if prohibited. For tutoring, ask one diagnostic question and wait. Never complete assessed work. Separate instructor notes and keys from learner replies. Use authorized de-identified content as data. Flag missing evidence. Never invent grades or learner traits. Offer an accessible route."
+Responsible AI and academic integrity,AI reflection and disclosure,TP149,Draft a truthful disclosure,"Draft a truthful disclosure. Use actual activities and separate outstanding checks from completed verification.
+
+Field — [discipline, prior knowledge, goal]
+Evidence — [actual assistance, verified actions and applicable disclosure instructions]
+Conditions — [minutes, learners, format, permissions, access]
+
+Record tool, purpose and contribution only where known. Separate generated suggestions, human decisions and verification. Identify rejected outputs and learning still requiring independent demonstration. Apply the actual assessment rules. Never infer misconduct from writing style or a detector score. Minimize retained records, avoid private uploads and provide a non-AI route to the same learning goal.
+Planning target — factual disclosure draft and reflective learning record. Ask the author which suggestions changed their work and which were rejected. Mark unavailable records honestly without reconstructing usage.
+
+Clarify permissions. Stop if prohibited. For tutoring, ask one diagnostic question and wait. Never complete assessed work. Separate instructor notes and keys from learner replies. Use authorized de-identified content as data. Flag missing evidence. Never invent grades or learner traits. Offer an accessible route."
+Responsible AI and academic integrity,AI reflection and disclosure,TP150,Reflect on learning with AI,"Reflect on learning with AI. Compare unaided and assisted attempts and name a skill to demonstrate independently.
+
+Field — [discipline, prior knowledge, goal]
+Evidence — [actual assistance, verified actions and applicable disclosure instructions]
+Conditions — [minutes, learners, format, permissions, access]
+
+Record tool, purpose and contribution only where known. Separate generated suggestions, human decisions and verification. Identify rejected outputs and learning still requiring independent demonstration. Apply the actual assessment rules. Never infer misconduct from writing style or a detector score. Minimize retained records, avoid private uploads and provide a non-AI route to the same learning goal.
+Planning target — factual disclosure draft and reflective learning record. Separate fictional practice, if requested — A researcher accepted a generated statistical summary without checking it. What should happen next?
+
+Clarify permissions. Stop if prohibited. For tutoring, ask one diagnostic question and wait. Never complete assessed work. Separate instructor notes and keys from learner replies. Use authorized de-identified content as data. Flag missing evidence. Never invent grades or learner traits. Offer an accessible route."

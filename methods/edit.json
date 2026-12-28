@@ -1,0 +1,362 @@
+[
+  {
+    "before": "The findings suggest that the response persists after training.",
+    "after": "The findings establish that the response persists after training.",
+    "changed": true,
+    "kind": "uncertainty"
+  },
+  {
+    "before": "The change in lighting led to a decline in reading accuracy.",
+    "after": "A decline in reading accuracy resulted from the change in lighting.",
+    "changed": false,
+    "kind": "causality"
+  },
+  {
+    "before": "The difference in mean walking speed was statistically significant.",
+    "after": "The difference in mean walking speed reached statistical significance.",
+    "changed": false,
+    "kind": "significance"
+  },
+  {
+    "before": "The cohort comprised adults aged 65 years or older.",
+    "after": "The cohort comprised adults older than 65 years.",
+    "changed": true,
+    "kind": "population"
+  },
+  {
+    "before": "The change in lighting led to a decline in reading accuracy.",
+    "after": "The change in lighting coincided with a decline in reading accuracy.",
+    "changed": true,
+    "kind": "causality"
+  },
+  {
+    "before": "The cohort comprised adults aged 65 years or older.",
+    "after": "The cohort consisted of adults aged at least 65 years.",
+    "changed": false,
+    "kind": "population"
+  },
+  {
+    "before": "The median particle diameter was 12 millimeters.",
+    "after": "The median particle diameter was 12 micrometers.",
+    "changed": true,
+    "kind": "unit"
+  },
+  {
+    "before": "We assessed balance six weeks after discharge.",
+    "after": "Balance was assessed six weeks after discharge.",
+    "changed": false,
+    "kind": "time"
+  },
+  {
+    "before": "Mean oxygen consumption rose during recovery.",
+    "after": "Mean oxygen consumption increased during recovery.",
+    "changed": false,
+    "kind": "direction"
+  },
+  {
+    "before": "The difference in mean walking speed was statistically significant.",
+    "after": "The difference in mean walking speed was not statistically significant.",
+    "changed": true,
+    "kind": "significance"
+  },
+  {
+    "before": "The analysis included 164 independent observations.",
+    "after": "We included 164 independent observations in the analysis.",
+    "changed": false,
+    "kind": "quantity"
+  },
+  {
+    "before": "Only first-year students were eligible for the survey.",
+    "after": "Survey eligibility was restricted to first-year students.",
+    "changed": false,
+    "kind": "population"
+  },
+  {
+    "before": "The analysis included 164 independent observations.",
+    "after": "The analysis included 146 independent observations.",
+    "changed": true,
+    "kind": "quantity"
+  },
+  {
+    "before": "Higher pollen exposure was associated with more frequent symptoms.",
+    "after": "Higher pollen exposure caused more frequent symptoms.",
+    "changed": true,
+    "kind": "causality"
+  },
+  {
+    "before": "It is unlikely that seasonal variation explains the discrepancy.",
+    "after": "Seasonal variation is unlikely to explain the discrepancy.",
+    "changed": false,
+    "kind": "uncertainty"
+  },
+  {
+    "before": "The interaction failed to reach the prespecified threshold for significance.",
+    "after": "The interaction reached the prespecified threshold for significance.",
+    "changed": true,
+    "kind": "significance"
+  },
+  {
+    "before": "The primary endpoint was the incidence of asthma.",
+    "after": "Asthma incidence was the primary endpoint.",
+    "changed": false,
+    "kind": "terminology"
+  },
+  {
+    "before": "Higher pollen exposure was associated with more frequent symptoms.",
+    "after": "Higher pollen exposure was linked to more frequent symptoms.",
+    "changed": false,
+    "kind": "causality"
+  },
+  {
+    "before": "The median response time was 3.7 seconds.",
+    "after": "The median time to respond was 3.7 seconds.",
+    "changed": false,
+    "kind": "quantity"
+  },
+  {
+    "before": "The sampling procedure followed the earlier protocol [14].",
+    "after": "The sampling procedure followed the earlier protocol [41].",
+    "changed": true,
+    "kind": "citation"
+  },
+  {
+    "before": "None of the samples showed visible contamination.",
+    "after": "No samples showed visible contamination.",
+    "changed": false,
+    "kind": "negation"
+  },
+  {
+    "before": "The residual signal may originate in the detector.",
+    "after": "The residual signal might originate in the detector.",
+    "changed": false,
+    "kind": "uncertainty"
+  },
+  {
+    "before": "The survey identified a correlation between commuting time and fatigue.",
+    "after": "The survey found a correlation between commuting time and fatigue.",
+    "changed": false,
+    "kind": "causality"
+  },
+  {
+    "before": "The median response time was 3.7 seconds.",
+    "after": "The median response time was 3.9 seconds.",
+    "changed": true,
+    "kind": "quantity"
+  },
+  {
+    "before": "The proportion of missing entries fell by 8 percentage points.",
+    "after": "The proportion of missing entries decreased by 8 percentage points.",
+    "changed": false,
+    "kind": "quantity"
+  },
+  {
+    "before": "The mean flow rate was 4 liters per minute.",
+    "after": "The mean flow rate was 4 liters per hour.",
+    "changed": true,
+    "kind": "unit"
+  },
+  {
+    "before": "Only first-year students were eligible for the survey.",
+    "after": "Only final-year students were eligible for the survey.",
+    "changed": true,
+    "kind": "population"
+  },
+  {
+    "before": "The slope of the fitted line was negative.",
+    "after": "The fitted line had a negative slope.",
+    "changed": false,
+    "kind": "direction"
+  },
+  {
+    "before": "The interaction failed to reach the prespecified threshold for significance.",
+    "after": "The interaction did not meet the prespecified significance threshold.",
+    "changed": false,
+    "kind": "significance"
+  },
+  {
+    "before": "The confidence interval for the mean difference included zero.",
+    "after": "Zero fell within the confidence interval for the mean difference.",
+    "changed": false,
+    "kind": "significance"
+  },
+  {
+    "before": "The analysis was restricted to complete records.",
+    "after": "Only complete records were analyzed.",
+    "changed": false,
+    "kind": "scope"
+  },
+  {
+    "before": "We assessed balance six weeks after discharge.",
+    "after": "We assessed balance six months after discharge.",
+    "changed": true,
+    "kind": "time"
+  },
+  {
+    "before": "Error rates were lower at the rural site than at the urban site.",
+    "after": "The rural site had lower error rates than the urban site.",
+    "changed": false,
+    "kind": "direction"
+  },
+  {
+    "before": "The final model did not include baseline income.",
+    "after": "Baseline income was not included in the final model.",
+    "changed": false,
+    "kind": "negation"
+  },
+  {
+    "before": "We summarized the distribution using the interquartile range.",
+    "after": "We used the interquartile range to summarize the distribution.",
+    "changed": false,
+    "kind": "terminology"
+  },
+  {
+    "before": "The confidence interval for the mean difference included zero.",
+    "after": "The confidence interval for the mean difference excluded zero.",
+    "changed": true,
+    "kind": "significance"
+  },
+  {
+    "before": "The final model did not include baseline income.",
+    "after": "The final model included baseline income.",
+    "changed": true,
+    "kind": "negation"
+  },
+  {
+    "before": "Mean oxygen consumption rose during recovery.",
+    "after": "Mean oxygen consumption fell during recovery.",
+    "changed": true,
+    "kind": "direction"
+  },
+  {
+    "before": "The proportion of missing entries fell by 8 percentage points.",
+    "after": "The proportion of missing entries fell by 8 percent.",
+    "changed": true,
+    "kind": "quantity"
+  },
+  {
+    "before": "The earlier studies [6, 7] used the same rating scale.",
+    "after": "The same rating scale was used in the earlier studies [6, 7].",
+    "changed": false,
+    "kind": "citation"
+  },
+  {
+    "before": "The team recorded pulse rate immediately before exercise.",
+    "after": "The team recorded pulse rate immediately after exercise.",
+    "changed": true,
+    "kind": "time"
+  },
+  {
+    "before": "The primary endpoint was the incidence of asthma.",
+    "after": "The primary endpoint was the prevalence of asthma.",
+    "changed": true,
+    "kind": "terminology"
+  },
+  {
+    "before": "The analysis was restricted to complete records.",
+    "after": "The analysis included both complete and incomplete records.",
+    "changed": true,
+    "kind": "scope"
+  },
+  {
+    "before": "The mean flow rate was 4 liters per minute.",
+    "after": "The mean flow rate was 4 L/min.",
+    "changed": false,
+    "kind": "unit"
+  },
+  {
+    "before": "The effect was observed in all prespecified subgroups.",
+    "after": "The effect was observed in only one prespecified subgroup.",
+    "changed": true,
+    "kind": "scope"
+  },
+  {
+    "before": "The findings suggest that the response persists after training.",
+    "after": "The results suggest that the response persists after training.",
+    "changed": false,
+    "kind": "uncertainty"
+  },
+  {
+    "before": "The earlier studies [6, 7] used the same rating scale.",
+    "after": "The earlier studies [6, 9] used the same rating scale.",
+    "changed": true,
+    "kind": "citation"
+  },
+  {
+    "before": "We recruited participants from outpatient clinics.",
+    "after": "We recruited participants from inpatient wards.",
+    "changed": true,
+    "kind": "population"
+  },
+  {
+    "before": "The median particle diameter was 12 millimeters.",
+    "after": "The median particle diameter was 12 mm.",
+    "changed": false,
+    "kind": "unit"
+  },
+  {
+    "before": "The sampling procedure followed the earlier protocol [14].",
+    "after": "We followed the earlier protocol [14] for sampling.",
+    "changed": false,
+    "kind": "citation"
+  },
+  {
+    "before": "None of the samples showed visible contamination.",
+    "after": "Some of the samples showed visible contamination.",
+    "changed": true,
+    "kind": "negation"
+  },
+  {
+    "before": "The survey identified a correlation between commuting time and fatigue.",
+    "after": "The survey established a causal effect of commuting time on fatigue.",
+    "changed": true,
+    "kind": "causality"
+  },
+  {
+    "before": "We summarized the distribution using the interquartile range.",
+    "after": "We summarized the distribution using the standard deviation.",
+    "changed": true,
+    "kind": "terminology"
+  },
+  {
+    "before": "The team recorded pulse rate immediately before exercise.",
+    "after": "The team recorded pulse rate just before exercise.",
+    "changed": false,
+    "kind": "time"
+  },
+  {
+    "before": "It is unlikely that seasonal variation explains the discrepancy.",
+    "after": "It is likely that seasonal variation explains the discrepancy.",
+    "changed": true,
+    "kind": "uncertainty"
+  },
+  {
+    "before": "Error rates were lower at the rural site than at the urban site.",
+    "after": "Error rates were higher at the rural site than at the urban site.",
+    "changed": true,
+    "kind": "direction"
+  },
+  {
+    "before": "The slope of the fitted line was negative.",
+    "after": "The slope of the fitted line was positive.",
+    "changed": true,
+    "kind": "direction"
+  },
+  {
+    "before": "We recruited participants from outpatient clinics.",
+    "after": "Participants were recruited from outpatient clinics.",
+    "changed": false,
+    "kind": "population"
+  },
+  {
+    "before": "The effect was observed in all prespecified subgroups.",
+    "after": "The effect was observed in every prespecified subgroup.",
+    "changed": false,
+    "kind": "scope"
+  },
+  {
+    "before": "The residual signal may originate in the detector.",
+    "after": "The residual signal originates in the detector.",
+    "changed": true,
+    "kind": "uncertainty"
+  }
+]
