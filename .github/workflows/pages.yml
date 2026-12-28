@@ -16,8 +16,9 @@ jobs:
         with:
           persist-credentials: false
           fetch-depth: 0
-      - run: python live.py --check
+      - run: python -B .github/check_pages.py
         env:
+          APPROVED_LIVE_COMMIT: ${{ vars.APPROVED_LIVE_COMMIT }}
           APPROVED_ARCHIVE: ${{ vars.APPROVED_ARCHIVE }}
           APPROVED_RECORD: ${{ vars.APPROVED_RECORD }}
       - run: python rebuild.py && git diff --exit-code
